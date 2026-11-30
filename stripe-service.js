@@ -8,7 +8,7 @@ const STRIPE_PUBLIC_KEY = window.STRIPE_PUBLISHABLE_KEY || '';
 let _stripeInstance = null;
 
 function getFunctionsBaseUrl() {
-    return window.MORALES_FUNCTIONS_BASE_URL || 'https://us-central1-morales-plumbing-web.cloudfunctions.net';
+    return window.MORALES_FUNCTIONS_BASE_URL || 'https://orion-cloud-1.onrender.com';
 }
 
 async function getStripe() {

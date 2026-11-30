@@ -10731,7 +10731,7 @@ if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
 window.currentKarlaAudio = null;
 
 async function synthesizeGoogleNeuralVoice(text, lang = 'es') {
-    const fnBase = window.MORALES_FUNCTIONS_BASE_URL || 'https://us-central1-morales-plumbing-web.cloudfunctions.net';
+    const fnBase = window.MORALES_FUNCTIONS_BASE_URL || 'https://orion-cloud-1.onrender.com';
     if (!text) return null;
 
     try {
@@ -10944,7 +10944,7 @@ async function sendToJoe() {
     // 2. Try Firebase Cloud Function Proxy (Secure backend - zero client API keys)
     if (!reply) {
         try {
-            const fnBase = window.MORALES_FUNCTIONS_BASE_URL || 'https://us-central1-morales-plumbing-web.cloudfunctions.net';
+            const fnBase = window.MORALES_FUNCTIONS_BASE_URL || 'https://orion-cloud-1.onrender.com';
             let sysPrompt = (typeof KARLA_SYSTEM_PROMPT !== 'undefined') ? KARLA_SYSTEM_PROMPT : ((typeof JOE_SYSTEM_PROMPT !== 'undefined') ? JOE_SYSTEM_PROMPT : 'Eres Karla, la coordinadora tecnica virtual de Morales Plumbing.');
             if (typeof getJoeDynamicContext === 'function') sysPrompt += getJoeDynamicContext();
             if (typeof BOOKING_SYSTEM_ADDITION !== 'undefined') sysPrompt += BOOKING_SYSTEM_ADDITION;
@@ -13351,7 +13351,7 @@ let currentPendingBooking = null;
 
 // Helper seguro P0: Envia alertas Telegram via Firebase Cloud Function (cero tokens en frontend)
 function dispatchAdminTelegram(text, eventType = 'booking') {
-    const fnBase = window.MORALES_FUNCTIONS_BASE_URL || 'https://us-central1-morales-plumbing-web.cloudfunctions.net';
+    const fnBase = window.MORALES_FUNCTIONS_BASE_URL || 'https://orion-cloud-1.onrender.com';
     return fetch(`${fnBase}/dispatchTelegramNotification`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
