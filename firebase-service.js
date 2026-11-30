@@ -181,7 +181,7 @@ async function verifyConfirmationCode(appointmentId, enteredCode) {
         return { valid: false, reason: 'wrong_code' };
     }
 
-    // ✅ Code is valid — mark as used and confirm appointment
+    //  Code is valid — mark as used and confirm appointment
     if (_firebaseReady && _db) {
         try {
             await _db.collection('confirmation_codes').doc(appointmentId).update({

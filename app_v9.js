@@ -3614,7 +3614,7 @@ const translations = {
         "lp_f1": "Exact List",
         "lp_f1_d": "Know exactly what cheap materials to buy at your local hardware store.",
         "lp_f2": "100% Visual",
-        "lp_f2_d": "Interactive card design and detailed techúúnical illustrations by AI.",
+        "lp_f2_d": "Interactive card design and detailed technical illustrations by AI.",
         "lp_f3": "Zero Risk",
         "lp_f3_d": "PRO tips and clear safety instructions to avoid disasters or flooding.",
         "lp_f4": "Fast",
@@ -4724,8 +4724,8 @@ const translations = {
         "svc_15_good": "<strong>GOOD $750 - $1,150</strong><br>Heavy augering with 7/8 sectional electric cable.",
         "svc_15_better": "<strong>BETTER $975 - $1,500</strong><br>4000 PSI Hydro-Jetting. Eliminates scale and emulsified gárease.",
         "svc_15_best": "<strong>BEST $1,200 - $2,000</strong><br>Heavy jetting + HD camera inspection + 12-month RootX inhibitor application.",
-        "btn_view_detail": "View Techúúnical & Commercial Details",
-        "lbl_tech_specs": "Techúúnical Specifications",
+        "btn_view_detail": "View Technical & Commercial Details",
+        "lbl_tech_specs": "Technical Specifications",
         "nav_back": " Back to Catalog",
         "nav_nexus": "Nexus 首页",
         "nav_orion": "Orion 生态系统",
@@ -5358,7 +5358,7 @@ const translations = {
         "lp_f1": "Exact List",
         "lp_f1_d": "Know exactly what cheap materials to buy at your local hardware store.",
         "lp_f2": "100% Visual",
-        "lp_f2_d": "Interactive card design and detailed techúúnical illustrations by AI.",
+        "lp_f2_d": "Interactive card design and detailed technical illustrations by AI.",
         "lp_f3": "Zero Risk",
         "lp_f3_d": "PRO tips and clear safety instructions to avoid disasters or flooding.",
         "lp_f4": "Fast",
@@ -5739,7 +5739,7 @@ const translations = {
         "promo_wp_good_comic_3": "3. Sinisiguro ang pagsunod sa 2027 BAAQMD regulations.",
         "promo_wp_good_comic_4": "4. Aktibong sistema: Maaasahan at eco-friendly na mainit na tubig.",
         "promo_wp_better_comic_1": "1. Pag-install ng Premium ProTerra unit.",
-        "promo_wp_better_comic_2": "2. Ikinokonekta ng techúúnical team ang sistema sa WiFi ng bahay.",
+        "promo_wp_better_comic_2": "2. Ikinokonekta ng technical team ang sistema sa WiFi ng bahay.",
         "promo_wp_better_comic_3": "3. Pag-activate ng mga integrated leak detection sensor.",
         "promo_wp_better_comic_4": "4. Masisiyahan ang customer sa buong kontrol at mga alerto gamit ang app.",
         "promo_wp_best_comic_1": "1. Pagsusuri sa electrical panel at kinakailangang pag-upgrade.",
@@ -6275,7 +6275,7 @@ const translations = {
         "dash_active_appointments": " Nakaiskedyul na mga Appointment",
         "dash_active_pqrs": " Mga Kahilingan sa PQR",
         "dash_feedback_title": " Rating ng Serbisyo at Feedback",
-        "dash_feedback_desc": "Ang iyong opinyon ay tumutulong sa amin na mapabuti ang Karla AI at ang aming techúúnical plumbing.",
+        "dash_feedback_desc": "Ang iyong opinyon ay tumutulong sa amin na mapabuti ang Karla AI at ang aming technical plumbing.",
         "feedback_rating": "Rating:",
         "btn_submit_feedback": "Isumite ang Rating",
         "schedule_title": "Mag-iskedyul ng Bagong Teknikal na Appointment",
@@ -6330,7 +6330,7 @@ const translations = {
         "eng_back": " Bumalik sa Central Services",
         "eng_termo_title": "Thermography Diagnostics",
         "eng_termo_code": "ENG-CENT-001",
-        "eng_termo_p1": "Ang Thermography Diagnostics ay isang mahalagang bahagi ng aming Central techúúnical plumbing Services. Binubuo ito ng ganap na hindi invasive na leak detection gamit ang high-resolution thermal imaging at acoustic sensors.",
+        "eng_termo_p1": "Ang Thermography Diagnostics ay isang mahalagang bahagi ng aming Central technical plumbing Services. Binubuo ito ng ganap na hindi invasive na leak detection gamit ang high-resolution thermal imaging at acoustic sensors.",
         "eng_termo_p2": "Sa halip na magsagawa ng magastos at mapanirang exploratory demolition, gumagamit kami ng FLIR infrared na teknolohiya upang mailarawan ang mga thermal gradient sa loob ng mga pader at sa ilalim ng mga slab.",
         "eng_termo_tech1_title": "Mataas na Katumpakan na Infrared Imaging",
         "eng_termo_tech1_desc": "Kinukuha ng aming mga camera ang mga pagkakaiba sa temperatura na hanggang 0.1°C, na eksaktong ipinapakita kung saan dumadaloy ang tumagas na tubig.",
@@ -6468,8 +6468,8 @@ const translations = {
         "svc_15_good": "<strong>GOOD $750 - $1,150</strong><br>Heavy augering with 7/8 sectional electric cable.",
         "svc_15_better": "<strong>BETTER $975 - $1,500</strong><br>4000 PSI Hydro-Jetting. Eliminates scale and emulsified gárease.",
         "svc_15_best": "<strong>BEST $1,200 - $2,000</strong><br>Heavy jetting + HD camera inspection + 12-month RootX inhibitor application.",
-        "btn_view_detail": "View Techúúnical & Commercial Details",
-        "lbl_tech_specs": "Techúúnical Specifications",
+        "btn_view_detail": "View Technical & Commercial Details",
+        "lbl_tech_specs": "Technical Specifications",
         "nav_back": " Back to Catalog",
         "nav_nexus": "Nexus Home",
         "nav_orion": "Ecosistema ng Orion",
@@ -6485,7 +6485,7 @@ const translations = {
         "stat_ai": "AI Integrated",
         "hero_explore": "Galugarin ang Ekosistema",
         "hero_joe": "Kausapin si Karla",
-        "projects_title": "Kahusayan sa techúúnical plumbing",
+        "projects_title": "Kahusayan sa technical plumbing",
         "projects_desc": "Ang aming mga real-world na teknolohikal na aplikasyon at mga sistema ng pamamahala ng proyekto.",
         "card_ep_title": "ORION ESTIMATOR PRO",
         "card_ep_desc": "Automated Computer Vision-based na estimation na may +8000 item catalog. Margin optimization >70%.",
@@ -6508,11 +6508,11 @@ const translations = {
         "service_expansion_comp": "Paggamit ng digital twins para mag-simulate ng pressure bago ang unang drilling.",
         "service_expansion_plus": "Morales Plus: Thermal balancing verification sa expanded hot water lines.",
         "service_expansion_lean": "Lean Process: 'Just-in-Time' logistics para sa mga materyales, pinapanatiling malinis ang job site.",
-        "service_construction_content": "Foundation-level na pagpaplano, high-speed rough-in, at premium techúúnical plumbing finishes.",
+        "service_construction_content": "Foundation-level na pagpaplano, high-speed rough-in, at premium technical plumbing finishes.",
         "service_construction_purpose": "Magtayo ng perpektong imprastraktura na lumalagpas sa California inspection standards.",
         "service_construction_usage": "Mga bagong modernong residensya at multi-family complex sa teknolohikal na antas.",
         "service_construction_potential": "Native readiness para sa buong Smart Home at hydric IoT integration.",
-        "service_construction_costs": "Budget optimization sa pamamagitan ng value techúúnical plumbing at estratehikong pagpili ng materyales.",
+        "service_construction_costs": "Budget optimization sa pamamagitan ng value technical plumbing at estratehikong pagpili ng materyales.",
         "service_construction_comp": "Direktang pakikipagtulungan sa mga arkitekto sa pamamagitan ng BIM files.",
         "service_construction_plus": "Environmental Protocols: LEED certification para sa hydraulic installation.",
         "service_construction_lean": "Lean Process: Concurrent task planning para mabawasan ang construction schedule ng 15%.",
@@ -6537,13 +6537,13 @@ const translations = {
         "service_water_usage": "Integrated systems para sa smart gardens at toilet flushing sa ilalim ng extreme saving mandates.",
         "service_water_potential": "Partial hydric independence ng hanggang 65% ng taunang residential na konsumo.",
         "service_water_costs": "Malaking pagtitipid sa water bills at access sa state environmental conservation incentives.",
-        "service_water_comp": "Custom designs kumpara sa simpleng rain barrels; nag-deliver kami ng grade-2 filtration techúúnical plumbing.",
+        "service_water_comp": "Custom designs kumpara sa simpleng rain barrels; nag-deliver kami ng grade-2 filtration technical plumbing.",
         "service_water_plus": "Sustainable Plumbing Systems: Integrated UV disinfection systems para maiwasan ang pathogen.",
         "service_water_lean": "Lean Process: Dynamic flow mapping para mabawasan ang paggamit ng electric pump.",
         "btn_buy": "Bumili ng Lisensya",
         "btn_proposal": "Strategic Framework",
         "btn_academy": "Orion Academy",
-        "services_title": "Core techúúnical plumbing Services",
+        "services_title": "Core technical plumbing Services",
         "service_1": "Thermography Diagnostics",
         "service_1_desc": "Non-invasive na leak detection gamit ang high-resolution thermal imaging at acoustic sensors.",
         "service_2": "Eco-Retrofitting",
@@ -6552,9 +6552,9 @@ const translations = {
         "service_3_desc": "Ekspertong pagpaplano ng mga high-precision hydraulic network para sa residential at commercial na imprastraktura.",
         "manifesto_title": "Morales Plumbing Manifesto",
         "mission_title": "MISYON",
-        "mission_desc": "Upang pamunuan ang industriya sa pamamagitan ng pagsasama ng higit sa 21 taon ng karanasan sa techúúnical plumbing sa AI, na nag-aalok ng mga high-precision na solusyon sa ilalim ng mga pamantayan ng CSLB.",
+        "mission_desc": "Upang pamunuan ang industriya sa pamamagitan ng pagsasama ng higit sa 21 taon ng karanasan sa technical plumbing sa AI, na nag-aalok ng mga high-precision na solusyon sa ilalim ng mga pamantayan ng CSLB.",
         "vision_title": "VISYON",
-        "vision_desc": "Upang maging pandaigdigang pamantayan para sa teknikal na plumbing at sustainable techúúnical plumbing, na tinukoy ng patuloy na inobasyon at integridad.",
+        "vision_desc": "Upang maging pandaigdigang pamantayan para sa teknikal na plumbing at sustainable technical plumbing, na tinukoy ng patuloy na inobasyon at integridad.",
         "btn_team_dir": "> ACCESS DIRECTORY",
         "network_link": "> NETWORK: ORION TECH",
         "joe_status": "KARLA · VIRTUAL TECHNICAL COORDINATOR",
@@ -6582,7 +6582,7 @@ const translations = {
         "pb_hero_updated": "Na-update: Disyembre 2024",
         "pb_hero_details": "15 Propesyonal na Serbisyo sa Tubero · San Jose, CA",
         "pb_hero_rates": "Lead: $185/hr | Helper: $95/hr | Markup: 30%",
-        "pb_hero_compliance": "techúúnical plumbing Standard: ORION Tech | Garantisadong Kalidad",
+        "pb_hero_compliance": "technical plumbing Standard: ORION Tech | Garantisadong Kalidad",
         "pb_hero_powered": "Binuo ng NeKon AI aGent Consulting | Sistemang ORION",
         "pb_method_title": "Metodolohiya ng Pagkalkula",
         "pb_tiers_title": "Sistemang Good / Better / Best",
@@ -6611,20 +6611,20 @@ const translations = {
         "footer_rights": "© 2026 Morales Plumbing. Lahat ng karapatan ay rezerbado.",
         "slogan_text": "Pagtukoy sa Kinabukasan ng Daloy. Inobasyon para sa Buhay.",
         "contact_lic": "Lisensya",
-        "pb_method_p1": "Ang metodolohiya ng pagkalkula ng ORION ay batay sa isang precision techúúnical plumbing na diskarte sa hydraulic costing. Gumagamit kami ng mga industrial-grade na algorithm na isinasaalang-alang ang tibay ng materyal, tindi ng paggawa (ikinategorya sa mga tungkulin ng Lead at Helper), at teknikal na pagiging kumplikado. Tinatanggal nito ang pagkakaiba-iba sa estimation, na nagbibigay ng fixed-rate na istraktura na nakahanay sa mga pamantayan ng CSLB at pagbabago sa merkado ng konstruksyon sa California.",
+        "pb_method_p1": "Ang metodolohiya ng pagkalkula ng ORION ay batay sa isang precision technical plumbing na diskarte sa hydraulic costing. Gumagamit kami ng mga industrial-grade na algorithm na isinasaalang-alang ang tibay ng materyal, tindi ng paggawa (ikinategorya sa mga tungkulin ng Lead at Helper), at teknikal na pagiging kumplikado. Tinatanggal nito ang pagkakaiba-iba sa estimation, na nagbibigay ng fixed-rate na istraktura na nakahanay sa mga pamantayan ng CSLB at pagbabago sa merkado ng konstruksyon sa California.",
         "pb_method_p2": "Sa pamamagitan ng pagsasama ng real-time na data ng supply chain at high-efficiency na proprietary workflow protocols, ginagarantiyahan ng aming metodolohiya ang isang optimisadong 30% markup habang pinapanatili ang mga sustainable margin para sa high-fidelity na teknikal na pagpapatupad. Ang siyentipikong diskarte sa pagpepresyo na ito ay tinitiyak na ang bawat proyekto ay sinusuportahan ng na-verify na hydraulic data at transparent na resource allocation.",
-        "pb_tiers_p1": "Ang sistemang Good/Better/Best ay nagbibigay sa aming mga kliyente ng tatlong magkakaibang antas ng mga techúúnical plumbing solution, na iniayon para sa iba't ibang layunión ng lifecycle ng proyekto. Ang 'Good' tier ay nakatuon sa mga pagkukumpuni na sumusunod sa UPC at mahusay na restorasyon. Ang 'Better' tier ay nagpapakilala ng pinahusay na tibay ng bahagi at mga mid-range performance upgrade. Ang 'Best' tier ay kumakatawan sa pamantayan ng ORION Tech: premium na industrial-grade na materyales, AI-integrated monitoring, at pinalawig na life-cycle warranties.",
+        "pb_tiers_p1": "Ang sistemang Good/Better/Best ay nagbibigay sa aming mga kliyente ng tatlong magkakaibang antas ng mga technical plumbing solution, na iniayon para sa iba't ibang layunión ng lifecycle ng proyekto. Ang 'Good' tier ay nakatuon sa mga pagkukumpuni na sumusunod sa UPC at mahusay na restorasyon. Ang 'Better' tier ay nagpapakilala ng pinahusay na tibay ng bahagi at mga mid-range performance upgrade. Ang 'Best' tier ay kumakatawan sa pamantayan ng ORION Tech: premium na industrial-grade na materyales, AI-integrated monitoring, at pinalawig na life-cycle warranties.",
         "pb_tiers_p2": "Ang bayar bawat antas ay idinisenyo upang mag-alok ng maximum na halaga sa loob ng saklaw nito, na nagpapahintulot sa mga residential at commercial stakeholders na gumawa ng matalinong mga desisyon batay sa kanilang pangmatagalang imprastraktura na diskarte, hindi lamang sa agarang pangangailangan.",
         "pb_upsells_p1": "Ang aming upsell system ay idinisenyo upang magbigay ng proactive na proteksyon sa imprastraktura. Higit pa sa pangunahing kahilingan, sinusuri namin ang hydraulic na kapaligiran upang magmungkahi ng mga kritikal na upgrade tulad ng mga smart shut-off valves, water filtration systems, at high-efficiency circulation pumps. Ang mga karagdagang ito ay hindi lamang mga opsyon, kundi mga strategic na pamumuhunan sa kaligtasan ng ari-arian.",
         "pb_upsells_p2": "Ang bawat rekomendasyon ay sinusuportahan ng diagnostic data, na tinitiyak na ang bawat integrasyon ay nagsisilbi sa isang functional na layunión sa pag-iwas sa mga pagkabigo sa hinaharap at pagbabawas ng pangmatagalang gastos sa operasyon.",
-        "pb_promo_p1": "Ang Morales Plumbing Promotional Framework ay nagbibigay-ganimpala sa proactive na maintenance at high-volume na mga commitment sa proyekto. Nag-aalok kami ng mga pana-panahong insentibo para sa repiping ng buong bahay, seasonal na water heater optimization, at unang beses na mga integrasyon ng ORION Tech. Ang mga promosyong ito ay idinisenyo upang ibaba ang hadlang sa pagpasok para sa mga high-precision na solusyon sa techúúnical plumbing.",
-        "pb_promo_p2": "Lahat ng mga aktibong promosyon ay sumasailalim sa pagsusuri sa techúúnical plumbing at hindi maaaring pagsamahin sa iba pang mga strategic na diskwento, na tinitiyak na ang kalidad ng proyekto ay nananatiling ganap na prayoridad.",
+        "pb_promo_p1": "Ang Morales Plumbing Promotional Framework ay nagbibigay-ganimpala sa proactive na maintenance at high-volume na mga commitment sa proyekto. Nag-aalok kami ng mga pana-panahong insentibo para sa repiping ng buong bahay, seasonal na water heater optimization, at unang beses na mga integrasyon ng ORION Tech. Ang mga promosyong ito ay idinisenyo upang ibaba ang hadlang sa pagpasok para sa mga high-precision na solusyon sa technical plumbing.",
+        "pb_promo_p2": "Lahat ng mga aktibong promosyon ay sumasailalim sa pagsusuri sa technical plumbing at hindi maaaring pagsamahin sa iba pang mga strategic na diskwento, na tinitiyak na ang kalidad ng proyekto ay nananatiling ganap na prayoridad.",
         "pb_terms_p1": "Lahat ng serbisyong ibinibigay ng Morales Plumbing ay pinamamahalaan ng California Contractors State License Board (CSLB) at ng Uniform Plumbing Code (UPC). Kasama sa bawat kontrata ang isang detalyadong saklaw ng trabaho, fixed-rate na pagpepresyo (walang nakatagong bayad), at isang malinaw na pahayag ng teknikal na metodolohiya. Ang mga bayad ay naka-istraktura upang umayon sa mga milestone ng proyekto.",
-        "pb_terms_p2": "Ang pananagutan at paglutas ng hindi pagkakaunawaan ay sumusunod sa mga industrial na pamantayan ng California, na tinitiyak ang isang propesyonal at transparent na partnership sa pagitan ng techúúnical plumbing team at ng kliyente.",
+        "pb_terms_p2": "Ang pananagutan at paglutas ng hindi pagkakaunawaan ay sumusunod sa mga industrial na pamantayan ng California, na tinitiyak ang isang propesyonal at transparent na partnership sa pagitan ng technical plumbing team at ng kliyente.",
         "pb_warranty_p1": "Nag-aalok ang Morales Plumbing ay karaniwang 1-taong warranty sa lahat ng paggawa at mga teknikal na integrasyon, na may mga pinalawig na warranty na magagamit para sa mga 'Best' tier system at ORION Tech installations. Bilang karagdagan, nagbibigay kami ng mga flexible credit plan at mga lifetime labor warranty system para sa mga kumpletong repipe (tubig, drainage, o gas). Gumagamit ang aming support team ng IoT monitoring data upang magbigay ng mabilis na diagnostic na tugon, pinapaliit ang downtime at tinitiyak ang integridad ng system.",
         "pb_warranty_p2": "Nalalapat ang mga warranty ng manufacturer sa lahat ng ginamit na industrial na materyales, kung saan ang Morales Plumbing ang nagsisilbing pangunahing teknikal na contact point para sa lahat ng mga warranty-related inquiries at system audits.",
         "pb_warranty_note": "*IoT Monitoring:* Tumutukoy sa paggamit ng smart technology (mga Wi-Fi water shutoff valve, leak sensor, smart heater) na nagpapadala ng data at mga alerto sa cloud para sa mabilis na preventive diagnostics.",
-        "pb_prose_p1": "Ang ORION Price Book v6.0 PRO ay ang operational core ng Morales Plumbing, na idinisenyo upang magbigay ng ganap na transparency sa cost techúúnical plumbing. Ang catalog na ito, na na-update noong Disyembre 2024 para sa California Bay Area, ay binuo sa ilalim ng mahigpit na mga alituntunión ng California Contractors State License Board (CSLB) at ng Uniform Plumbing Code (UPC), na tinitiyak na ang bawat teknikal na interbensyon ay sinusuportahan ng industrial na kaligtasan at mga pamantayan sa pagpapanatili ng kapaligiran.",
+        "pb_prose_p1": "Ang ORION Price Book v6.0 PRO ay ang operational core ng Morales Plumbing, na idinisenyo upang magbigay ng ganap na transparency sa cost technical plumbing. Ang catalog na ito, na na-update noong Disyembre 2024 para sa California Bay Area, ay binuo sa ilalim ng mahigpit na mga alituntunión ng California Contractors State License Board (CSLB) at ng Uniform Plumbing Code (UPC), na tinitiyak na ang bawat teknikal na interbensyon ay sinusuportahan ng industrial na kaligtasan at mga pamantayan sa pagpapanatili ng kapaligiran.",
         "pb_prose_p2": "Ang istraktura ng dokumentong ito ay inuuna ang kalinawan para sa kliyente, inaalis ang mga kumplikadong on-site na pagkalkula at tinitiyak na ang bawat quote ay sumasalamin sa paggamit ng industrial-grade na materyales at mga precision methodology na na-audit ng mga high-efficiency protocol. Sa Morales Plumbing, hindi lang kami nag-aayos ng mga tubo; nagdidisenyo kami ng mga sustainable hydraulic system para sa susunod na henerasyon.",
         "pb_prose_p3": "Ang aming diskarte ay nagsasama ng AI-driven na estimation sa higit sa 21 taon ng karanasan sa larangan, na nagpapahintulot para sa 99% accuracy rate sa resource allocation at timeline projection. Sa pagpili sa ORION, pumipili ka ng isang strategic infrastructure partner na nakatuon sa pinakamataas na antas ng teknikal na kahusayan at integridad.",
         "aq_title": "ORION AQUA GUARD v1.0",
@@ -6666,7 +6666,7 @@ const translations = {
         "doc_subtitle": "Mastering Smart Plumbing & Sustainable Plumbing Systems",
         "sig_name": "Alex G. Espinosa",
         "profile_header_role": "Senior AI Solutions Specialist | C-36 Specialist | Project Manager",
-        "app_pricebook_detail": "Ang ORION Price Book v6.0 PRO ay isang tool sa cost techúúnical plumbing na nag-istandardize ng mga rate ng serbisyo sa buong Bay Area. Gumagamit ito ng tiered na sistema (Mabuti/Mas Mabuti/Pinakamabuti) upang mag-alok ng mga flexible na opsyon na sumusunod sa mga pamantayan sa kaligtasan ng UPC.",
+        "app_pricebook_detail": "Ang ORION Price Book v6.0 PRO ay isang tool sa cost technical plumbing na nag-istandardize ng mga rate ng serbisyo sa buong Bay Area. Gumagamit ito ng tiered na sistema (Mabuti/Mas Mabuti/Pinakamabuti) upang mag-alok ng mga flexible na opsyon na sumusunod sa mga pamantayan sa kaligtasan ng UPC.",
         "app_mp_detail": "Ang Morales Plumbing (MP) Portal ay nagpapasentralisa sa komunikasyon ng kliyente, na nagpapahintulot para sa matalinong pag-iiskedyul at pag-access sa mga teknikal na ulat na binuo ng aming Karla AI. Tinitiyak nito ang buong transparency sa bawat yugto ng proyekto.",
         "app_ep_detail": "Ang Orion Estimator Pro ay gumagamit ng mga algorithm ng computer vision upang suriin ang mga blueprint at mga larawan ng site, na bumubuo ng mga Bill of Materials (BOM) at mga pagtatantya ng paggawa na may 99% na katumpakan. Integrado sa +8000 item na na-update sa real-time para sa merkado ng California.",
         "app_tratamiento_title": "Water Treatment Systems",
@@ -6678,7 +6678,7 @@ const translations = {
         "legal_title": "Legal Framework & Cybersecurity",
         "sec1_title": "Sustainable Plumbing Systems at Sustainability",
         "sec1_legal_p1": "Lahat ng nilalaman sa platform na ito, kabilang ang ngunit hindi limitado sa mga corporate video, nabuong 3D images, source code, at ang ORION Price Book v6.0 PRO database structure, ay mahigpit na pinoprotektahan ng intelektwal na ari-arian at mga batas sa copyright ng United States at ng Estado ng California.",
-        "sec1_legal_li1": "Ang Morales Plumbing ay nagpapanatili ng eksklusibong karapatan sa trademark nito, mga metodolohiya sa techúúnical plumbing, customer base, at portfolio ng mga teknikal na serbisyo.",
+        "sec1_legal_li1": "Ang Morales Plumbing ay nagpapanatili ng eksklusibong karapatan sa trademark nito, mga metodolohiya sa technical plumbing, customer base, at portfolio ng mga teknikal na serbisyo.",
         "sec1_legal_li2": "Ang NeKon AI aGent Consulting ay nagpapanatili ng co-authorship at mga karapatan sa AI infrastructure ('Joe AI'), neural network models, computer vision diagnostic systems, at ang pinagbabatayan na teknolohiya ng automation ng ORION system.",
         "sec1_legal_p2": "Ang hindi awtorisadong pagpaparami, pagkopya, pag-scrape, pamamahagi, o komersyal na paggamit ng anumang multimedia material na naka-host sa digital ecosystem na ito ay mahigpit na ipinagbabawal.",
         "sec2_legal_title": "2. Cybersecurity at Data Privacy",
@@ -6687,7 +6687,7 @@ const translations = {
         "sec2_legal_li2": "Smart Contracts at Pagbabayad: Lahat ng nabuong billing at kontrata ay protektado ng end-to-end encryption (E2EE).",
         "sec2_legal_li3": "Interaksyon kay Joe AI: Ang mga query kay Joe ay sinusuri nang hindi nagpapakilala upang mapabuti ang predictive engine, habang iginagalang ang privacy ng user.",
         "sec3_legal_title": "3. Terms of Reference (SLA)",
-        "sec3_legal_p1": "Ang pagkakaloob ng mga pisikal na serbisyo at pagpapatupad ng techúúnical plumbing ay pinamamahalaan ng ORION Strategic Framework at ng Price Book. Sa pakikipag-ugnayan sa platform:",
+        "sec3_legal_p1": "Ang pagkakaloob ng mga pisikal na serbisyo at pagpapatupad ng technical plumbing ay pinamamahalaan ng ORION Strategic Framework at ng Price Book. Sa pakikipag-ugnayan sa platform:",
         "sec3_legal_li1": "Tinatanggap ng mga kliyente ang mga antas at tuntunión ng serbisyo ng Good/Better/Best na nakahanay sa mga pamantayan ng Lungsod ng San Jose.",
         "sec3_legal_li2": "Ang mga warranty sa paggawa at mga bahagi ay mahigpit na sumusunod sa CSLB Class C-36 License at mga UPC/CPC code.",
         "sec3_legal_li3": "Digital Diagnostic Condition: Ang mga AI-generated na ulat ay preliminary lamang. Kinakailangan ang on-site validation ng isang kwalipikadong technician para sa huling awtorisasyon.",
@@ -6734,14 +6734,14 @@ const translations = {
         "service_septic_title": "Septic Systems",
         "service_septic_desc": "Advanced environmental septic systems para sa off-grid at rural infrastructure.",
         "service_water_title": "Water Harvesting Systems",
-        "service_water_desc": "Estratehikong rainwater capture at greywater reuse techúúnical plumbing.",
+        "service_water_desc": "Estratehikong rainwater capture at greywater reuse technical plumbing.",
         "service_expansion_title": "System Expansions",
         "service_expansion_desc": "Estratehikong hydraulic expansion para sa lumalagong imprastraktura at multi-family units.",
-        "service_construction_title": "New Construction techúúnical plumbing",
-        "service_construction_desc": "End-to-end hydraulic techúúnical plumbing para sa mga bagong residential at commercial na gusali.",
+        "service_construction_title": "New Construction technical plumbing",
+        "service_construction_desc": "End-to-end hydraulic technical plumbing para sa mga bagong residential at commercial na gusali.",
         "service_repair_title": "Smart Repairs",
-        "service_repair_desc": "Emergency at scheduled techúúnical repairs gamit ang non-invasive diagnostic tools.",
-        "faq_title": "Q&A | Techúúnical Hub",
+        "service_repair_desc": "Emergency at scheduled technical repairs gamit ang non-invasive diagnostic tools.",
+        "faq_title": "Q&A | Technical Hub",
         "faq_cat_plumbing": "Mga Sistema ng Plumbing",
         "faq_cat_eco": "Eco-Plumbing Mix",
         "faq_cat_env": "Environmental Regulations",
@@ -6788,12 +6788,12 @@ const translations = {
         "sec2_title": "AI Integration at Computer Vision",
         "sec2_desc": "Gumagamit ang sistemang ORION ng mga proprietary neural network para sa non-invasive na pagtuklas ng tumagas at infrared diagnostics. Pinapayagan ng computer vision na i-map namin ang imprastraktura nang may katumpakan sa milimetro, na ino-optimize ang mga gastos at timeline ng pagpapatupad.",
         "sec3_title": "Strategic Workflow (ORION Framework)",
-        "sec3_desc": "Ang aming metodolohiya ay binuo sa katumpakan ng mga smart contract at real-time na pamamahala ng proyekto. Mula sa malalaking proyektong pang-industriya hanggang sa high-end na custom residential techúúnical plumbing, ang bawat hakbang ay inino-audit ng aming virtual technical coordinator na si Karla.",
+        "sec3_desc": "Ang aming metodolohiya ay binuo sa katumpakan ng mga smart contract at real-time na pamamahala ng proyekto. Mula sa malalaking proyektong pang-industriya hanggang sa high-end na custom residential technical plumbing, ang bawat hakbang ay inino-audit ng aming virtual technical coordinator na si Karla.",
         "sec4_title": "Mga Dynamic na Modelo ng Pagpapatupad",
         "sec4_desc": "Iniaangkop namin ang aming mga metodolohiyang B2B at B2C sa pamamagitan ng ORION Price Book v6.0 PRO. Nag-aalok kami ng mga 'Labor Only' na scheme para sa mga general contractor o 'Turnkey Projects' na may tatlong antas ng teknolohiya (Good/Better/Best), na ginagarantiyahan ang scalability at mga matibay na kontrata.",
         "cv_header_role": "Senior AI Solutions Specialist | C-36 Specialist | Project Manager",
         "cv_summary_title": "Buod ng Propesyonal",
-        "cv_summary_p": "C-36 Specialist at AI Solutions Specialist na may higit sa 21 taon ng multi-disciplinary na karanasan. Natatanging kakayahang tulayin ang agwat sa pagitan ng mga kumplikadong pisikal na sistema ng techúúnical plumbing at makabagong Artificial Intelligence. Propesyonal na may lisensya na may napatunayang track record sa pamamahala ng proyekto sa California at mga pag-audit sa kapaligiran ng ISO 14001.",
+        "cv_summary_p": "C-36 Specialist at AI Solutions Specialist na may higit sa 21 taon ng multi-disciplinary na karanasan. Natatanging kakayahang tulayin ang agwat sa pagitan ng mga kumplikadong pisikal na sistema ng technical plumbing at makabagong Artificial Intelligence. Propesyonal na may lisensya na may napatunayang track record sa pamamahala ng proyekto sa California at mga pag-audit sa kapaligiran ng ISO 14001.",
         "cv_exp_title": "Propesyonal na Karanasan",
         "cv_edu_title": "Edukasyon at Mga Sertipikasyon",
         "cv_skills_title": "Mga Teknikal na Kasanayan",
@@ -7102,7 +7102,7 @@ const translations = {
         "lp_f1": "Exact List",
         "lp_f1_d": "Know exactly what cheap materials to buy at your local hardware store.",
         "lp_f2": "100% Visual",
-        "lp_f2_d": "Interactive card design and detailed techúúnical illustrations by AI.",
+        "lp_f2_d": "Interactive card design and detailed technical illustrations by AI.",
         "lp_f3": "Zero Risk",
         "lp_f3_d": "PRO tips and clear safety instructions to avoid disasters or flooding.",
         "lp_f4": "Fast",
@@ -8212,8 +8212,8 @@ const translations = {
         "svc_15_good": "<strong>GOOD $750</strong><br>Heavy augering with 7/8 sectional electric cable.",
         "svc_15_better": "<strong>BETTER $975</strong><br>4000 PSI Hydro-Jetting. Eliminates scale and emulsified gárease.",
         "svc_15_best": "<strong>BEST $1,200</strong><br>Heavy jetting + HD camera inspection + 12-month RootX inhibitor application.",
-        "btn_view_detail": "View Techúúnical & Commercial Details",
-        "lbl_tech_specs": "Techúúnical Specifications",
+        "btn_view_detail": "View Technical & Commercial Details",
+        "lbl_tech_specs": "Technical Specifications",
         "nav_back": " Back to Catalog",
         "nav_nexus": "Trang chủ Nexus",
         "nav_orion": "Hệ sinh thi Orion",
@@ -10480,7 +10480,11 @@ if (typeof translations !== 'undefined') {
     });
 }
 
+let _mpIsSettingLanguage = false;
 function setLanguage(lang) {
+    if (_mpIsSettingLanguage) return;
+    _mpIsSettingLanguage = true;
+    try {
     if (!translations[lang]) lang = 'en';
     localStorage.setItem('morales_lang', lang);
 
@@ -10544,13 +10548,16 @@ function setLanguage(lang) {
         if (typeof window.renderOrionPricing === 'function') window.renderOrionPricing(lang);
         if (typeof window.renderDiyHub === 'function') window.renderDiyHub(lang);
         if (typeof window.filterLanguage === 'function') window.filterLanguage(lang);
-        if (typeof window.updateTexts === 'function') window.updateTexts(lang);
+        if (typeof window.updateTexts === 'function' && window.updateTexts !== setLanguage && window.updateTexts !== window.setLanguage) window.updateTexts(lang);
         if (typeof window.setCEOLang === 'function') window.setCEOLang(lang);
         if (typeof window.setCVLang === 'function') window.setCVLang(lang);
         if (typeof window.switchLang === 'function') window.switchLang(lang);
         window.dispatchEvent(new CustomEvent('languageChanged', { detail: lang }));
     } catch(e) {
         console.warn('Subpage language bridge error:', e);
+    }
+    } finally {
+        _mpIsSettingLanguage = false;
     }
 }
 /**
@@ -10897,7 +10904,7 @@ if (typeof window !== 'undefined') {
         }
     }
 
-    pingOrion();                        // Pre-warm immediately on page load
+    setTimeout(pingOrion, 5000);         // Pre-warm after initial render
     setInterval(pingOrion, INTERVAL);   // Keep alive every 10 minutes
 })();
 
@@ -11282,11 +11289,16 @@ function removeTypingIndicator(id) {
 function initWarpCanvas() {
     const canvas = document.getElementById('warp-canvas');
     if (!canvas) return;
+    // Skip heavy full-screen 60fps canvas on mobile or reduced-motion devices
+    if (window.innerWidth <= 768 || window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        canvas.style.display = 'none';
+        return;
+    }
 
     const ctx = canvas.getContext('2d');
 
     let W, H, cx, cy;
-    const STAR_COUNT = 400;
+    const STAR_COUNT = 120;
     const MAX_R = 1.5;
     const SPEED = 0.6; // slow, circular expansion like water
 
@@ -11374,16 +11386,34 @@ function initWarpCanvas() {
             ctx.fill();
         }
 
-        requestAnimationFrame(draw);
+        if (!document.hidden) {
+            warpRafId = requestAnimationFrame(draw);
+        } else {
+            warpRafId = null;
+        }
     }
 
+    let warpRafId = null;
+    document.addEventListener('visibilitychange', () => {
+        if (!document.hidden && !warpRafId && window.innerWidth > 768) {
+            draw();
+        }
+    });
+
     window.addEventListener('resize', () => {
+        if (window.innerWidth <= 768) {
+            canvas.style.display = 'none';
+            if (warpRafId) { cancelAnimationFrame(warpRafId); warpRafId = null; }
+            return;
+        }
+        canvas.style.display = '';
         resize();
         // Re-spread stars on resize so they fill the new dimensions
         for (let i = 0; i < stars.length; i++) {
             const ns = createStar(Math.random() * 0.8);
             Object.assign(stars[i], ns);
         }
+        if (!warpRafId && !document.hidden) draw();
     });
 
     draw();
@@ -11424,16 +11454,24 @@ document.addEventListener('DOMContentLoaded', () => {
     // Warp speed canvas
     initWarpCanvas();
 
-    // Parallax star layers on mouse move
-    const layers = document.querySelectorAll('.layer');
-    window.addEventListener('mousemove', (e) => {
-        const x = (e.clientX / window.innerWidth) - 0.5;
-        const y = (e.clientY / window.innerHeight) - 0.5;
-        layers.forEach((layer, i) => {
-            const depth = (i + 1) * 15;
-            layer.style.transform = `translate(${x * depth}px, ${y * depth}px)`;
-        });
-    });
+    // Parallax star layers on mouse move (desktop fine-pointer only)
+    if (window.matchMedia('(pointer: fine)').matches && window.innerWidth > 768) {
+        const layers = document.querySelectorAll('.layer');
+        let parallaxTicking = false;
+        window.addEventListener('mousemove', (e) => {
+            if (parallaxTicking) return;
+            parallaxTicking = true;
+            requestAnimationFrame(() => {
+                const x = (e.clientX / window.innerWidth) - 0.5;
+                const y = (e.clientY / window.innerHeight) - 0.5;
+                layers.forEach((layer, i) => {
+                    const depth = (i + 1) * 15;
+                    layer.style.transform = `translate3d(${x * depth}px, ${y * depth}px, 0)`;
+                });
+                parallaxTicking = false;
+            });
+        }, { passive: true });
+    }
 
         // -- PUBLIC CONTACT FORM SUBMISSION --
     window.submitPublicContact = async function(e) {
@@ -11513,19 +11551,17 @@ document.addEventListener('DOMContentLoaded', () => {
         }, 4000);
     }
 
-    // Default Language
-    const savedLang = localStorage.getItem('morales_lang') || 'en';
-    setLanguage(savedLang);
+    // Default Language already applied in primary DOMContentLoaded block above
 
-    // Link Nav - Fix: only prevent default for internal hash links
+    // Link Nav - Fix: only bind internal hash links that do not already have an inline onclick handler
     document.querySelectorAll('a[href^="#"]').forEach(link => {
+        if (link.hasAttribute('onclick')) return;
         link.addEventListener('click', (e) => {
             const href = link.getAttribute('href');
-            if (href.startsWith('#')) {
+            if (href && href.length > 1 && href.startsWith('#')) {
                 e.preventDefault();
                 navigate(href.substring(1));
             }
-            // External/Subfolder links (like docs/pricebook.html) will work normally
         });
     });
 
@@ -11559,15 +11595,6 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 
 
-//  COMPANY CARD MODAL 
-function toggleCompanyCard() {
-    const modal = document.getElementById('company-card-modal');
-    if (modal) {
-        modal.classList.toggle('active');
-    }
-}
-
-//  ORION ECOSYSTEM SUB-TABS 
 // ══ COMPANY CARD MODAL ══
 function toggleCompanyCard(forceClose) {
     const modal = document.getElementById('company-card-modal');
@@ -14875,17 +14902,33 @@ function updateDynamicTrustBar() {
     }
 }
 
-// Auto-inicializar las APIs Públicas al cargar la página
+// Auto-inicializar las APIs Públicas de forma diferida para no bloquear el primer renderizado
 document.addEventListener('DOMContentLoaded', () => {
-    initPublicWeatherTelemetry();
-    initPublicHolidayTelemetry();
-    initPublicSeismicTelemetry();
-    initPublicAQITelemetry();
-    initPublicWaterQualityTelemetry();
-    initPacificTimeSync();
-    initPublicSolarDispatchTelemetry();
-    initPublicVisitorGeoTelemetry();
     updateDynamicTrustBar();
+
+    const runTelemetry = () => {
+        const tasks = [
+            initPublicWeatherTelemetry,
+            initPublicHolidayTelemetry,
+            initPublicSeismicTelemetry,
+            initPublicAQITelemetry,
+            initPublicWaterQualityTelemetry,
+            initPacificTimeSync,
+            initPublicSolarDispatchTelemetry,
+            initPublicVisitorGeoTelemetry
+        ];
+        tasks.forEach((fn, idx) => {
+            setTimeout(() => {
+                try { if (typeof fn === 'function') fn(); } catch(e) {}
+            }, 800 + idx * 350);
+        });
+    };
+
+    if ('requestIdleCallback' in window) {
+        requestIdleCallback(runTelemetry, { timeout: 2500 });
+    } else {
+        setTimeout(runTelemetry, 1200);
+    }
     
     // Auto-open client portal schedule if redirected from subpage
     try {
@@ -17229,10 +17272,53 @@ window.closeTermsModal = window.closeTermsModal;
         });
     });
 
+
+    // [MP_QA_TRANSLATION_CONTAMINATION_FIX]
+    const cleanFixes = {
+        en: {
+            pricebook_desc: "Master C-36 Professional Plumbing Catalog with 15 Detailed Technical Services",
+            contact_form_msg: "Message / Describe your plumbing need..."
+        },
+        es: {
+            contact_sec_desc: "¿Tienes una emergencia o necesitas una cotización rápida? Llámanos directamente o envíanos un mensaje ahora.",
+            btn_eco_systems: "Sistemas Eco de Calentadores",
+            qs_heat_t1: "Calentadores Tankless",
+            qs_heat_t3: "Calentadores Heat Pump (Reembolsos)",
+            contact_form_msg: "Mensaje / Describe tu necesidad de plomería..."
+        },
+        hi: {
+            pricebook_desc: "15 विस्तृत तकनीकी सेवाओं के साथ मास्टर C-36 प्रोफेशनल प्लंबिंग कैटलॉग",
+            btn_eco_systems: "इको वॉटर हीटर सिस्टम",
+            qs_heat_t1: "टैंकलेस वॉटर हीटर",
+            qs_heat_t3: "हीट पंप वॉटर हीटर (छूट)",
+            contact_form_msg: "संदेश / अपनी प्लंबिंग आवश्यकता बताएं..."
+        },
+        zh: {
+            btn_eco_systems: "环保热水器系统",
+            qs_heat_t1: "即热式无水箱热水器",
+            qs_heat_t3: "热泵热水器（政府补贴）",
+            contact_form_msg: "留言 / 请描述您的管道需求..."
+        },
+        tl: {
+            btn_eco_systems: "Mga Eco Water Heater System",
+            qs_heat_t1: "Mga Tankless Water Heater",
+            qs_heat_t3: "Heat Pump Water Heaters (May Rebate)",
+            contact_form_msg: "Mensahe / Ilarawan ang iyong kailangan sa tubo..."
+        },
+        vi: {
+            btn_eco_systems: "Hệ thống Máy nước nóng Xanh",
+            qs_heat_t1: "Máy nước nóng Không bình chứa",
+            qs_heat_t3: "Máy nước nóng Bơm nhiệt (Ưu đãi)",
+            contact_form_msg: "Tin nhắn / Mô tả nhu cầu sửa ống nước của bạn..."
+        }
+    };
+    Object.keys(cleanFixes).forEach(l => {
+        if (translations[l]) Object.assign(translations[l], cleanFixes[l]);
+    });
+
     if (typeof window !== 'undefined') {
         window.translations = translations;
         window.setLanguage = setLanguage;
-        window.updateTexts = setLanguage;
     }
 
 })();

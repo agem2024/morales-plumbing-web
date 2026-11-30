@@ -19,7 +19,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=5.0">
     <title>Morales Plumbing | Plomería Inteligente San Jose, CA — AI-Integrated Services</title>
-    <meta name="description" content="Morales Plumbing — Líder en plomería inteligente en San Jose, CA. Diagnóstico por termografía, eco-retrofitting, diseño hidráulico e IA integrada. Licencia C-36 #1156542. <span data-i18n="call_cta_prefix">Llamar:</span> (669) 213-4422.">
+    <meta name="description" content="Morales Plumbing — Líder en plomería inteligente en San Jose, CA. Diagnóstico por termografía, eco-retrofitting, diseño hidráulico e IA integrada. Licencia C-36 #1156542. Llamar: (669) 213-4422.">
     <meta name="keywords" content="plomería San Jose CA, plumber San Jose, Morales Plumbing, Alex Espinosa, eco-retrofitting, heat pump, termografía, CSLB, C-36">
     <meta name="author" content="Alex G. Espinosa — Morales Plumbing">
     <link rel="canonical" href="https://www.morales-plumbing.com/">
@@ -234,7 +234,8 @@ html[data-motion="reduced"] #warp-canvas {
 }
 
     </style>
-    <link href="https://fonts.googleapis.com/css2?family=Aladin&family=Black+Ops+One&family=Orbitron:wght@400;700;900&family=Rajdhani:wght@700&family=Space+Grotesk:wght@300;400;700&family=Inter:wght@300;400;600;800&family=Permanent+Marker&display=swap" rel="stylesheet">
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@700&family=Space+Grotesk:wght@400;700&family=Inter:wght@400;600;800&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@700&family=Space+Grotesk:wght@400;700&family=Inter:wght@400;600;800&display=swap" rel="stylesheet"></noscript>
 
     <!-- Google Site Verification (Search Console) -->
     <meta name="google-site-verification" content="Y8N5zKJIsC5vb3_DjNXSsWI9_eGrrYwgPXQpQ_2Vj6A" />
@@ -329,7 +330,6 @@ html[data-motion="reduced"] #warp-canvas {
 
 
     <header role="banner">
-    <meta name="msvalidate.01" content="B3D32179CFB4EC1976183741DD332934" />
         <nav role="navigation" aria-label="Navegación principal">
             <!-- Mobile hamburger -->
             <button class="hamburger" id="hamburger-btn" aria-label="Abrir menú" aria-expanded="false" onclick="toggleMobileMenu()">
@@ -338,9 +338,9 @@ html[data-motion="reduced"] #warp-canvas {
                 <span class="ham-line"></span>
             </button>
             <div class="logo-container" onclick="navigate('home')" role="button" aria-label="Ir al inicio" tabindex="0">
-                <video autoplay muted loop class="nav-logo" playsinline poster="assets/logo_portada.png" style="width: 48px; height: 48px; border-radius: 50%; object-fit: cover; border: 2px solid #D4AF37;" oncanplay="this.play()" onloadedmetadata="this.muted = true">
-                    <source src="assets/morales_logo_video.mp4" type="video/mp4">
-                    <img src="assets/logo_portada.png" alt="Morales Plumbing" class="nav-logo" style="width: 48px; height: 48px; border-radius: 50%; object-fit: cover;">
+                <video preload="none" autoplay muted loop class="nav-logo" playsinline poster="assets/logo_portada.webp" style="width: 48px; height: 48px; border-radius: 50%; object-fit: cover; border: 2px solid #D4AF37;" oncanplay="if(window.innerWidth>768)this.play()" onloadedmetadata="this.muted = true">
+                    <source data-src="assets/morales_logo_video.mp4" type="video/mp4">
+                    <img loading="lazy" decoding="async" src="assets/logo_portada.webp" alt="Morales Plumbing" class="nav-logo" style="width: 48px; height: 48px; border-radius: 50%; object-fit: cover;">
                 </video>
                 <div class="brand-info">
                     <span class="brand-name">MORALES PLUMBING</span>
@@ -350,8 +350,8 @@ html[data-motion="reduced"] #warp-canvas {
             </div>
 
             <!-- Eye video — between brand and nav links -->
-            <video autoplay muted loop class="nav-eye-video" id="eye-trigger" playsinline preload="auto" onclick="toggleCompanyCard()" poster="assets/bg_eye_poster.webp" oncanplay="this.play()" onloadedmetadata="this.muted = true">
-                <source src="assets/bg_eye.mp4" type="video/mp4">
+            <video autoplay muted loop class="nav-eye-video" id="eye-trigger" playsinline preload="none" onclick="toggleCompanyCard()" poster="assets/bg_eye_poster.webp" oncanplay="if(window.innerWidth>768)this.play()" onloadedmetadata="this.muted = true">
+                <source data-src="assets/bg_eye.mp4" type="video/mp4">
             </video>
 
             <ul class="nav-links">
@@ -361,7 +361,7 @@ html[data-motion="reduced"] #warp-canvas {
                 
                 <!-- DROPDOWN FOR ORION TECH HUB -->
                 <li class="nav-dropdown" id="nav-dropdown-techhub">
-                    <a href="#" style="cursor: pointer; padding-right: 15px;" onclick="toggleTechHubDropdown(event); return false;">Tech Hub ▾</a>
+                    <a href="#" class="dropdown-toggle" style="cursor: pointer; padding-right: 15px;" onclick="toggleTechHubDropdown(event); return false;">Tech Hub ▾</a>
                     <div class="dropdown-content" id="techhub-dropdown">
                         <a href="#diy" onclick="navigate('diy'); return false;">
                             <strong data-i18n="diy_hub_title">Fix-It Hub</strong>
@@ -395,15 +395,15 @@ html[data-motion="reduced"] #warp-canvas {
                 </button>
             </div>
 
-            <div class="lang-dropdown-wrapper">
-                <button class="lang-btn active" id="current-lang-display" style="font-size: 0.75rem; padding: 6px 12px; width: 60px; text-align: center;">EN ▾</button>
-                <div class="lang-dropdown-content">
-                    <button class="lang-btn active" onclick="setLanguage('en'); document.getElementById('current-lang-display').innerText='EN ▾';" data-lang="en">EN - English</button>
-                    <button class="lang-btn" onclick="setLanguage('es'); document.getElementById('current-lang-display').innerText='ES ▾';" data-lang="es">ES - Español</button>
-                    <button class="lang-btn" onclick="setLanguage('hi'); document.getElementById('current-lang-display').innerText='HI ▾';" data-lang="hi">HI - हिन्दी</button>
-                    <button class="lang-btn" onclick="setLanguage('zh'); document.getElementById('current-lang-display').innerText='ZH ▾';" data-lang="zh">ZH - 中文</button>
-                    <button class="lang-btn" onclick="setLanguage('tl'); document.getElementById('current-lang-display').innerText='TL ▾';" data-lang="tl">TL - Tagalog</button>
-                    <button class="lang-btn" onclick="setLanguage('vi'); document.getElementById('current-lang-display').innerText='VI ▾';" data-lang="vi">VI - Tiếng Việt</button>
+            <div class="lang-dropdown-wrapper" id="lang-dropdown-wrapper">
+                <button type="button" class="lang-btn active" id="current-lang-display" onclick="toggleLangDropdown(event)" aria-haspopup="true" aria-expanded="false" style="font-size: 0.75rem; padding: 6px 12px; width: 60px; text-align: center;">EN ▾</button>
+                <div class="lang-dropdown-content" id="lang-dropdown-content">
+                    <button type="button" class="lang-btn active" onclick="selectLang('en', 'EN ▾')" data-lang="en">EN - English</button>
+                    <button type="button" class="lang-btn" onclick="selectLang('es', 'ES ▾')" data-lang="es">ES - Español</button>
+                    <button type="button" class="lang-btn" onclick="selectLang('hi', 'HI ▾')" data-lang="hi">HI - हिन्दी</button>
+                    <button type="button" class="lang-btn" onclick="selectLang('zh', 'ZH ▾')" data-lang="zh">ZH - 中文</button>
+                    <button type="button" class="lang-btn" onclick="selectLang('tl', 'TL ▾')" data-lang="tl">TL - Tagalog</button>
+                    <button type="button" class="lang-btn" onclick="selectLang('vi', 'VI ▾')" data-lang="vi">VI - Tiếng Việt</button>
                 </div>
             </div>
         </nav>
@@ -422,8 +422,8 @@ html[data-motion="reduced"] #warp-canvas {
                 <div class="hero-container">
                     <!-- ══ JINGLE AUDIO & TOGGLE ══ -->
                     <div style="text-align: center; margin-bottom: 15px;">
-                        <audio id="corporate-jingle" loop autoplay>
-                            <source id="jingle-source" src="assets/media/morales_jingle_es.mp4" type="audio/mp4">
+                        <audio id="corporate-jingle" loop preload="none">
+                            <source id="jingle-source" data-src="assets/media/morales_jingle_es.mp4" type="audio/mp4">
                         </audio>
                         <button id="jingle-toggle-btn" onclick="toggleJingle()" style="width: 44px; height: 44px; border-radius: 50%; background: rgba(212,175,55,0.15); border: 2px solid #D4AF37; color: #D4AF37; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; transition: all 0.3s ease; box-shadow: 0 0 15px rgba(212,175,55,0.4);" aria-label="Play/Pause Jingle" title="Corporate Jingle">
                             <!-- Play Icon -->
@@ -535,7 +535,7 @@ html[data-motion="reduced"] #warp-canvas {
                     <div style="background: rgba(10,25,47,0.8); border: 1px solid rgba(212,175,55,0.25); border-radius: 12px; padding: 1.5rem; display: flex; flex-direction: column; justify-content: space-between; gap: 1rem;">
                         <div>
                             <h3 style="color: #fff; font-size: 1.05rem; font-weight: 700; margin: 0 0 0.4rem;" data-i18n="qs_plumb_t1">Reparación de Tuberías & Re-Pipe</h3>
-                            <p style="color: #718096; font-size: 0.88rem; margin: 0;" data-i18n="qs_plumb_d1">Diagnóstico y sustitución profesional de tuberías rotas, obstruidías o corroídías con garantía C-36.</p>
+                            <p style="color: #718096; font-size: 0.88rem; margin: 0;" data-i18n="qs_plumb_d1">Diagnóstico y sustitución profesional de tuberías rotas, obstruidas o corroídas con garantía C-36.</p>
                         </div>
                         <div style="display: flex; gap: 8px; flex-wrap: wrap;">
                             <button onclick="openBookingWithService('svc_2');" style="flex: 1; min-width: 120px; background: #D4AF37; color: #0A192F; padding: 10px; border-radius: 8px; font-weight: 700; font-size: 0.88rem; border: none; cursor: pointer; text-align: center; transition: all 0.3s;" onmouseover="this.style.background='#c9a227'" onmouseout="this.style.background='#D4AF37'" data-i18n="qs_btn_book">Agendar Cita</button>
@@ -757,8 +757,8 @@ html[data-motion="reduced"] #warp-canvas {
                 <!-- Featured: Price Book -->
                 <div class="eco-card glass" data-app="pricebook">
                     <div class="eco-card-img">
-                        <video autoplay muted loop playsinline loading="lazy" oncanplay="this.play()" onloadedmetadata="this.muted = true">
-                            <source src="assets/pricebook_demo.mp4" type="video/mp4">
+                        <video preload="none" autoplay muted loop playsinline poster="assets/pricebook_demo_poster.webp" oncanplay="if(window.innerWidth>768)this.play()" onloadedmetadata="this.muted = true">
+                            <source data-src="assets/pricebook_demo.mp4" type="video/mp4">
                         </video>
                     </div>
                     <div class="eco-card-content">
@@ -832,7 +832,7 @@ html[data-motion="reduced"] #warp-canvas {
                 <!-- App 4: Diseño de Redes -->
                 <div class="eco-card glass" data-app="redes">
                     <div class="eco-card-img">
-                        <img src="assets/app_redes.png" alt="Hydraulic Design">
+                        <img loading="lazy" decoding="async" src="assets/app_redes.webp" alt="Hydraulic Design">
                     </div>
                     <div class="eco-card-content">
                         <h3 data-i18n="app_redes_title">Diseño de Redes Hidráulicas</h3>
@@ -846,7 +846,7 @@ html[data-motion="reduced"] #warp-canvas {
                 <!-- App 4: Tratamiento de Aguas -->
                 <div class="eco-card glass" data-app="tratamiento">
                     <div class="eco-card-img">
-                        <img src="assets/app_tratamiento.png" alt="Water Treatment">
+                        <img loading="lazy" decoding="async" src="assets/app_tratamiento.webp" alt="Water Treatment">
                     </div>
                     <div class="eco-card-content">
                         <h3 data-i18n="app_tratamiento_title">Sistemas de Tratamiento de Aguas</h3>
@@ -860,7 +860,7 @@ html[data-motion="reduced"] #warp-canvas {
                 <!-- App 5: Water Heaters -->
                 <div class="eco-card glass" data-app="heaters">
                     <div class="eco-card-img">
-                        <img src="assets/service_tankless.png" alt="Water Heaters">
+                        <img loading="lazy" decoding="async" src="assets/service_tankless.webp" alt="Water Heaters">
                     </div>
                     <div class="eco-card-content">
                         <h3 data-i18n="app_heaters_title">Calentadores de Agua Tankless</h3>
@@ -879,7 +879,7 @@ html[data-motion="reduced"] #warp-canvas {
                 <!-- COPPER -->
                 <div class="eco-card glass" data-app="copper">
                     <div class="eco-card-img">
-                        <img src="assets/service_copper_plumbing_1778369068107.png" alt="Copper Services">
+                        <img loading="lazy" decoding="async" src="assets/service_copper_plumbing_1778369068107.webp" alt="Copper Services">
                     </div>
                     <div class="eco-card-content">
                         <h3 data-i18n="service_copper_title">Renovaciones en Cobre</h3>
@@ -893,7 +893,7 @@ html[data-motion="reduced"] #warp-canvas {
                 <!-- SEPTIC -->
                 <div class="eco-card glass" data-app="septic">
                     <div class="eco-card-img">
-                        <img src="assets/service_septic_system_1778369053481.png" alt="Septic Systems">
+                        <img loading="lazy" decoding="async" src="assets/service_septic_system_1778369053481.webp" alt="Septic Systems">
                     </div>
                     <div class="eco-card-content">
                         <h3 data-i18n="service_septic_title">Sistemas Sépticos</h3>
@@ -907,7 +907,7 @@ html[data-motion="reduced"] #warp-canvas {
                 <!-- WATER REUSE -->
                 <div class="eco-card glass" data-app="water">
                     <div class="eco-card-img">
-                        <img src="assets/service_water_reuse_1778369083950.png" alt="Water Harvesting">
+                        <img loading="lazy" decoding="async" src="assets/service_water_reuse_1778369083950.webp" alt="Water Harvesting">
                     </div>
                     <div class="eco-card-content">
                         <h3 data-i18n="service_water_title">Recolección de Aguas</h3>
@@ -921,7 +921,7 @@ html[data-motion="reduced"] #warp-canvas {
                 <!-- EXPANSION -->
                 <div class="eco-card glass" data-app="expansion">
                     <div class="eco-card-img">
-                        <img src="assets/service_expansion_hydraulic_1778369313970.png" alt="System Expansions">
+                        <img loading="lazy" decoding="async" src="assets/service_expansion_hydraulic_1778369313970.webp" alt="System Expansions">
                     </div>
                     <div class="eco-card-content">
                         <h3 data-i18n="service_expansion_title">Ampliaciones</h3>
@@ -935,7 +935,7 @@ html[data-motion="reduced"] #warp-canvas {
                 <!-- NEW CONSTRUCTION -->
                 <div class="eco-card glass" data-app="construction">
                     <div class="eco-card-img">
-                        <img src="assets/service_new_construction_1778369331147.png" alt="New Construction">
+                        <img loading="lazy" decoding="async" src="assets/service_new_construction_1778369331147.webp" alt="New Construction">
                     </div>
                     <div class="eco-card-content">
                         <h3 data-i18n="service_construction_title">Obra Nueva</h3>
@@ -949,7 +949,7 @@ html[data-motion="reduced"] #warp-canvas {
                 <!-- SMART REPAIR -->
                 <div class="eco-card glass" data-app="repair">
                     <div class="eco-card-img">
-                        <img src="assets/service_smart_repair_1778369346415.png" alt="Smart Repair">
+                        <img loading="lazy" decoding="async" src="assets/service_smart_repair_1778369346415.webp" alt="Smart Repair">
                     </div>
                     <div class="eco-card-content">
                         <h3 data-i18n="service_repair_title">Reparación Smart</h3>
@@ -963,7 +963,7 @@ html[data-motion="reduced"] #warp-canvas {
                 <!-- FAQ / technical Hub Card -->
                 <div class="eco-card glass highlight-card" data-app="faq" style="border: 2px solid var(--primary);">
                     <div class="eco-card-img">
-                        <img src="assets/service_faq_hub_1778369361208.png" alt="FAQ Hub">
+                        <img loading="lazy" decoding="async" src="assets/service_faq_hub_1778369361208.webp" alt="FAQ Hub">
                     </div>
                     <div class="eco-card-content">
                         <h3 data-i18n="faq_title">Q&A | technical Hub</h3>
@@ -977,7 +977,7 @@ html[data-motion="reduced"] #warp-canvas {
                 <!-- Fix-It Hub Card (DIY) -->
                 <div class="eco-card glass highlight-card" data-app="diy" style="border: 2px solid var(--neon-lime);">
                     <div class="eco-card-img">
-                        <img src="assets/diy_hero_1778369346415.png" alt="Hazlo Tu Mismo Hub" onerror="this.src='assets/comic_ai.png'">
+                        <img loading="lazy" decoding="async" src="assets/service_smart_repair_1778369346415.webp" alt="Hazlo Tu Mismo Hub" onerror="this.src='assets/comic_ai.webp'">
                     </div>
                     <div class="eco-card-content">
                         <h3 data-i18n="eco_diy_title" style="color: var(--neon-lime);">Hazlo Tú Mismo (DIY)</h3>
@@ -1001,7 +1001,7 @@ html[data-motion="reduced"] #warp-canvas {
                 <!-- Card 0: Custom AI Diagnostic -->
                 <div class="diy-card glass" style="border: 1px solid var(--neon-lime); box-shadow: 0 0 15px rgba(0, 255, 170, 0.2);">
                     <div class="diy-icon-wrapper">
-                        <img src="assets/comic_ai.png" alt="AI Home Diagnostic" loading="lazy">
+                        <img src="assets/comic_ai.webp" alt="AI Home Diagnostic" loading="lazy">
                     </div>
                     <div class="diy-content">
                         <h3 data-i18n="diy_custom_title" style="color: var(--neon-lime);">Diagnóstico en Casa (AI)</h3>
@@ -1120,7 +1120,7 @@ html[data-motion="reduced"] #warp-canvas {
             <!-- Card 10 -->
                 <div class="diy-card glass">
                     <div class="diy-icon-wrapper">
-                        <img src="assets/service_tankless.png" alt="Tankless Flush" loading="lazy">
+                        <img src="assets/service_tankless.webp" alt="Tankless Flush" loading="lazy">
                     </div>
                     <div class="diy-content">
                         <h3 data-i18n="diy_tankless_flush_title">Tankless Heater Flush</h3>
@@ -1132,7 +1132,7 @@ html[data-motion="reduced"] #warp-canvas {
                 <!-- Card 11 -->
                 <div class="diy-card glass">
                     <div class="diy-icon-wrapper">
-                        <img src="assets/pb_svc_10.png" alt="Caulk Tub" loading="lazy">
+                        <img src="assets/pb_svc_10.webp" alt="Caulk Tub" loading="lazy">
                     </div>
                     <div class="diy-content">
                         <h3 data-i18n="diy_caulk_title">Re-Caulk Bathtub</h3>
@@ -1144,7 +1144,7 @@ html[data-motion="reduced"] #warp-canvas {
                 <!-- Card 12 -->
                 <div class="diy-card glass">
                     <div class="diy-icon-wrapper">
-                        <img src="assets/pb_svc_11.png" alt="Clean Aerator" loading="lazy">
+                        <img src="assets/pb_svc_11.webp" alt="Clean Aerator" loading="lazy">
                     </div>
                     <div class="diy-content">
                         <h3 data-i18n="diy_aerator_title">Clean Faucet Aerator</h3>
@@ -1156,7 +1156,7 @@ html[data-motion="reduced"] #warp-canvas {
                 <!-- Card 13 -->
                 <div class="diy-card glass">
                     <div class="diy-icon-wrapper">
-                        <img src="assets/pb_svc_12.png" alt="Washer Hoses" loading="lazy">
+                        <img src="assets/pb_svc_12.webp" alt="Washer Hoses" loading="lazy">
                     </div>
                     <div class="diy-content">
                         <h3 data-i18n="diy_washer_hose_title">Washer Hose Swap</h3>
@@ -1168,7 +1168,7 @@ html[data-motion="reduced"] #warp-canvas {
                 <!-- Card 14 -->
                 <div class="diy-card glass">
                     <div class="diy-icon-wrapper">
-                        <img src="assets/pb_svc_13.png" alt="Dishwasher Clog" loading="lazy">
+                        <img src="assets/pb_svc_13.webp" alt="Dishwasher Clog" loading="lazy">
                     </div>
                     <div class="diy-content">
                         <h3 data-i18n="diy_dishwasher_title">Dishwasher Drain</h3>
@@ -1180,7 +1180,7 @@ html[data-motion="reduced"] #warp-canvas {
                 <!-- Card 15 -->
                 <div class="diy-card glass">
                     <div class="diy-icon-wrapper">
-                        <img src="assets/pb_svc_14.png" alt="Showerhead" loading="lazy">
+                        <img src="assets/pb_svc_14.webp" alt="Showerhead" loading="lazy">
                     </div>
                     <div class="diy-content">
                         <h3 data-i18n="diy_showerhead_title">Showerhead Upgrade</h3>
@@ -1203,7 +1203,7 @@ html[data-motion="reduced"] #warp-canvas {
                 <!-- Morales Plumbing (MP) Series -->
                 <div class="podcast-group glass">
                     <div class="group-header">
-                        <img src="assets/app_mp.png" alt="MP" class="group-logo" loading="lazy">
+                        <img src="assets/app_mp.webp" alt="MP" class="group-logo" loading="lazy">
                         <h3 data-i18n="mp_podcasts_title">MP Ecosystem Series</h3>
                     </div>
                     <div class="podcast-list">
@@ -1215,7 +1215,7 @@ html[data-motion="reduced"] #warp-canvas {
                             <div class="pod-info">
                                 <span class="pod-badge deep-dive" data-i18n="pod_type_deep_dive">Deep Dive</span>
                                 <span class="pod-lang">EN</span>
-                                <h4 data-i18n="mp_pod_1_title">Silicon Valley AI transformás modern plumbing</h4>
+                                <h4 data-i18n="mp_pod_1_title">Silicon Valley AI transforma modern plumbing</h4>
                             </div>
                             <button class="pod-link pod-play-btn" data-audio="assets/podcasts/mp_pod_1.m4a" data-id="mp_pod_1" data-title-key="mp_pod_1_title" data-badge-key="pod_type_deep_dive" data-lang="EN" data-series="MP" onclick="playPodcast(this)">
                                 <span class="play-icon">▶</span> <span data-i18n="btn_listen">Listen Now</span>
@@ -1247,7 +1247,7 @@ html[data-motion="reduced"] #warp-canvas {
                 <!-- Estimator Pro (EP) Series -->
                 <div class="podcast-group glass">
                     <div class="group-header">
-                        <img src="assets/app_ep_mockup.png" alt="EP" class="group-logo">
+                        <img loading="lazy" decoding="async" src="assets/app_ep_mockup.webp" alt="EP" class="group-logo">
                         <h3 data-i18n="ep_podcasts_title">EP Estimator Pro Series</h3>
                     </div>
                     <div class="podcast-list">
@@ -1298,20 +1298,20 @@ html[data-motion="reduced"] #warp-canvas {
             <div style="text-align: center; margin-bottom: 50px;">
                 <!-- EN VERSION: Video + Infographics -->
                 <div class="lang-en" style="display: none;">
-                    <video controls preload="metadata" style="width: 100%; max-width: 900px; border-radius: 15px; border: 1px solid rgba(0,245,255,0.3); margin-bottom: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
+                    <video controls preload="none" style="width: 100%; max-width: 900px; border-radius: 15px; border: 1px solid rgba(0,245,255,0.3); margin-bottom: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
     <source src="assets/videos/ai_in_bluecollar_trades.mp4" type="video/mp4"></video>
                     <div style="display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; margin-top: 20px;">
-                        <img src="assets/images/morales_plumbing_ai_technology_infographic.webp" style="max-width: 250px; width: 100%; border-radius: 10px; border: 2px solid #D4AF37; background-color: #ffffff; padding: 5px; box-shadow: 0 5px 15px rgba(0,0,0,0.8);" alt="AI Technology">
-                        <img src="assets/images/morales_plumbing_aiintegrated_services.webp" style="max-width: 250px; width: 100%; border-radius: 10px; border: 2px solid #D4AF37; background-color: #ffffff; padding: 5px; box-shadow: 0 5px 15px rgba(0,0,0,0.8);" alt="AI Services">
+                        <img loading="lazy" decoding="async" src="assets/images/morales_plumbing_ai_technology_infographic.webp" style="max-width: 250px; width: 100%; border-radius: 10px; border: 2px solid #D4AF37; background-color: #ffffff; padding: 5px; box-shadow: 0 5px 15px rgba(0,0,0,0.8);" alt="AI Technology">
+                        <img loading="lazy" decoding="async" src="assets/images/morales_plumbing_aiintegrated_services.webp" style="max-width: 250px; width: 100%; border-radius: 10px; border: 2px solid #D4AF37; background-color: #ffffff; padding: 5px; box-shadow: 0 5px 15px rgba(0,0,0,0.8);" alt="AI Services">
                     </div>
                 </div>
 
                 <!-- ES VERSION: Video + Infographic -->
                 <div class="lang-es">
-                    <video controls preload="metadata" style="width: 100%; max-width: 900px; border-radius: 15px; border: 1px solid rgba(0,245,255,0.3); margin-bottom: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
+                    <video controls preload="none" style="width: 100%; max-width: 900px; border-radius: 15px; border: 1px solid rgba(0,245,255,0.3); margin-bottom: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
     <source src="assets/videos/morales_plumbing__innovacion.mp4" type="video/mp4"></video>
                     <div style="margin-top: 20px;">
-                        <img src="assets/images/innovacion_en_plomeria_con_ia.webp" style="max-width: 400px; width: 100%; border-radius: 10px; border: 2px solid #D4AF37; background-color: #ffffff; padding: 5px; box-shadow: 0 5px 15px rgba(0,0,0,0.8);" alt="Innovación IA">
+                        <img loading="lazy" decoding="async" src="assets/images/innovacion_en_plomeria_con_ia.webp" style="max-width: 400px; width: 100%; border-radius: 10px; border: 2px solid #D4AF37; background-color: #ffffff; padding: 5px; box-shadow: 0 5px 15px rgba(0,0,0,0.8);" alt="Innovación IA">
                     </div>
                 </div>
             </div>
@@ -1331,7 +1331,7 @@ html[data-motion="reduced"] #warp-canvas {
             <div class="services-grid">
                 <div class="service-card glass">
                     <div class="icon">
-                        <img src="assets/comic_shield.png" alt="Thermal Diagnostic" style="width: 80px; height: 80px; filter: drop-shadow(0 0 10px var(--neon-cyan));">
+                        <img loading="lazy" decoding="async" src="assets/comic_shield.webp" alt="Thermal Diagnostic" style="width: 80px; height: 80px; filter: drop-shadow(0 0 10px var(--neon-cyan));">
                     </div>
                     <h4 data-i18n="service_1">Diagnóstico por Termografía</h4>
                     <p data-i18n="service_1_desc">Detección de fugas no invasiva mediante imágenes térmicas de alta resolución y sensores acústicos.</p>
@@ -1339,7 +1339,7 @@ html[data-motion="reduced"] #warp-canvas {
                 </div>
                 <div class="service-card glass">
                     <div class="icon">
-                        <img src="assets/comic_eco.png" alt="Eco Retrofit" style="width: 80px; height: 80px; filter: drop-shadow(0 0 10px var(--neon-cyan));">
+                        <img loading="lazy" decoding="async" src="assets/comic_eco.webp" alt="Eco Retrofit" style="width: 80px; height: 80px; filter: drop-shadow(0 0 10px var(--neon-cyan));">
                     </div>
                     <h4 data-i18n="service_2">Eco-Retrofitting</h4>
                     <p data-i18n="service_2_desc">Modernización de sistemas con materiales eco-amigables y ahorro hídrico de alta eficiencia (ISO 14001).</p>
@@ -1347,7 +1347,7 @@ html[data-motion="reduced"] #warp-canvas {
                 </div>
                 <div class="service-card glass">
                     <div class="icon">
-                        <img src="assets/comic_ai.png" alt="Hydraulic Design" style="width: 80px; height: 80px; filter: drop-shadow(0 0 10px var(--neon-cyan));">
+                        <img loading="lazy" decoding="async" src="assets/comic_ai.webp" alt="Hydraulic Design" style="width: 80px; height: 80px; filter: drop-shadow(0 0 10px var(--neon-cyan));">
                     </div>
                     <h4 data-i18n="service_3">Diseño de Sistemas de Tuberías</h4>
                     <p data-i18n="service_3_desc">Planificación experta de redes hidráulicas de alta precisión para infraestructura residencial y comercial.</p>
@@ -1355,7 +1355,7 @@ html[data-motion="reduced"] #warp-canvas {
                 </div>
                 <div class="service-card glass">
                     <div class="icon">
-                        <img src="assets/service_copper_plumbing_1778369068107.png" alt="Elite Copper" style="width: 80px; height: 80px; border-radius: 50%; filter: drop-shadow(0 0 10px var(--neon-orange)); object-fit: cover;">
+                        <img loading="lazy" decoding="async" src="assets/service_copper_plumbing_1778369068107.webp" alt="Elite Copper" style="width: 80px; height: 80px; border-radius: 50%; filter: drop-shadow(0 0 10px var(--neon-orange)); object-fit: cover;">
                     </div>
                     <h4 data-i18n="service_copper_title">Renovaciones en Cobre</h4>
                     <p data-i18n="service_copper_desc">Instalaciones de cobre de alta precisión.</p>
@@ -1363,7 +1363,7 @@ html[data-motion="reduced"] #warp-canvas {
                 </div>
                 <div class="service-card glass">
                     <div class="icon">
-                        <img src="assets/service_septic_system_1778369053481.png" alt="Septic Systems" style="width: 80px; height: 80px; border-radius: 50%; filter: drop-shadow(0 0 10px var(--neon-lime)); object-fit: cover;">
+                        <img loading="lazy" decoding="async" src="assets/service_septic_system_1778369053481.webp" alt="Septic Systems" style="width: 80px; height: 80px; border-radius: 50%; filter: drop-shadow(0 0 10px var(--neon-lime)); object-fit: cover;">
                     </div>
                     <h4 data-i18n="service_septic_title">Sistemas Sépticos</h4>
                     <p data-i18n="service_septic_desc">Sistemas avanzados de tratamiento in-situ.</p>
@@ -1372,7 +1372,7 @@ html[data-motion="reduced"] #warp-canvas {
             
                 <div class="service-card glass">
                     <div class="icon">
-                        <img src="assets/service_wh.png" alt="Water Heaters" style="width: 80px; height: 80px; border-radius: 50%; filter: drop-shadow(0 0 10px var(--neon-cyan)); object-fit: cover;">
+                        <img loading="lazy" decoding="async" src="assets/service_wh.png" alt="Water Heaters" style="width: 80px; height: 80px; border-radius: 50%; filter: drop-shadow(0 0 10px var(--neon-cyan)); object-fit: cover;">
                     </div>
                     <h4 data-i18n="service_wh_title">Water Heaters</h4>
                     <p data-i18n="service_wh_desc">Mantenimiento, cambio e instalación.</p>
@@ -1380,7 +1380,7 @@ html[data-motion="reduced"] #warp-canvas {
                 </div>
                 <div class="service-card glass">
                     <div class="icon">
-                        <img src="assets/service_valves.png" alt="Valves and Cartridges" style="width: 80px; height: 80px; border-radius: 50%; filter: drop-shadow(0 0 10px var(--neon-lime)); object-fit: cover;">
+                        <img loading="lazy" decoding="async" src="assets/service_valves.png" alt="Valves and Cartridges" style="width: 80px; height: 80px; border-radius: 50%; filter: drop-shadow(0 0 10px var(--neon-lime)); object-fit: cover;">
                     </div>
                     <h4 data-i18n="service_valves_title">Válvulas y Cartuchos</h4>
                     <p data-i18n="service_valves_desc">Cambio de válvulas para duchas, tinas y lavabos.</p>
@@ -1388,7 +1388,7 @@ html[data-motion="reduced"] #warp-canvas {
                 </div>
                 <div class="service-card glass">
                     <div class="icon">
-                        <img src="assets/service_inspect.png" alt="Inspections" style="width: 80px; height: 80px; border-radius: 50%; filter: drop-shadow(0 0 10px var(--neon-blue)); object-fit: cover;">
+                        <img loading="lazy" decoding="async" src="assets/service_inspect.png" alt="Inspections" style="width: 80px; height: 80px; border-radius: 50%; filter: drop-shadow(0 0 10px var(--neon-blue)); object-fit: cover;">
                     </div>
                     <h4 data-i18n="service_inspect_title">Inspecciones</h4>
                     <p data-i18n="service_inspect_desc">Asesoría para viviendías nuevas, usadías y ampliaciones.</p>
@@ -1396,7 +1396,7 @@ html[data-motion="reduced"] #warp-canvas {
                 </div>
                 <div class="service-card glass">
                     <div class="icon">
-                        <img src="assets/service_training.png" alt="Training" style="width: 80px; height: 80px; border-radius: 50%; filter: drop-shadow(0 0 10px var(--neon-orange)); object-fit: cover;">
+                        <img loading="lazy" decoding="async" src="assets/service_training.png" alt="Training" style="width: 80px; height: 80px; border-radius: 50%; filter: drop-shadow(0 0 10px var(--neon-orange)); object-fit: cover;">
                     </div>
                     <h4 data-i18n="service_training_title">Capacitaciones</h4>
                     <p data-i18n="service_training_desc">Formación de personal para empresas asociadías.</p>
@@ -1404,7 +1404,7 @@ html[data-motion="reduced"] #warp-canvas {
                 </div>
                 <div class="service-card glass">
                     <div class="icon">
-                        <img src="assets/service_b2b.png" alt="B2B Partnerships" style="width: 80px; height: 80px; border-radius: 50%; filter: drop-shadow(0 0 10px var(--neon-purple)); object-fit: cover;">
+                        <img loading="lazy" decoding="async" src="assets/service_b2b.png" alt="B2B Partnerships" style="width: 80px; height: 80px; border-radius: 50%; filter: drop-shadow(0 0 10px var(--neon-purple)); object-fit: cover;">
                     </div>
                     <h4 data-i18n="service_b2b_title">Trabajos Especializados B2B</h4>
                     <p data-i18n="service_b2b_desc">Alianzas con empresas del trade para proyectos complejos.</p>
@@ -1421,14 +1421,14 @@ html[data-motion="reduced"] #warp-canvas {
                 </div>
                 <div class="manifesto-content">
                     <div class="m-block">
-                        <img src="assets/mision2.png" alt="Mission Morales Plumbing" style="width: 100%; height: 100%; min-height: 180px; object-fit: cover; border-radius: 12px; border: 2px solid var(--neon-cyan); box-shadow: 0 5px 15px rgba(0, 245, 255, 0.2);">
+                        <img loading="lazy" decoding="async" src="assets/mision2.png" alt="Mission Morales Plumbing" style="width: 100%; height: 100%; min-height: 180px; object-fit: cover; border-radius: 12px; border: 2px solid var(--neon-cyan); box-shadow: 0 5px 15px rgba(0, 245, 255, 0.2);">
                         <div style="display: flex; flex-direction: column; justify-content: center; height: 100%;">
                             <span class="m-title" data-i18n="mission_title">MISIÓN</span>
                             <p data-i18n="mission_desc">Liderar la industria mediante la integración de inteligencia artificial y tecnologías sostenibles, ofreciendo soluciones de alta precisión que protegen el medio ambiente.</p>
                         </div>
                     </div>
                     <div class="m-block">
-                        <img src="assets/vision1.png" alt="Vision Morales Plumbing" style="width: 100%; height: 100%; min-height: 180px; object-fit: cover; border-radius: 12px; border: 2px solid #D4AF37; box-shadow: 0 5px 15px rgba(212, 175, 55, 0.2);">
+                        <img loading="lazy" decoding="async" src="assets/vision1.png" alt="Vision Morales Plumbing" style="width: 100%; height: 100%; min-height: 180px; object-fit: cover; border-radius: 12px; border: 2px solid #D4AF37; box-shadow: 0 5px 15px rgba(212, 175, 55, 0.2);">
                         <div style="display: flex; flex-direction: column; justify-content: center; height: 100%;">
                             <span class="m-title" data-i18n="vision_title">VISIÓN</span>
                             <p data-i18n="vision_desc">Convertirnos en el estándar global de Plomería Técnica y futurista, donde la innovación constante defina caída proyecto de infraestructura inteligente.</p>
@@ -1576,9 +1576,9 @@ html[data-motion="reduced"] #warp-canvas {
         <div class="joe-window glass">
             <div class="joe-header">
                 <div class="joe-identity">
-                    <video autoplay loop muted playsinline preload="auto" poster="assets/susa_poster.webp" class="joe-avatar-small" style="object-fit: cover;" oncanplay="this.play()" onloadedmetadata="this.muted = true">
-    <source src="assets/susa.mp4" type="video/mp4">
-                        <img src="assets/susa_poster.webp" alt="Karla AI" class="joe-avatar-small">
+                    <video autoplay loop muted playsinline preload="none" poster="assets/susa_poster.webp" class="joe-avatar-small" style="object-fit: cover;" oncanplay="if(window.innerWidth>768)this.play()" onloadedmetadata="this.muted = true">
+    <source data-src="assets/susa.mp4" type="video/mp4">
+                        <img loading="lazy" decoding="async" src="assets/susa_poster.webp" alt="Karla AI" class="joe-avatar-small">
                     </video>
                     <div class="joe-status">
                         <span class="pulse"></span>
@@ -1601,9 +1601,9 @@ html[data-motion="reduced"] #warp-canvas {
         </div>
         <!-- Karla floating trigger — avatar icon -->
         <div class="joe-trigger" onclick="toggleJoe()" data-i18n-title="joe_trigger_title" title="Habla con Karla · Asistente Virtual Morales Plumbing">
-            <video autoplay loop muted playsinline preload="auto" poster="assets/susa_poster.webp" style="width: 100%; height: 100%; border-radius: 50%; object-fit: cover; display: block;" oncanplay="this.play()" onloadedmetadata="this.muted = true">
-    <source src="assets/susa.mp4" type="video/mp4">
-                            <img src="assets/susa_poster.webp" alt="Karla AI" style="width: 100%; height: 100%; border-radius: 50%; object-fit: cover;">
+            <video autoplay loop muted playsinline preload="none" poster="assets/susa_poster.webp" style="width: 100%; height: 100%; border-radius: 50%; object-fit: cover; display: block;" oncanplay="if(window.innerWidth>768)this.play()" onloadedmetadata="this.muted = true">
+    <source data-src="assets/susa.mp4" type="video/mp4">
+                            <img loading="lazy" decoding="async" src="assets/susa_poster.webp" alt="Karla AI" style="width: 100%; height: 100%; border-radius: 50%; object-fit: cover;">
                         </video>
         </div>
     </div>
@@ -1746,7 +1746,7 @@ html[data-motion="reduced"] #warp-canvas {
     <div class="print-copyright-block" aria-hidden="true" data-i18n="footer_print_copyright">
         &#9400; Copyright 2026 Morales Plumbing™ · Todos los derechos reservados · Propiedad intelectual de Alex Espinosa ·
         Marca registrada. Prohibida la reproducción total o parcial sin autorización escrita del titular.
-        San Jose, CA · moralesplumbing.com
+        San Jose, CA · www.morales-plumbing.com
     </div>
 
     <!-- ── PRINT ONLY: diagonal watermark ── -->
@@ -1846,7 +1846,7 @@ html[data-motion="reduced"] #warp-canvas {
                 </div>
                 <div id="zip-coverage-badge" style="display: none; font-size: 0.8rem; padding: 6px 12px; border-radius: 4px; background: rgba(57,255,20,0.1); border: 1px solid var(--neon-lime); color: var(--neon-lime);"></div>
                 <input type="email" id="pc-email" name="email" placeholder="Email" data-i18n="contact_form_email" style="background: rgba(0,0,0,0.5); border: 1px solid rgba(0,245,255,0.2); border-radius: 6px; padding: 12px; color: #fff; font-family: 'Inter', sans-serif;">
-                <textarea id="pc-message" name="message" rows="3" required placeholder="Message" data-i18n="contact_form_másg" style="background: rgba(0,0,0,0.5); border: 1px solid rgba(0,245,255,0.2); border-radius: 6px; padding: 12px; color: #fff; font-family: 'Inter', sans-serif; resize: vertical;"></textarea>
+                <textarea id="pc-message" name="message" rows="3" required placeholder="Message" data-i18n="contact_form_msg" style="background: rgba(0,0,0,0.5); border: 1px solid rgba(0,245,255,0.2); border-radius: 6px; padding: 12px; color: #fff; font-family: 'Inter', sans-serif; resize: vertical;"></textarea>
                 <div style="display: flex; justify-content: center; margin-top: 0.5rem;">
                     <button type="submit" id="pc-btn" class="btn btn-primary" data-i18n="contact_form_submit" style="padding: 10px 35px; font-size: 0.95rem; text-transform: uppercase; letter-spacing: 1px; border-radius: 6px;">Send Message</button>
                 </div>
@@ -1872,8 +1872,8 @@ html[data-motion="reduced"] #warp-canvas {
         <div class="footer-layout-split" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 40px; margin-top: 2rem; background: rgba(0,0,0,0.3); padding: 30px; border-radius: 15px; border: 1px solid rgba(0,245,255,0.1);">
             <!-- LEFT SIDE: VIDEO -->
             <div class="footer-left" style="flex: 1; min-width: 300px; max-width: 450px;">
-                <video autoplay loop muted playsinline preload="metadata" poster="assets/urgente_llamada_poster.webp" style="width: 100%; border-radius: 10px; box-shadow: 0 0 20px rgba(0,245,255,0.15); border: 1px solid var(--neon-cyan); object-fit: cover;" oncanplay="this.play()" onloadedmetadata="this.muted = true">
-                    <source src="assets/urgente_llamada.mp4" type="video/mp4">
+                <video autoplay loop muted playsinline preload="none" poster="assets/urgente_llamada_poster.webp" style="width: 100%; border-radius: 10px; box-shadow: 0 0 20px rgba(0,245,255,0.15); border: 1px solid var(--neon-cyan); object-fit: cover;" oncanplay="if(window.innerWidth>768)this.play()" onloadedmetadata="this.muted = true">
+                    <source data-src="assets/urgente_llamada.mp4" type="video/mp4">
                 </video>
             </div>
             
@@ -2030,16 +2030,21 @@ html[data-motion="reduced"] #warp-canvas {
     (function() {
         if (!localStorage.getItem('mp_cookie_consent')) {
             const banner = document.getElementById('cookie-banner');
-            if (banner) banner.style.display = 'flex';
+            if (banner) {
+                banner.style.display = 'flex';
+                document.body.classList.add('cookie-banner-open');
+            }
         }
     })();
     function acceptCookies() {
         localStorage.setItem('mp_cookie_consent', 'accepted');
         const b = document.getElementById('cookie-banner'); if(b) b.style.display = 'none';
+        document.body.classList.remove('cookie-banner-open');
     }
     function declineCookies() {
         localStorage.setItem('mp_cookie_consent', 'declined');
         const b = document.getElementById('cookie-banner'); if(b) b.style.display = 'none';
+        document.body.classList.remove('cookie-banner-open');
     }
     // Privacy modal
     function openPrivacyModal() {
@@ -2050,7 +2055,7 @@ html[data-motion="reduced"] #warp-canvas {
         document.getElementById('privacy-modal').style.display = 'none';
         document.body.style.overflow = '';
     }
-    // Termás modal
+    // Terms modal
     function openTermsModal() {
         document.getElementById('terms-modal').style.display = 'block';
         document.body.style.overflow = 'hidden';
@@ -2082,12 +2087,12 @@ html[data-motion="reduced"] #warp-canvas {
         <div class="portal-box">
             <div class="portal-header" style="flex-wrap: wrap; align-items: flex-start;">
                 <div class="portal-header-left" style="display: flex; gap: 15px; align-items: center; background: rgba(10, 15, 30, 0.5); padding: 10px 15px; border-radius: 12px; border: 1px solid rgba(0, 245, 255, 0.15); box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);">
-                    <img src="assets/logo_portada.png" alt="Morales Plumbing" style="width: 55px; height: 55px; object-fit: contain; filter: drop-shadow(0 0 8px rgba(0, 245, 255, 0.6));">
+                    <img loading="lazy" decoding="async" src="assets/logo_portada.webp" alt="Morales Plumbing" style="width: 55px; height: 55px; object-fit: contain; filter: drop-shadow(0 0 8px rgba(0, 245, 255, 0.6));">
                     <div>
                         <h2 data-i18n="portal_header_title" style="margin-bottom: 2px;">Morales Plumbing ORION Client Portal</h2>
                         <div style="font-family: 'Orbitron', monospace; font-size: 0.8rem; color: #a0aec0; margin-bottom: 5px;">C-36 #1156542</div>
                         <div class="portal-clearance" style="font-size: 0.8rem; font-family: 'Orbitron', monospace; color: var(--neon-cyan); display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
-                            <span><img src="assets/icon_plumber_sat.png" style="width: 16px; vertical-align: middle; margin-right: 5px; filter: drop-shadow(0 0 5px rgba(0, 245, 255, 0.5));"><span data-i18n="portal_clearance_lbl">SECURITY CLEARANCE: LEVEL 3 CLIENT ACCESS</span></span>
+                            <span><img loading="lazy" decoding="async" src="assets/icon_plumber_sat.webp" style="width: 16px; vertical-align: middle; margin-right: 5px; filter: drop-shadow(0 0 5px rgba(0, 245, 255, 0.5));"><span data-i18n="portal_clearance_lbl">SECURITY CLEARANCE: LEVEL 3 CLIENT ACCESS</span></span>
                             <span style="background: rgba(0, 245, 255, 0.1); padding: 2px 8px; border-radius: 4px; border: 1px solid var(--neon-cyan); font-size: 0.7rem;" data-i18n="portal_permissions_lbl">PERMISSIONS: READ / WRITE / APPOINTMENT</span>
                         </div>
                     </div>
@@ -2148,12 +2153,12 @@ html[data-motion="reduced"] #warp-canvas {
                                 <p style="color: #fff; font-size: 0.85rem; margin: 0; text-shadow: 0 1px 3px #000;" data-i18n="joe_banner_desc">Agenda citas, consulta tu saldo o reporta problemas al instante con inteligencia artificial.</p>
                             </div>
                         </div>
-                        <button class="portal-btn portal-btn-primary" style="white-space: nowrap; font-size: 0.9rem;" onclick="closeClientPortal(); toggleJoeChat();" data-i18n="btn_talk_to_joe">Hablar con Sofia Lin</button>
+                        <button class="portal-btn portal-btn-primary" style="white-space: nowrap; font-size: 0.9rem;" onclick="closeClientPortal(); toggleJoe();" data-i18n="btn_talk_to_joe">Hablar con Sofia Lin</button>
                     </div>
 
                     <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 20px;">
                         <div style="background: rgba(0,0,0,0.4); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.1);">
-                            <h3 style="font-family:'Orbitron', sans-serif; font-size:1rem; color:var(--neon-cyan); margin-bottom:10px; text-shadow: 0 0 5px var(--neon-cyan);" data-i18n="dash_active_appointments">Mis Citas Agendadías</h3>
+                            <h3 style="font-family:'Orbitron', sans-serif; font-size:1rem; color:var(--neon-cyan); margin-bottom:10px; text-shadow: 0 0 5px var(--neon-cyan);" data-i18n="dash_active_appointments">Mis Citas Agendadas</h3>
                             <div id="portal-appointments-list"></div>
                         </div>
                         <div style="background: rgba(0,0,0,0.4); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.1);">
@@ -2650,7 +2655,7 @@ html[data-motion="reduced"] #warp-canvas {
                 <span class="player-badge deep-dive" id="player-badge" data-i18n="pod_type_deep_dive">Deep Dive</span>
                 <span class="player-lang" id="player-lang">EN</span>
                 <div class="player-title-info">
-                    <h5 id="player-title" data-i18n="mp_pod_1_title">Silicon Valley AI transformás modern plumbing</h5>
+                    <h5 id="player-title" data-i18n="mp_pod_1_title">Silicon Valley AI transforma modern plumbing</h5>
                     <span id="player-series" class="player-series-lbl">MP Series</span>
                 </div>
             </div>
@@ -2711,16 +2716,39 @@ html[data-motion="reduced"] #warp-canvas {
 
     // ── Tech Hub Dropdown Toggle (touch-friendly) ──
     function toggleTechHubDropdown(e) {
-        e.stopPropagation();
+        if (e) { e.preventDefault(); e.stopPropagation(); }
         const dropdown = document.getElementById('techhub-dropdown');
-        const isOpen = dropdown.classList.toggle('dropdown-open');
+        if (dropdown) dropdown.classList.toggle('dropdown-open');
     }
-    // Close dropdown when clicking outside
+    // ── Language Dropdown Toggle (touch-friendly) ──
+    function toggleLangDropdown(e) {
+        if (e) { e.preventDefault(); e.stopPropagation(); }
+        const wrapper = document.getElementById('lang-dropdown-wrapper');
+        const btn = document.getElementById('current-lang-display');
+        if (wrapper) {
+            const isOpen = wrapper.classList.toggle('lang-open');
+            if (btn) btn.setAttribute('aria-expanded', isOpen);
+        }
+    }
+    function selectLang(lang, label) {
+        if (typeof setLanguage === 'function') setLanguage(lang);
+        const btn = document.getElementById('current-lang-display');
+        if (btn) { btn.innerText = label; btn.setAttribute('aria-expanded', 'false'); }
+        const wrapper = document.getElementById('lang-dropdown-wrapper');
+        if (wrapper) wrapper.classList.remove('lang-open');
+    }
+    // Close dropdowns when clicking outside
     document.addEventListener('click', function(e) {
         const wrapper = document.getElementById('nav-dropdown-techhub');
         if (wrapper && !wrapper.contains(e.target)) {
             const dropdown = document.getElementById('techhub-dropdown');
             if (dropdown) dropdown.classList.remove('dropdown-open');
+        }
+        const langWrap = document.getElementById('lang-dropdown-wrapper');
+        if (langWrap && !langWrap.contains(e.target)) {
+            langWrap.classList.remove('lang-open');
+            const btn = document.getElementById('current-lang-display');
+            if (btn) btn.setAttribute('aria-expanded', 'false');
         }
     });
 
@@ -2796,7 +2824,7 @@ html[data-motion="reduced"] #warp-canvas {
                   "qs_tab_repipe": "Re-Tubería",
                   "qs_tab_ai": "Diagnóstico IA",
                   "qs_plumb_t1": "Reparación de Tuberías",
-                  "qs_plumb_d1": "Diagnóstico y reparación profesional de tuberías rotas, obstruidías o con fugas en su hogar.",
+                  "qs_plumb_d1": "Diagnóstico y reparación profesional de tuberías rotas, obstruidas o con fugas en su hogar.",
                   "qs_btn_call": "Ver Detalles",
                   "qs_plumb_t2": "Emergencias 24/7",
                   "qs_plumb_d2": "Inundaciones, tuberías rotas o pérdida de agua. Respondemos en San José sin costo de evaluación.",
@@ -2903,31 +2931,29 @@ html[data-motion="reduced"] #warp-canvas {
         }
     }
 
-    // Attempt autoplay on load with interaction fallback
+    // Jingle preload disabled: only loads when user explicitly taps #jingle-toggle-btn
     window.addEventListener('DOMContentLoaded', () => {
         if (jingleAudio) {
-            const currentLang = localStorage.getItem('morales_lang') || 'es';
-            jingleAudio.src = currentLang === 'en' ? 'assets/media/morales_jingle_en.mp4' : 'assets/media/morales_jingle_es.mp4';
-            jingleAudio.load();
             jingleAudio.volume = 0.5;
-            jingleAudio.play().then(() => {
-                jingleIsPlaying = true;
-                updateJingleUI(true);
-            }).catch(() => {
-                jingleIsPlaying = false;
-                updateJingleUI(false);
-                const unlockAudio = () => {
-                    jingleAudio.play().then(() => {
-                        jingleIsPlaying = true;
-                        updateJingleUI(true);
-                    }).catch(() => {});
-                    window.removeEventListener('click', unlockAudio);
-                    window.removeEventListener('touchstart', unlockAudio);
-                    window.removeEventListener('keydown', unlockAudio);
-                };
-                window.addEventListener('click', unlockAudio, { once: true });
-                window.addEventListener('touchstart', unlockAudio, { once: true });
-                window.addEventListener('keydown', unlockAudio, { once: true });
+            updateJingleUI(false);
+        }
+        // Load decorative autoplay videos ONLY on desktop (>768px) after initial paint; mobile keeps WebP posters (0 MB video transfer)
+        if (window.innerWidth > 768) {
+            setTimeout(() => {
+                document.querySelectorAll('video source[data-src]').forEach(s => {
+                    s.setAttribute('src', s.dataset.src);
+                    const v = s.closest('video');
+                    if (v) {
+                        v.muted = true;
+                        try { v.load(); v.play().catch(() => {}); } catch(e) {}
+                    }
+                });
+            }, 250);
+        } else {
+            document.querySelectorAll('video[autoplay]').forEach(v => {
+                v.removeAttribute('autoplay');
+                v.preload = 'none';
+                try { v.pause(); } catch(e) {}
             });
         }
     });
@@ -2966,22 +2992,12 @@ html[data-motion="reduced"] #warp-canvas {
     if (typeof originalSetLanguage === 'function') {
         window.setLanguage = function(lang) {
             originalSetLanguage(lang);
-            if (jingleSource && jingleAudio) {
-                const wasPlaying = !jingleAudio.paused;
+            if (jingleSource && jingleAudio && !jingleAudio.paused) {
                 const time = jingleAudio.currentTime;
-                
-                if (lang === 'en') {
-                    jingleAudio.src = 'assets/media/morales_jingle_en.mp4';
-                } else {
-                    // Default to ES for anything else
-                    jingleAudio.src = 'assets/media/morales_jingle_es.mp4';
-                }
-                
+                jingleAudio.src = lang === 'en' ? 'assets/media/morales_jingle_en.mp4' : 'assets/media/morales_jingle_es.mp4';
                 jingleAudio.load();
-                jingleAudio.currentTime = time; // attempt to keep sync
-                if (wasPlaying) {
-                    jingleAudio.play().catch(e => updateJingleUI(false));
-                }
+                jingleAudio.currentTime = time;
+                jingleAudio.play().catch(() => updateJingleUI(false));
             }
         };
     }
