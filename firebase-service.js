@@ -38,15 +38,106 @@ async function initFirebase() {
 // ─── AUTH ────────────────────────────────────────────────────────────────────
 async function signInUser() {
     return new Promise((resolve) => {
-        _auth.onAuthStateChanged(async (user) => {
+        const unsub = _auth.onAuthStateChanged(async (user) => {
+            unsub();
             if (user) {
                 _currentUser = user;
                 resolve(user);
             } else {
-                try { let result = await _auth.signInAnonymously(); _currentUser = result.user; resolve(result.user); } catch (e) { console.warn('[Firebase] signInAnonymously failed:', e.message); resolve(null); }
+                try {
+                    const result = await _auth.signInAnonymously();
+                    _currentUser = result.user;
+                    resolve(result.user);
+                } catch (e) {
+                    console.warn('[Firebase] signInAnonymously failed:', e.message);
+                    resolve(null);
+                }
             }
         });
     });
+}
+
+async function signInWithEmail(email, password) {
+    if (!_auth) {
+        const ok = await initFirebase();
+        if (!ok || !_auth) throw new Error('Firebase Auth no disponible en este momento.');
+    }
+    const cred = await _auth.signInWithEmailAndPassword(email, password);
+    _currentUser = cred.user;
+    const profile = await loadUserProfile();
+    const merged = {
+        ...profile,
+        uid: cred.user.uid,
+        email: cred.user.email || email,
+        name: profile.name || cred.user.displayName || email.split('@')[0],
+        membership: profile.membershipVerified ? (profile.membership || 'free') : 'free',
+        isLoggedIn: true
+    };
+    localStorage.setItem('morales_client_profile', JSON.stringify(merged));
+    localStorage.setItem('morales_user_profile', JSON.stringify(merged));
+    return { user: cred.user, profile: merged };
+}
+
+async function signUpWithEmail(email, password, extraData = {}) {
+    if (!_auth) {
+        const ok = await initFirebase();
+        if (!ok || !_auth) throw new Error('Firebase Auth no disponible en este momento.');
+    }
+    const cred = await _auth.createUserWithEmailAndPassword(email, password);
+    _currentUser = cred.user;
+    if (extraData.name && typeof cred.user.updateProfile === 'function') {
+        try { await cred.user.updateProfile({ displayName: extraData.name }); } catch (e) {}
+    }
+    const profile = {
+        uid: cred.user.uid,
+        name: extraData.name || '',
+        phone: extraData.phone || '',
+        email: cred.user.email || email,
+        accountType: extraData.accountType || 'standard',
+        requestedPlan: extraData.requestedPlan || 'free',
+        membership: 'free',
+        membershipVerified: false,
+        isLoggedIn: true,
+        createdAt: new Date().toISOString(),
+        updatedAt: new Date().toISOString()
+    };
+    if (_firebaseReady && _db) {
+        await _db.collection('user_profiles').doc(cred.user.uid).set(profile, { merge: true });
+    }
+    localStorage.setItem('morales_client_profile', JSON.stringify(profile));
+    localStorage.setItem('morales_user_profile', JSON.stringify(profile));
+    return { user: cred.user, profile };
+}
+
+async function signOutEmailUser() {
+    if (_auth) {
+        await _auth.signOut();
+    }
+    _currentUser = null;
+    const existing = JSON.parse(localStorage.getItem('morales_client_profile') || '{}');
+    existing.isLoggedIn = false;
+    existing.membership = 'free';
+    existing.membershipVerified = false;
+    localStorage.setItem('morales_client_profile', JSON.stringify(existing));
+    localStorage.setItem('morales_user_profile', JSON.stringify(existing));
+    if (_auth) {
+        try {
+            const anon = await _auth.signInAnonymously();
+            _currentUser = anon.user;
+        } catch (e) {}
+    }
+}
+
+async function sendPasswordReset(email) {
+    if (!_auth) {
+        const ok = await initFirebase();
+        if (!ok || !_auth) throw new Error('Firebase Auth no disponible.');
+    }
+    await _auth.sendPasswordResetEmail(email);
+}
+
+function getCurrentUser() {
+    return _auth?.currentUser || _currentUser || null;
 }
 
 function getCurrentUserId() {
@@ -62,11 +153,20 @@ function generateAnonId() {
 // ─── USER PROFILE ────────────────────────────────────────────────────────────
 async function saveUserProfile(profileData) {
     const uid = getCurrentUserId();
-    const profile = { ...profileData, uid, updatedAt: new Date().toISOString() };
+    const safeData = { ...profileData };
+    // Seguridad P0: el cliente nunca puede escribir planes pagos sin verificacion del servidor
+    if (safeData.membership && safeData.membership !== 'free' && !safeData.membershipVerified) {
+        delete safeData.membership;
+    }
+    delete safeData.membershipVerified;
+
+    const existing = JSON.parse(localStorage.getItem('morales_client_profile') || '{}');
+    const profile = { ...existing, ...safeData, uid, updatedAt: new Date().toISOString() };
+    localStorage.setItem('morales_client_profile', JSON.stringify(profile));
     localStorage.setItem('morales_user_profile', JSON.stringify(profile));
     if (_firebaseReady && _db) {
         try {
-            await _db.collection('user_profiles').doc(uid).set(profile, { merge: true });
+            await _db.collection('user_profiles').doc(uid).set(safeData, { merge: true });
         } catch (e) { console.warn('[Firebase] Profile save failed:', e.message); }
     }
     return profile;
@@ -79,12 +179,18 @@ async function loadUserProfile() {
             const doc = await _db.collection('user_profiles').doc(uid).get();
             if (doc.exists) {
                 const data = doc.data();
-                localStorage.setItem('morales_user_profile', JSON.stringify(data));
-                return data;
+                const normalized = {
+                    ...data,
+                    membership: data.membershipVerified ? (data.membership || 'free') : 'free',
+                    isLoggedIn: Boolean(_auth?.currentUser && !_auth.currentUser.isAnonymous)
+                };
+                localStorage.setItem('morales_client_profile', JSON.stringify(normalized));
+                localStorage.setItem('morales_user_profile', JSON.stringify(normalized));
+                return normalized;
             }
         } catch (e) { console.warn('[Firebase] Profile load failed:', e.message); }
     }
-    return JSON.parse(localStorage.getItem('morales_user_profile') || '{}');
+    return JSON.parse(localStorage.getItem('morales_client_profile') || localStorage.getItem('morales_user_profile') || '{}');
 }
 
 // ─── CONFIRMATION CODE SYSTEM ────────────────────────────────────────────────
@@ -130,8 +236,8 @@ async function createAndSendConfirmationCode(appointmentId, clientData) {
     // Option 1: WhatsApp to CLIENT (opens wa.me with their number)
     const phoneDigits = (clientData.phone || '').replace(/\D/g, '');
     const waMsg_client = lang === 'es'
-        ? `Hola ${clientData.name}!%0A%0ATu c%C3%B3digo de confirmaci%C3%B3n para tu cita con Morales Plumbing es:%0A%0A*${code}*%0A%0AProporciona este c%C3%B3digo a Joe AI en la p%C3%A1gina para confirmar tu cita.%0AV%C3%A1lido por 30 minutos.%0A%0AMorales Plumbing · (669) 213-4422`
-        : `Hello ${clientData.name}!%0A%0AYour Morales Plumbing appointment confirmation code is:%0A%0A*${code}*%0A%0AProvide this code to Joe AI on the website to confirm your appointment.%0AValid for 30 minutes.%0A%0AMorales Plumbing · (669) 213-4422`;
+        ? `Hola ${clientData.name}!%0A%0ATu c%C3%B3digo de confirmaci%C3%B3n para tu cita con Morales Plumbing es:%0A%0A*${code}*%0A%0AProporciona este c%C3%B3digo a Karla AI en la p%C3%A1gina para confirmar tu cita.%0AV%C3%A1lido por 30 minutos.%0A%0AMorales Plumbing · (669) 213-4422`
+        : `Hello ${clientData.name}!%0A%0AYour Morales Plumbing appointment confirmation code is:%0A%0A*${code}*%0A%0AProvide this code to Karla AI on the website to confirm your appointment.%0AValid for 30 minutes.%0A%0AMorales Plumbing · (669) 213-4422`;
 
     // Option 2: WhatsApp to ADMIN (Alex) with full details + code
     const waMsg_admin = `NUEVA CITA PENDIENTE%0A%0AORION Booking System%0A%0ACliente: ${clientData.name}%0ATel: ${clientData.phone}%0ADirección: ${clientData.address || 'N/A'}%0AServicio: ${clientData.service}%0AFecha: ${clientData.date}%0AHora: ${clientData.time}%0ANotas: ${clientData.notes || 'Ninguna'}%0A%0ACódigo enviado al cliente: *${code}*%0AID Cita: ${appointmentId}%0A%0AEsperar confirmación del cliente.`;
@@ -190,6 +296,7 @@ async function verifyConfirmationCode(appointmentId, enteredCode) {
             });
             await _db.collection('appointments').doc(appointmentId).update({
                 status: 'confirmed',
+                confirmationStatus: 'confirmed',
                 confirmedAt: new Date().toISOString()
             });
         } catch (e) { console.warn('[Firebase] Confirm update failed:', e.message); }
@@ -214,32 +321,47 @@ async function verifyConfirmationCode(appointmentId, enteredCode) {
 // ─── APPOINTMENTS ─────────────────────────────────────────────────────────────
 async function saveAppointment(appointmentData) {
     const uid = getCurrentUserId();
+    const confCode = String(appointmentData.confirmationCode || appointmentData.code || 'PORTAL-DIRECT');
+    const confStatus = String(appointmentData.confirmationStatus || appointmentData.status || 'pending_confirmation');
     const appt = {
         ...appointmentData,
+        name: appointmentData.name || 'Cliente Morales Plumbing',
+        phone: appointmentData.phone || 'N/A',
+        service: appointmentData.service || appointmentData.serviceName || 'General Plumbing',
+        date: appointmentData.date || new Date().toISOString().slice(0, 10),
         userId: uid,
-        status: 'pending_confirmation',  // starts pending until code verified
-        createdAt: new Date().toISOString(),
-        id: appointmentData.id || Date.now().toString()
+        confirmationCode: confCode,
+        confirmationStatus: confStatus,
+        status: confStatus,
+        createdAt: appointmentData.createdAt || new Date().toISOString(),
+        id: String(appointmentData.id || Date.now())
     };
 
-    // Save locally always
+    // Save locally always (deduplicated by id)
     const local = JSON.parse(localStorage.getItem('morales_appointments') || '[]');
-    local.push(appt);
+    const existingIdx = local.findIndex(a => String(a.id) === appt.id);
+    if (existingIdx !== -1) {
+        local[existingIdx] = { ...local[existingIdx], ...appt };
+    } else {
+        local.push(appt);
+    }
     localStorage.setItem('morales_appointments', JSON.stringify(local));
 
-    // Save to Firestore
+    // Save to Firestore (100% aligned with firestore.rules)
     if (_firebaseReady && _db) {
         try {
-            await _db.collection('appointments').doc(appt.id.toString()).set(appt);
-            // Admin notification
+            await _db.collection('appointments').doc(appt.id).set(appt, { merge: true });
+            // Admin notification (includes required 'type', 'message', 'userId', 'createdAt')
             await _db.collection('admin_notifications').add({
                 type: 'new_appointment',
+                message: `Nueva cita ${appt.id}: ${appt.name} (${appt.phone}) - ${appt.service} el ${appt.date} ${appt.time || ''}`,
+                userId: uid,
                 appointmentId: appt.id,
-                clientName:  appt.name    || '',
-                clientPhone: appt.phone   || '',
+                clientName:  appt.name,
+                clientPhone: appt.phone,
                 clientEmail: appt.email   || '',
-                service:     appt.service || '',
-                date:        appt.date    || '',
+                service:     appt.service,
+                date:        appt.date,
                 time:        appt.time    || '',
                 address:     appt.address || '',
                 notes:       appt.notes   || '',
@@ -249,6 +371,22 @@ async function saveAppointment(appointmentData) {
         } catch (e) { console.warn('[Firebase] Appointment save failed:', e.message); }
     }
     return appt;
+}
+
+async function cancelAppointmentInFirestore(appointmentId) {
+    if (_firebaseReady && _db && appointmentId) {
+        try {
+            await _db.collection('appointments').doc(String(appointmentId)).update({
+                status: 'cancelled',
+                confirmationStatus: 'cancelled',
+                cancelledAt: new Date().toISOString()
+            });
+            return true;
+        } catch (e) {
+            console.warn('[Firebase] Cancel appointment failed:', e.message);
+        }
+    }
+    return false;
 }
 
 async function getUserAppointments() {
@@ -285,6 +423,7 @@ async function savePQR(type, description) {
             await _db.collection('pqrs').doc(pqr.id).set(pqr);
             await _db.collection('admin_notifications').add({
                 type: 'new_pqr',
+                message: `Nuevo PQR [${type}]: ${description}`,
                 pqrId:       pqr.id,
                 pqrType:     type,
                 description,
@@ -348,9 +487,15 @@ async function saveJoeSession(history) {
 // ─── EXPORT ───────────────────────────────────────────────────────────────────
 window.MoralesFirebase = {
     init:                      initFirebase,
+    signInWithEmail:           signInWithEmail,
+    signUpWithEmail:           signUpWithEmail,
+    signOut:                   signOutEmailUser,
+    sendPasswordReset:         sendPasswordReset,
+    getCurrentUser:            getCurrentUser,
     saveProfile:               saveUserProfile,
     loadProfile:               loadUserProfile,
     saveAppointment:           saveAppointment,
+    cancelAppointment:         cancelAppointmentInFirestore,
     getAppointments:           getUserAppointments,
     savePQR:                   savePQR,
     saveContactMessage:        saveContactMessage,

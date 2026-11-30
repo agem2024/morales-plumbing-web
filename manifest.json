@@ -1,0 +1,22 @@
+{
+  "name": "Morales Plumbing | AI-Integrated Services",
+  "short_name": "Morales Plumbing",
+  "description": "Portal de clientes, citas tecnicas, diagnostico IA Karla y membresias de Morales Plumbing (CSLB C-36 #1156542, San Jose, CA).",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0A192F",
+  "theme_color": "#0A192F",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "favicon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "favicon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

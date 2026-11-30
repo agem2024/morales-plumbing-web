@@ -1885,11 +1885,11 @@ const translations = {
         "lp_cta2": "Explorar las 20 Guías Maestras",
         "lp_faq_title": "Preguntas Frecuentes del DIY",
         "lp_q1": "¿Necesito experiencia previa con herramientas?",
-        "lp_a1": "Absolutamente no. Todías las guías de este portal fueron curadas asumiendo que nunca has tocado una pinza en tu vida. Empezamos desde lo más básico.",
+        "lp_a1": "Absolutamente no. Todas las guías de este portal fueron curadas asumiendo que nunca has tocado una pinza en tu vida. Empezamos desde lo más básico.",
         "lp_q2": "¿Cuánto dinero aproximado gastaré en materiales?",
         "lp_a2": "La gran mayoría de las reparaciones aquí listadas utilizan insumos que cuestan menos de $20 dólares, o incluso cosas que ya tienes en casa como Vinagre o Jabón.",
         "lp_q3": "¿Y si cometo un error y rompo algo?",
-        "lp_a3": "Todías las guías inician con el paso de seguridad más importante (como cerrar la llave de paso). Si algo sale mal, tu casa está segura. Además, nuestra asistente Karla AI está disponible para ayudarte.",
+        "lp_a3": "Todas las guías inician con el paso de seguridad más importante (como cerrar la llave de paso). Si algo sale mal, tu casa está segura. Además, nuestra asistente Karla AI está disponible para ayudarte.",
         "htm_hvac_filter_title": "Cambiar Filtro A/C",
         "htm_hvac_filter_desc": "Mejora el aire y eficiencia del aire acondicionado.",
         "htm_drain_heater_title": "Drenar Calentador",
@@ -1994,7 +1994,7 @@ const translations = {
         "eng_wh_title": "Mantenimiento e Instalación de Water Heaters",
         "eng_wh_desc": "Servicios integrales de calentadores de agua, desde mantenimiento de rutina hasta reemplazos completos del sistema.",
         "eng_wh_p1": "El agua extremadamente dura de Silicon Valley destruye los calentadores estándar en 6 a 8 años. Nos especializamos en mitigacin de sarro, descalcificación profesional y retrofits de sistemas sin tanque de alta tecnología, diseñados especficamente para el perfil del agua en San Josy el Condado de Santa Clara.",
-        "eng_wh_p2": "Todías nuestras instalaciones cumplen estrictamente con los mandatos de emisiones ultra-bajas (zero-NOx) de BAAQMD y los Estándares de Eficiencia Energtica Título 24 de California. Garantizamos la aprobacin de los permisos de la ciudad en caída instalación.",
+        "eng_wh_p2": "Todas nuestras instalaciones cumplen estrictamente con los mandatos de emisiones ultra-bajas (zero-NOx) de BAAQMD y los Estándares de Eficiencia Energtica Título 24 de California. Garantizamos la aprobacin de los permisos de la ciudad en caída instalación.",
         "eng_wh_li1": "Descalcificación y Optimización: Extendiendo la vida til a pesar del agua dura de San Jos.",
         "eng_wh_li2": "Actualizaciones Tankless BAAQMD: Cero emisiones NOx y agua caliente ilimitada.",
         "eng_wh_li3": "Cumplimiento del Título 24: Validación de permisos y refuerzos sísmicos estructurales.",
@@ -2814,13 +2814,13 @@ const translations = {
         "lbl_profile_name": "NOMBRE COMPLETO",
         "lbl_profile_phone": "TELÉFONO",
         "lbl_profile_email": "EMAIL",
-        "btn_save_profile": "Guíardar Perfil",
+        "btn_save_profile": "Guardar Perfil",
         "btn_clear_data": "Borrar Memoria",
         "policies_title": "Políticas de Privacidad, Seguridad y Propiedad Intelectual",
         "pol_quality_title": "SEGURIDAD DE CALIDAD Y MANTENIMIENTO PREVENTIVO",
         "pol_quality_text": "Garantizamos la máxima calidad de instalación y servicio a través de un estricto protocolo de doble inspección. Para asegurar la durabilidad del sistema a largo plazo, Morales Plumbing ofrece a sus afiliados Estándar 1 inspección preventiva anual gratuita (detección de fugas o lavado de calentador de agua) y a sus afiliados Premium 2 inspecciones preventivas anuales gratuitas (cámara SeeSnake en drenajes, análisis químico de agua, calibración de PRV o termografía). Todo el trabajo cumple con el Código Uniforme de Plomería (UPC).",
         "pol_sec_title": "SEGURIDAD HÍDRICA Y CUMPLIMIENTO CSLB",
-        "pol_sec_text": "Todías las operaciones de Morales Plumbing están regidas por la Junta de Licencias del Estado de Contratistas de California (CSLB #1156542 C-36). Implementamos protocolos estrictos de doble inspección y cumplimiento con el Código Uniforme de Plomería (UPC).",
+        "pol_sec_text": "Todas las operaciones de Morales Plumbing están regidas por la Junta de Licencias del Estado de Contratistas de California (CSLB #1156542 C-36). Implementamos protocolos estrictos de doble inspección y cumplimiento con el Código Uniforme de Plomería (UPC).",
         "pol_priv_title": "CONFIDENCIALIDAD E2EE Y CERO EXPOSICIÓN",
         "pol_priv_text": "Tu privacidad es absoluta. Este sistema web utiliza encriptación de datos local (Web LocalStorage). Tus datos de contacto, dirección y detalles de citas nunca son transmitidos a servidores de terceros ni expuestos.",
         "pol_copy_title": "DERECHOS DE AUTOR Y PROPIEDAD INTELECTUAL",
@@ -2852,7 +2852,7 @@ const translations = {
         "eng_termo_tech3_desc": "Entregamos un informe digital completo a travs de nuestro portal, evidenciando el problema para reclamaciones de seguros y facilitando reparaciones quirrgicas.",
         "eng_eco_title": "Eco-Retrofitting",
         "eng_eco_code": "ENG-CENT-002",
-        "eng_eco_p1": "El Eco-Retrofitting es nuestra especialidad de vanguíardia para modernizar sistemas hidráulicos existentes con materiales ecolgicos y componentes de ahorro hdrico de ultra-alta eficiencia.",
+        "eng_eco_p1": "El Eco-Retrofitting es nuestra especialidad de vanguardia para modernizar sistemas hidráulicos existentes con materiales ecolgicos y componentes de ahorro hdrico de ultra-alta eficiencia.",
         "eng_eco_p2": "Actualizamos los artefactos de su edificacin para reducir drsticamente el consumo de agua sin sacrificar presión ni confort.",
         "eng_eco_tech1_title": "Reducción Hdrica Comprobada",
         "eng_eco_tech1_desc": "Instalación de reguladores de flujo aerados, inodoros dual-flush de ultra-bajo consumo (UHET) y válvulas inteligentes de reducción de presión (PRV).",
@@ -3022,7 +3022,7 @@ const translations = {
         "service_expansion_lean": "Lean Process: Logstica 'Just-in-Time' para materiales, manteniendo el sitio de obra limpio.",
         "service_construction_content": "Planificacin desde el nivel de cimentacin, rough-in de alta velocidad y acabados de Plomería Técnica premium.",
         "service_construction_purpose": "Establecer una base de infraestructura impecable que exceda los estándares de inspección de California.",
-        "service_construction_usage": "Nuevas residencias modernas y complejos multifamiliares de vanguíardia tecnolgica.",
+        "service_construction_usage": "Nuevas residencias modernas y complejos multifamiliares de vanguardia tecnolgica.",
         "service_construction_potential": "Preparación nativa para integración completa con Smart Home e IoT hdrico.",
         "service_construction_costs": "Optimización del presupuesto mediante Plomería Técnica de valor y seleccin estratégica de materiales.",
         "service_construction_comp": "Colaboracin directa con arquitectos mediante archivos BIM, eliminando conflictos de diseño en sitio.",
@@ -3130,7 +3130,7 @@ const translations = {
         "pb_upsells_p1": "Nuestro sistema de ventas adicionales estdiseñado para ofrecer una protección proactiva de la infraestructura. Ms allde la solicitud principal, analizamos el entorno hidráulico para recomendar actualizaciones críticas como válvulas de cierre inteligentes, sistemas de filtración de agua y bombas de recirculación de alta eficiencia. Estas adiciones no son solo opciones, sino inversiones estratégicas en la seguridad de la propiedad.",
         "pb_upsells_p2": "Cada recomendacin está respaldada por datos de Diagnóstico, lo que garantiza que caída integración desempee un papel funcional en la prevencin de fallas futuras y la reducción de los costos operativos a largo plazo.",
         "pb_promo_p1": "El marco de promociones de Morales Plumbing recompensa el mantenimiento proactivo y los compromisos de proyectos de gran volumen. Ofrecemos incentivos peridicos para el cambio de tuberías en todo el hogar, optimizaciones estacionales de calentadores de agua e integraciones de ORION Tech por primera vez. Estas promociones estn diseñadas para reducir la barrera de entrada a soluciones de Plomería Técnica de alta precisión.",
-        "pb_promo_p2": "Todías las promociones activas estn sujetas a revisión de Plomería Técnica y no pueden combinarse con otros descuentos estratégicos, asegurando que la calidad del proyecto siga siendo la prioridad absoluta.",
+        "pb_promo_p2": "Todas las promociones activas estn sujetas a revisión de Plomería Técnica y no pueden combinarse con otros descuentos estratégicos, asegurando que la calidad del proyecto siga siendo la prioridad absoluta.",
         "pb_terms_p1": "Todos los servicios proporcionados por Morales Plumbing se rigen por la Junta de Licencias del Estado de Contratistas de California (CSLB) y el Código Uniforme de Plomería (UPC). Cada contrato incluye un alcance detallado del trabajo, precios de tarifa fija (sin tarifas ocultas) y una declaracin clara de la metodologa técnica. Los pagos estn estructurados para alinearse con los hitos del proyecto.",
         "pb_terms_p2": "La responsabilidad y la resolución de disputas siguen los estándares industriales de California, asegurando una asociacin profesional y transparente entre el equipo de Plomería Técnica y el cliente.",
         "pb_warranty_p1": "Morales Plumbing ofrece una garantía estándar de 1 año en toda la mano de obra e integraciones técúúnicas, con garantías extendidas disponibles para sistemas de nivel 'Excelente' e instalaciones de ORION Tech. Además, contamos con planes de crdito y sistemas de garantía en mano de obra de por vida con repipe completo, ya sea de agua, drenaje o gas. Nuestro equipo de soporte utiliza datos de monitoreo de IoT para proporcionar respuestas de Diagnóstico rápidías, minimizando el tiempo de inactividad y asegurando la integridad del sistema.",
@@ -3189,7 +3189,7 @@ const translations = {
         "app_heaters_detail": "Mdulo de Diagnóstico Thermo Core especializado en calentadores de agua sin tanque de alta eficiencia. Optimiza el consumo energtico y predice fallos mediante análisis de datos trmicos.",
         "legal_title": "MARCO LEGAL Y CUMPLIMIENTO",
         "sec1_title": "SECCIN 1: CUMPLIMIENTO CSLB",
-        "sec1_legal_p1": "Todías las operaciones se rigen por la junta de licencias de California.",
+        "sec1_legal_p1": "Todas las operaciones se rigen por la junta de licencias de California.",
         "sec1_legal_li1": "Licencia CSLB C-36 Activa",
         "sec1_legal_li2": "Certificación C-36 en Sistemas Sostenibles",
         "sec1_legal_p2": "Garantizamos el cumplimiento total de los códigos de seguridad.",
@@ -3387,7 +3387,7 @@ const translations = {
         "ai_intro_2": "En Morales Plumbing, hemos dejado atrs la era de la adivinanza manual para entrar en la era de la 'precisión quirrgica'. Ustedes no son simples aprendices; son la nueva Élite técnica de Silicon Valley, una fuerza operativa que combina el sudor del oficio con el cerebro de la inteligencia artificial de Grado Militar.",
         "ai_intro_3": "Observen nuestro escudo: esa gota de agua translcida que resguíarda un microchip en su interior no es solo diseño. Simboliza nuestra filosofa de 'Tech-Service': el control absoluto del flujo mediante la innovacin digital.",
         "ai_quote": "\"Nuestra misin es brindar soluciones de la más alta calidad, fusionando la experiencia técnica artesanal con tecnologías avanzadas de IA para proteger la salud pblica y la integridad de los hogares de forma rápida y definitiva.\"  Filosofa Morales Plumbing",
-        "ai_intro_4": "Esta mentalidad de vanguíardia es lo que separa a un plomero convencional de un consultor tecnológico de la Academia Morales. Para dominar este entorno, su primera herramienta no ser un soplete, sino su copiloto digital.",
+        "ai_intro_4": "Esta mentalidad de vanguardia es lo que separa a un plomero convencional de un consultor tecnológico de la Academia Morales. Para dominar este entorno, su primera herramienta no ser un soplete, sino su copiloto digital.",
         "ai_s1_title": "1. Tu Copiloto Digital: Quin es Karla AI?",
         "ai_s1_p1": "En el campo de batalla de la infraestructura hdrica, el conocimiento es poder. Karla AI es nuestra asistente virtual muúltimodal, un Modelo de Lenguíaje de Gran Escala (LLM) que ha sido fine-tuned (ajustado finamente) especficamente con el Código de Plomería de California (CPC) y los esquemas técúúnicos de fabricantes lderes. Karla no 'adivina'; Karla procesa datos vectoriales en tiempo real.",
         "ai_s1_p2": "A travs del Reconocimiento óptico de Caracteres (OCR), ustedes pueden escanear la placa de datos de cualquier equipo y Karla AI les entregar, en menos de 3 segundos, el manual exacto y el rbol de diagnóstico paso a paso. Esta herramienta es la razn por la cual reducimos el tiempo de diagnóstico en un 40%.",
@@ -3399,7 +3399,7 @@ const translations = {
         "ai_t_r1_3": "Basado en datos vectoriales y manuales exactos.",
         "ai_t_r2_1": "Recuperacin de Conocimiento",
         "ai_t_r2_2": "Minutos u horas buscando en PDFs.",
-        "ai_t_r2_3": "< 3 segundos va lenguíaje natural.",
+        "ai_t_r2_3": "< 3 segundos va lenguaje natural.",
         "ai_t_r3_1": "Información",
         "ai_t_r3_2": "Bsqueda manual en libros o internet.",
         "ai_t_r3_3": "Acceso instantneo va OCR de placas de datos.",
@@ -10731,35 +10731,15 @@ if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
 window.currentKarlaAudio = null;
 
 async function synthesizeGoogleNeuralVoice(text, lang = 'es') {
-    let apiKey = (typeof GEMINI_KEYS !== 'undefined' && GEMINI_KEYS.length > 0) ? GEMINI_KEYS[0] : null;
-    if (!apiKey && typeof GEMINI_API_KEYS !== 'undefined' && GEMINI_API_KEYS.length > 0) {
-        apiKey = GEMINI_API_KEYS[0];
-    }
-    if (!apiKey || apiKey.startsWith('TU_')) return null;
-
-    const voiceMap = {
-        'es': { languageCode: 'es-US', name: 'es-US-Neural2-A', ssmlGender: 'FEMALE' },
-        'en': { languageCode: 'en-US', name: 'en-US-Neural2-F', ssmlGender: 'FEMALE' },
-        'zh': { languageCode: 'cmn-CN', name: 'cmn-CN-Wavenet-A', ssmlGender: 'FEMALE' },
-        'vi': { languageCode: 'vi-VN', name: 'vi-VN-Wavenet-A', ssmlGender: 'FEMALE' },
-        'tl': { languageCode: 'fil-PH', name: 'fil-PH-Wavenet-A', ssmlGender: 'FEMALE' }
-    };
-    const voice = voiceMap[lang] || voiceMap['es'];
+    const fnBase = window.MORALES_FUNCTIONS_BASE_URL || 'https://us-central1-morales-plumbing-web.cloudfunctions.net';
+    if (!text) return null;
 
     try {
-        const resp = await fetch(`https://texttospeech.googleapis.com/v1/text:synthesize?key=${apiKey}`, {
+        const resp = await fetch(`${fnBase}/karlaTtsProxy`, {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({
-                input: { text: text },
-                voice: voice,
-                audioConfig: {
-                    audioEncoding: 'MP3',
-                    speakingRate: 0.96,
-                    pitch: 0.0
-                }
-            }),
-            signal: AbortSignal.timeout(4000)
+            body: JSON.stringify({ text, lang }),
+            signal: AbortSignal.timeout(4500)
         });
 
         if (resp.ok) {
@@ -10768,7 +10748,7 @@ async function synthesizeGoogleNeuralVoice(text, lang = 'es') {
                 return "data:audio/mp3;base64," + data.audioContent;
             }
         }
-    } catch(e) {
+    } catch (e) {
         console.warn("[GoogleNeuralTTS] Fallback a motor nativo:", e.message);
     }
     return null;
@@ -10961,23 +10941,23 @@ async function sendToJoe() {
         console.warn("Orion Cloud API no disponible:", e.message);
     }
 
-    // 2. Try Netlify Cloud Function (For Netlify deployments)
+    // 2. Try Firebase Cloud Function Proxy (Secure backend - zero client API keys)
     if (!reply) {
         try {
-            let sysPrompt = (typeof KARLA_SYSTEM_PROMPT !== 'undefined') ? KARLA_SYSTEM_PROMPT : ((typeof JOE_SYSTEM_PROMPT !== 'undefined') ? JOE_SYSTEM_PROMPT : 'Eres Karla, la coordinadora técnica virtual de Morales Plumbing.');
+            const fnBase = window.MORALES_FUNCTIONS_BASE_URL || 'https://us-central1-morales-plumbing-web.cloudfunctions.net';
+            let sysPrompt = (typeof KARLA_SYSTEM_PROMPT !== 'undefined') ? KARLA_SYSTEM_PROMPT : ((typeof JOE_SYSTEM_PROMPT !== 'undefined') ? JOE_SYSTEM_PROMPT : 'Eres Karla, la coordinadora tecnica virtual de Morales Plumbing.');
             if (typeof getJoeDynamicContext === 'function') sysPrompt += getJoeDynamicContext();
             if (typeof BOOKING_SYSTEM_ADDITION !== 'undefined') sysPrompt += BOOKING_SYSTEM_ADDITION;
 
-            const resp = await fetch('/.netlify/functions/chat', {
+            const resp = await fetch(`${fnBase}/karlaChatProxy`, {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
                 body: JSON.stringify({
-                    provider: 'gemini',
-                    model: 'gemini-1.5-flash',
+                    model: 'gemini-2.5-flash',
                     systemPrompt: sysPrompt,
                     messages: joeHistory
                 }),
-                signal: AbortSignal.timeout(3500)
+                signal: AbortSignal.timeout(8000)
             });
 
             if (resp.ok) {
@@ -10985,45 +10965,11 @@ async function sendToJoe() {
                 if (data.reply) reply = data.reply;
             }
         } catch (e) {
-            console.warn("Netlify function no disponible:", e.message);
+            console.warn("Firebase AI proxy no disponible:", e.message);
         }
     }
 
-    // 3. Try Gemini Local Keys
-    if (!reply && typeof GEMINI_KEYS !== 'undefined' && GEMINI_KEYS.length > 0) {
-        for (let attempt = 0; attempt < GEMINI_KEYS.length; attempt++) {
-            const keyIdx = (geminiKeyIndex + attempt) % GEMINI_KEYS.length;
-            const key    = GEMINI_KEYS[keyIdx];
-            if (!key || key.startsWith('TU_')) continue;
-
-            try {
-                reply = await callGemini(key);
-                geminiKeyIndex = (keyIdx + 1) % GEMINI_KEYS.length;
-                break;
-            } catch (e) {
-                console.warn(`Gemini key ${keyIdx} failed:`, e.message);
-            }
-        }
-    }
-
-    // 4. Try OpenAI Local Keys
-    if (!reply && typeof OPENAI_KEYS !== 'undefined' && OPENAI_KEYS.length > 0) {
-        for (let attempt = 0; attempt < OPENAI_KEYS.length; attempt++) {
-            const keyIdx = (openaiKeyIndex + attempt) % OPENAI_KEYS.length;
-            const key    = OPENAI_KEYS[keyIdx];
-            if (!key || key.startsWith('TU_')) continue;
-
-            try {
-                reply = await callOpenAI(key);
-                openaiKeyIndex = (keyIdx + 1) % OPENAI_KEYS.length;
-                break;
-            } catch (e) {
-                console.warn(`OpenAI key ${keyIdx} failed:`, e.message);
-            }
-        }
-    }
-
-    // 5. Smart Local Fallback
+    // 3. Smart Local Fallback
     if (!reply) {
         reply = getJoeLocalFallback(text.toLowerCase());
     }
@@ -11084,10 +11030,10 @@ async function sendToJoe() {
 
     if (lowerText.includes('calentador') || lowerText.includes('tankless') || lowerText.includes('water heater') || lowerText.includes('navien') || lowerText.includes('heater')) {
         const lbl = (navTextMap.heaters[curLang] || navTextMap.heaters['en']);
-        navLinks = `<div style="margin-top: 8px; font-size: 0.85rem;"><a href="docs/calentadores-de-agua.html" style="color: #D4AF37; text-decoration: underline; opacity: 0.9;">${lbl}</a></div>`;
+        navLinks = `<div style="margin-top: 8px; font-size: 0.85rem;"><a href="docs/service_water_heater.html" style="color: #D4AF37; text-decoration: underline; opacity: 0.9;">${lbl}</a></div>`;
     } else if (lowerText.includes('fuga') || lowerText.includes('leak') || lowerText.includes('termo') || lowerText.includes('humedad')) {
         const lbl = (navTextMap.leaks[curLang] || navTextMap.leaks['en']);
-        navLinks = `<div style="margin-top: 8px; font-size: 0.85rem;"><a href="docs/deteccion-de-fugas-ai.html" style="color: #D4AF37; text-decoration: underline; opacity: 0.9;">${lbl}</a></div>`;
+        navLinks = `<div style="margin-top: 8px; font-size: 0.85rem;"><a href="docs/deteccion_termica.html" style="color: #D4AF37; text-decoration: underline; opacity: 0.9;">${lbl}</a></div>`;
     } else if (lowerText.includes('diy') || lowerText.includes('arreglar') || lowerText.includes('mismo') || lowerText.includes('fix')) {
         const lbl = (navTextMap.diy[curLang] || navTextMap.diy['en']);
         navLinks = `<div style="margin-top: 8px; font-size: 0.85rem;"><a href="docs/hazlo_tu_mismo.html" style="color: #D4AF37; text-decoration: underline; opacity: 0.9;">${lbl}</a></div>`;
@@ -11108,6 +11054,9 @@ async function sendToJoe() {
     // Process any JSON action tags embedded in Karla's response
     if (typeof processJoeActions === 'function') {
         processJoeActions(reply);
+    }
+    if (typeof processBookingFill === 'function') {
+        processBookingFill(reply);
     }
 }
 
@@ -11444,6 +11393,14 @@ document.addEventListener('DOMContentLoaded', () => {
         if (nameInput) nameInput.value = profile.name || "";
         if (phoneInput) phoneInput.value = profile.phone || "";
         if (emailInput) emailInput.value = profile.email || "";
+        const sName = document.getElementById('schedule-name-input');
+        const sPhone = document.getElementById('schedule-phone-input');
+        const sAddr = document.getElementById('schedule-address-input');
+        const sDate = document.getElementById('schedule-date-input');
+        if (sName && !sName.value) sName.value = profile.name || "";
+        if (sPhone && !sPhone.value) sPhone.value = profile.phone || "";
+        if (sAddr && !sAddr.value) sAddr.value = profile.address || "";
+        if (sDate) sDate.min = new Date().toISOString().slice(0, 10);
         
         updateMembershipCardsUI();
         updatePortalUI();
@@ -11514,15 +11471,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 ` *Mensaje:* ${data.message || 'Sin mensaje'}\n` +
                 ` *Fecha:* ${new Date().toLocaleString('es-US', { timeZone: 'America/Los_Angeles' })}`;
 
-            fetch("https://api.telegram.org/bot8851834588:AAGBVYYM0pK5EtNgdb-CIWmvKZIOvawi_Lk/sendMessage", {
-                method: "POST",
-                headers: { "Content-Type": "application/json" },
-                body: JSON.stringify({
-                    chat_id: "5989183300",
-                    text: tgContactMsg,
-                    parse_mode: "Markdown"
-                })
-            }).catch(e => console.warn('TG contact dispatch error:', e.message));
+            dispatchAdminTelegram(tgContactMsg, 'contact_form');
 
             // 3. Save to Firebase (if available)
             if (window.MoralesFirebase && window.MoralesFirebase.saveContactMessage) {
@@ -12019,7 +11968,7 @@ function saveProfileFromUI() {
         return;
     }
     updateClientProfileLocal(name, phone, email);
-    showPortalNotification("Perfil guíardado con éxito!");
+    showPortalNotification("Perfil guardado con éxito!");
 }
 
 function clearProfileLocal() {
@@ -12080,9 +12029,8 @@ function addAppointmentToLocal(serviceId, date, time, tier = "good", notes = "")
     let finalPrice = basePrice;
     
     if (activeTier === "free") {
-        if (appts.length < 5) {
-            finalPrice = 0;
-        }
+        // Plan FREE exenta cargo de despacho/visita inicial ($0 dispatch fee), no el costo total de reparacion
+        finalPrice = basePrice;
     } else if (activeTier === "standard") {
         finalPrice = basePrice * 0.90;
     } else if (activeTier === "premium") {
@@ -12111,27 +12059,44 @@ function addAppointmentToLocal(serviceId, date, time, tier = "good", notes = "")
     return newAppt;
 }
 
-function bookAppointmentFromUI() {
+async function bookAppointmentFromUI() {
     const serviceId = document.getElementById('schedule-service-select').value;
     const tier = document.getElementById('schedule-tier-select').value;
     const date = document.getElementById('schedule-date-input').value;
     const time = document.getElementById('schedule-time-input').value;
-    
-    if (!date || !time) {
-        alert("Por favor selecciona una fecha y hora válidas.");
+
+    const profile = loadClientProfile();
+    const nameInput = document.getElementById('schedule-name-input');
+    const phoneInput = document.getElementById('schedule-phone-input');
+    const addressInput = document.getElementById('schedule-address-input');
+
+    const clientName = (nameInput?.value || profile.name || '').trim();
+    const clientPhone = (phoneInput?.value || profile.phone || '').trim();
+    const clientAddress = (addressInput?.value || profile.address || '').trim();
+
+    if (!clientName || !clientPhone || !clientAddress) {
+        alert("Por favor ingresa tu nombre completo, telefono y direccion de servicio para agendar.");
         return;
     }
-    
+    if (!date || !time) {
+        alert("Por favor selecciona una fecha y hora validas.");
+        return;
+    }
+    const todayStr = new Date().toISOString().slice(0, 10);
+    if (date < todayStr) {
+        alert("La fecha seleccionada ya paso. Por favor elige hoy o una fecha futura.");
+        return;
+    }
+
     if (typeof checkMembershipEligibility === 'function') {
         const eligibility = checkMembershipEligibility();
         if (!eligibility.eligible) {
-            alert("Límite alcanzado: Has reservado 5 citas de prueba con tu plan FREE. Por favor, actualiza tu plan en la sección de Membresías en tu perfil para agendar más citas.");
-            switchPortalTab('profile');
+            alert("Limite alcanzado: Has reservado 5 citas de prueba con tu plan FREE. Por favor, actualiza tu plan en la seccion de Opciones de Pago.");
+            switchPortalTab('payments');
             return;
         }
     }
-    
-    // Disable button to prevent double submission
+
     const btn = document.querySelector('#portal-schedule-form button[type="submit"]');
     let oldBtnText = "AGENDAR AHORA / BOOK NOW";
     if (btn) {
@@ -12141,11 +12106,42 @@ function bookAppointmentFromUI() {
     }
 
     const serviceName = getServiceTitleById(serviceId);
-    const profile = loadClientProfile();
+    const localAppt = addAppointmentToLocal(serviceId, date, time, tier, `Direccion: ${clientAddress}`);
+    const fullAppt = {
+        ...localAppt,
+        name: clientName,
+        phone: clientPhone,
+        email: profile.email || '',
+        address: clientAddress,
+        service: serviceName,
+        confirmationCode: 'PORTAL-' + String(localAppt.id),
+        confirmationStatus: 'scheduled'
+    };
+
+    // 1. Persistir en Firestore
+    if (window.MoralesFirebase && typeof window.MoralesFirebase.saveAppointment === 'function') {
+        window.MoralesFirebase.saveAppointment(fullAppt).catch(e => console.warn('[Portal Booking] Firestore error:', e.message));
+    }
+
+    // 2. Notificar por Telegram via Firebase Function proxy
+    const tgText = "[PORTAL] NUEVA CITA AGENDADA - MORALES PLUMBING\n\n" +
+        "Ticket ID: " + fullAppt.id + "\n" +
+        "Cliente: " + clientName + "\n" +
+        "Telefono: " + clientPhone + "\n" +
+        "Direccion: " + clientAddress + "\n" +
+        "Servicio: " + serviceName + " (" + tier.toUpperCase() + ")\n" +
+        "Fecha: " + date + " | Hora: " + time;
+    if (typeof dispatchAdminTelegram === 'function') {
+        dispatchAdminTelegram(tgText, 'portal_booking');
+    }
+
+    // 3. Notificacion por correo
     const apptData = {
-        _subject: "NUEVA CITA AGENDADA - ORION BOOKING",
-        Nombre: profile.name || "Cliente Portal",
-        Telefono: profile.phone || "No registrado",
+        _subject: "NUEVA CITA AGENDADA - ORION BOOKING (" + fullAppt.id + ")",
+        TicketID: fullAppt.id,
+        Nombre: clientName,
+        Telefono: clientPhone,
+        Direccion: clientAddress,
         Servicio: serviceName,
         Nivel: tier,
         Fecha: date,
@@ -12153,27 +12149,26 @@ function bookAppointmentFromUI() {
         _captcha: 'false'
     };
 
-    // Invisible FormSubmit via AJAX
-    fetch("https://formsubmit.co/ajax/1c4314e8039be584d69ec1110f1e96dc", {
-        method: "POST",
-        headers: { 
-            'Content-Type': 'application/json',
-            'Accept': 'application/json'
-        },
-        body: JSON.stringify(apptData)
-    }).then(() => {
-        addAppointmentToLocal(serviceId, date, time, tier);
+    try {
+        const resp = await fetch("https://formsubmit.co/ajax/1c4314e8039be584d69ec1110f1e96dc", {
+            method: "POST",
+            headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+            body: JSON.stringify(apptData)
+        });
+        if (!resp.ok) {
+            showPortalNotification("Cita registrada localmente. Si no recibes confirmacion, llamanos al (669) 213-4422.");
+        }
         switchPortalTab('dashboard');
-    }).catch((err) => {
+    } catch (err) {
         console.warn("Error enviando correo de cita:", err);
-        addAppointmentToLocal(serviceId, date, time, tier);
+        showPortalNotification("Cita guardada en tu portal; el correo de respaldo fallo. Llamanos al (669) 213-4422 para confirmar.");
         switchPortalTab('dashboard');
-    }).finally(() => {
+    } finally {
         if (btn) {
             btn.innerText = oldBtnText;
             btn.disabled = false;
         }
-    });
+    }
 }
 
 function getMembershipTier() {
@@ -12190,24 +12185,55 @@ function checkMembershipEligibility() {
     return { eligible: true, count: appts.length };
 }
 
-function updateMembershipTier(tier) {
+function requestMembershipUpgrade(tier) {
+    const normalized = (tier || '').toLowerCase();
+    if (normalized !== 'standard' && normalized !== 'premium') {
+        updateMembershipTier('free');
+        return;
+    }
+
+    const curLang = localStorage.getItem('morales_lang') || 'es';
+    const planLabel = normalized === 'premium' ? 'PREMIUM ($49.99/mes)' : 'STANDARD ($19.99/mes)';
+    const msg = curLang === 'es'
+        ? `Para activar el plan ${planLabel}, completa el pago oficial en la pestana de Opciones de Pago (Stripe o Zelle verificado).`
+        : `To activate the ${planLabel} plan, complete official payment in the Payments tab (Stripe or verified Zelle).`;
+
+    if (typeof switchPortalTab === 'function') {
+        switchPortalTab('payments');
+    }
+    showPortalNotification(msg);
+}
+window.requestMembershipUpgrade = requestMembershipUpgrade;
+
+function updateMembershipTier(tier, options = {}) {
+    const normalized = (tier || 'free').toLowerCase();
     const profile = loadClientProfile();
-    profile.membership = tier;
+
+    // Seguridad P0: Prohibido activar planes pagos desde cliente sin verificacion del servidor
+    if ((normalized === 'standard' || normalized === 'premium') && !options.serverVerified) {
+        requestMembershipUpgrade(normalized);
+        return false;
+    }
+
+    profile.membership = normalized;
+    profile.membershipVerified = normalized === 'free' ? true : Boolean(options.serverVerified);
     localStorage.setItem('morales_client_profile', JSON.stringify(profile));
-    
+    localStorage.setItem('morales_user_profile', JSON.stringify(profile));
+
     updateMembershipCardsUI();
     updatePortalUI();
     updatePricePreview();
-    
+
     const curLang = localStorage.getItem('morales_lang') || 'en';
-    let tierText = tier.toUpperCase();
-    if (translations[curLang] && translations[curLang][`lbl_membership_badge_${tier}`]) {
-        tierText = translations[curLang][`lbl_membership_badge_${tier}`];
+    let tierText = normalized.toUpperCase();
+    if (translations[curLang] && translations[curLang][`lbl_membership_badge_${normalized}`]) {
+        tierText = translations[curLang][`lbl_membership_badge_${normalized}`];
     }
-    
+
     let msg = translations[curLang]?.msg_membership_updated || "Membership updated to {tier}";
     msg = msg.replace("{tier}", tierText);
     showPortalNotification(msg);
+    return true;
 }
 
 function updateMembershipCardsUI() {
@@ -12282,15 +12308,16 @@ function updatePricePreview() {
     const curLang = localStorage.getItem('morales_lang') || 'en';
     
     if (activeTier === "free") {
+        discountRate = 0.0;
+        finalPrice = basePrice;
         if (appts.length < 5) {
-            discountRate = 1.0;
-            finalPrice = 0;
-            const t = translations[curLang]?.pricing_note_free_trial || "Free Trial Call ({count} of 5 used)";
-            noteText = t.replace("{count}", appts.length);
+            noteText = curLang === 'es'
+                ? `Visita/Despacho $0 (Beneficio FREE: ${appts.length} de 5 usadas) · Cotizacion final tras inspeccion`
+                : `$0 Dispatch Fee (FREE Benefit: ${appts.length} of 5 used) · Final quote after on-site inspection`;
         } else {
-            discountRate = 0.0;
-            finalPrice = basePrice;
-            noteText = translations[curLang]?.pricing_note_free_limit || "Full Price (Free trial limit reached)";
+            noteText = curLang === 'es'
+                ? 'Tarifa regular (limite de 5 visitas sin cargo de despacho alcanzado)'
+                : 'Standard rate (5 free-dispatch visits limit reached)';
         }
     } else if (activeTier === "standard") {
         discountRate = 0.10;
@@ -12368,11 +12395,23 @@ function updatePricePreview() {
 function cancelAppointment(id) {
     if (confirm("Seguro que deseas cancelar esta cita?")) {
         let appts = loadAppointments();
-        appts = appts.filter(a => a.id !== id);
+        const target = appts.find(a => String(a.id) === String(id));
+        appts = appts.filter(a => String(a.id) !== String(id));
         saveAppointments(appts);
+
+        if (window.MoralesFirebase && typeof window.MoralesFirebase.cancelAppointment === 'function') {
+            window.MoralesFirebase.cancelAppointment(id);
+        }
+        if (typeof dispatchAdminTelegram === 'function' && target) {
+            dispatchAdminTelegram(
+                `[CANCELACION] El cliente cancelo la cita ${target.id} (${target.serviceName || target.service || 'Servicio'} - ${target.date || ''} ${target.time || ''}).`,
+                'booking_cancelled'
+            );
+        }
+
         updatePortalUI();
         updatePricePreview();
-        showPortalNotification("Cita cancelada.");
+        showPortalNotification("Cita cancelada y notificada al equipo.");
     }
 }
 
@@ -12634,7 +12673,7 @@ function getJoeDynamicContext() {
         contextText += `- Telfono: ${profile.phone || 'No registrado'}\n`;
         contextText += `- Email: ${profile.email || 'No registrado'}\n`;
     } else {
-        contextText += `- Cliente: Annimo / No ha guíardado perfil en el portal.\n`;
+        contextText += `- Cliente: Annimo / No ha guardado perfil en el portal.\n`;
     }
     
     if (appts.length > 0) {
@@ -12692,7 +12731,22 @@ function processJoeActions(responseText) {
                 return;
             }
             
-            addAppointmentToLocal(serviceId, date, time, tier, notes);
+            const created = addAppointmentToLocal(serviceId, date, time, tier, notes);
+            const prof = loadClientProfile();
+            if (window.MoralesFirebase && typeof window.MoralesFirebase.saveAppointment === 'function') {
+                window.MoralesFirebase.saveAppointment({
+                    ...created,
+                    name: prof.name || 'Cliente Chat Karla',
+                    phone: prof.phone || 'Por confirmar',
+                    email: prof.email || '',
+                    service: created.serviceName || serviceId,
+                    confirmationCode: 'CHAT-' + String(created.id),
+                    confirmationStatus: 'scheduled'
+                });
+            }
+            if (typeof dispatchAdminTelegram === 'function') {
+                dispatchAdminTelegram(`[CHAT KARLA] Nueva cita ${created.id}: ${prof.name || 'Cliente'} (${prof.phone || 'N/A'}) - ${created.serviceName || serviceId} el ${date} ${time}`, 'chat_booking');
+            }
             const curLang = localStorage.getItem('morales_lang') || 'en';
             const confirmMsg = curLang === 'es' ? 
                 ` Cita programada con éxito! He agendado la cita para el ${date} a las ${time}. Puedes verla en tu Portal de Cliente.` : 
@@ -12737,6 +12791,18 @@ function processJoeActions(responseText) {
             addMessage(profileMsg, 'bot');
         } catch (e) {
             console.error("Failed to process ACTION_SET_PROFILE:", e);
+        }
+    }
+
+    const upgradeMatch = responseText.match(/\[ACTION_UPGRADE_MEMBERSHIP\]\s*(\{.*?\})/);
+    if (upgradeMatch) {
+        try {
+            const data = JSON.parse(upgradeMatch[1]);
+            if (typeof requestMembershipUpgrade === 'function') {
+                requestMembershipUpgrade(data.tier || 'standard');
+            }
+        } catch (e) {
+            console.error("Failed to process ACTION_UPGRADE_MEMBERSHIP:", e);
         }
     }
 }
@@ -12993,6 +13059,7 @@ function activateManualBookingMode() {
     const lang = localStorage.getItem('morales_lang') || 'es';
     openBookingPanel(false);
     bookingState.active = false;
+    bookingState.manualMode = true;
     const notice = (lang === 'es')
         ? 'Modo manual activado. Puede completar los campos directamente en el formulario y verificar sus datos.'
         : 'Manual mode enabled. You can fill out the form fields directly and verify your details.';
@@ -13063,7 +13130,12 @@ function updateBookingField(fieldId, value) {
     input.classList.add('field-filling');
     setTimeout(() => {
         input.value = value;
-        bookingData[fieldId] = value;
+        if (fieldId === 'firstname') bookingData.firstName = value;
+        else if (fieldId === 'lastname') bookingData.lastName = value;
+        else bookingData[fieldId] = value;
+        if (bookingData.firstName || bookingData.lastName) {
+            bookingData.name = [bookingData.prefix || 'Sr.', bookingData.firstName, bookingData.lastName].filter(Boolean).join(' ').trim();
+        }
         input.classList.remove('field-filling');
         input.classList.add('field-filled');
         updateBookingProgress();
@@ -13100,9 +13172,9 @@ function updateBookingProgress() {
             btn.setAttribute('disabled', 'true');
             btn.style.opacity = '0.6';
         }
-        if (status) {
+        if (status && !bookingState.manualMode) {
             const lang = localStorage.getItem('morales_lang') || 'es';
-            status.textContent = lang === 'es' ? 'Karla está llenando el formulario...' : 'Karla is filling the form...';
+            status.textContent = lang === 'es' ? 'Karla esta llenando el formulario...' : 'Karla is filling the form...';
         }
     }
 }
@@ -13110,15 +13182,35 @@ function updateBookingProgress() {
 // --- BOOKING STATE MACHINE ----------------------------------
 function isBookingMessage(text) {
     const t = text.toLowerCase();
-    return t.match(/agend|cita|schedule|appointment|reserv|book|visita/);
+    // No secuestrar el chat si el usuario hace preguntas informativas (membresias, precios, como funciona)
+    if (/(membres|membership|precio|price|costo|cuanto|plan|planes|informacion|info|como funciona|how much|what is|que incluye)/.test(t)) {
+        return false;
+    }
+    return /(quiero agendar|agendar cita|programar cita|sacar cita|necesito una cita|schedule an appointment|book an appointment|i want to schedule|i want to book)/.test(t);
 }
 
 // Called by sendToJoe BEFORE hitting the API – returns true if handled locally
 function handleBookingState(userText) {
+    const trimmedCheck = (userText || '').trim().toLowerCase();
+    const looksSpanish = /(hola|quiero|necesito|cita|agendar|membres|cancelar|salir|gracias|por favor|precio|fuga|calentador)/.test(trimmedCheck);
+    const lang = looksSpanish ? 'es' : (localStorage.getItem('morales_lang') || 'es');
+
+    // Escape command: permite salir de la maquina de estados en cualquier momento
+    if (bookingState.active && /^(cancelar|salir|cancel|stop|exit|volver|no gracias)$/i.test(trimmedCheck)) {
+        bookingState.active = false;
+        bookingState.step = 0;
+        const exitMsg = lang === 'es'
+            ? 'Entendido, he cancelado el llenado guiado. En que mas te puedo ayudar hoy?'
+            : 'Understood, I have exited the guided booking form. How else can I assist you today?';
+        addMessage(exitMsg, 'bot');
+        speakJoe(exitMsg);
+        return true;
+    }
+
     if (!bookingState.active && !isBookingMessage(userText)) return false;
 
-    const lang = localStorage.getItem('morales_lang') || 'es';
     bookingState.lang = lang;
+    bookingState.manualMode = false;
     const steps = BOOKING_STEPS[lang] || BOOKING_STEPS['es'];
 
     // First activation
@@ -13257,6 +13349,16 @@ Does everything look correct? You can close this chat window to review the form 
 // Global tracker for current pending booking
 let currentPendingBooking = null;
 
+// Helper seguro P0: Envia alertas Telegram via Firebase Cloud Function (cero tokens en frontend)
+function dispatchAdminTelegram(text, eventType = 'booking') {
+    const fnBase = window.MORALES_FUNCTIONS_BASE_URL || 'https://us-central1-morales-plumbing-web.cloudfunctions.net';
+    return fetch(`${fnBase}/dispatchTelegramNotification`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ text, eventType })
+    }).catch(e => console.warn('[Telegram Proxy] Dispatch error:', e.message));
+}
+
 // SUBMIT: Etapa 1 - Validación de campos, generación de código, envío de código y cambio de estado UI
 async function submitBooking() {
     const lang = localStorage.getItem('morales_lang') || 'es';
@@ -13321,15 +13423,7 @@ async function submitBooking() {
         " *Notas:* " + (d.notes || 'Ninguna') + "\n\n" +
         " *Lic. C-36 #1156542 | San Jose & Santa Clara, CA*";
 
-    fetch("https://api.telegram.org/bot8851834588:AAGBVYYM0pK5EtNgdb-CIWmvKZIOvawi_Lk/sendMessage", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-            chat_id: "5989183300",
-            text: tgMsg,
-            parse_mode: "Markdown"
-        })
-    }).catch(e => console.warn('TG dispatch error:', e.message));
+    dispatchAdminTelegram(tgMsg, 'booking_pending');
 
     // 2. Enviar primer correo con el código de verificación al cliente vía FormSubmit
     const codeSubject = lang === 'es'
@@ -13435,10 +13529,35 @@ async function verifyBookingCode() {
     pending.confirmedAt = new Date().toISOString();
     localStorage.setItem('morales_confirmed_booking_' + pending.id, JSON.stringify(pending));
 
-    const calDateStr = (pending.date ? pending.date.replace(/-/g, '') : new Date().toISOString().slice(0,10).replace(/-/g, ''));
-    const calTimeStr = (pending.time ? pending.time.replace(/:/g, '') + '00' : '090000');
-    const gCalStart = calDateStr + "T" + calTimeStr;
-    const gCalEnd = calDateStr + "T" + String(parseInt(calTimeStr.slice(0,2),10) + 2).padStart(2, '0') + calTimeStr.slice(2);
+    // Sync confirmed booking into morales_appointments so it appears in Client Portal Dashboard
+    const existingAppts = loadAppointments();
+    const alreadyIdx = existingAppts.findIndex(a => String(a.id) === String(pending.id));
+    const syncedAppt = {
+        id: pending.id,
+        serviceId: pending.serviceId || 'svc_1',
+        serviceName: pending.service || 'Servicio Tecnico',
+        date: pending.date,
+        time: pending.time,
+        tier: pending.tier || 'good',
+        notes: pending.notes || '',
+        status: 'Confirmed',
+        createdAt: pending.created || new Date().toISOString()
+    };
+    if (alreadyIdx !== -1) existingAppts[alreadyIdx] = syncedAppt;
+    else existingAppts.push(syncedAppt);
+    saveAppointments(existingAppts);
+    if (typeof updatePortalUI === 'function') updatePortalUI();
+
+    const startIso = (pending.date || new Date().toISOString().slice(0, 10)) + 'T' + (pending.time || '09:00') + ':00';
+    const startDt = new Date(startIso);
+    const endDt = new Date(startDt.getTime() + 2 * 60 * 60 * 1000);
+    const fmtCal = (dt) => dt.getFullYear() +
+        String(dt.getMonth() + 1).padStart(2, '0') +
+        String(dt.getDate()).padStart(2, '0') + 'T' +
+        String(dt.getHours()).padStart(2, '0') +
+        String(dt.getMinutes()).padStart(2, '0') + '00';
+    const gCalStart = isNaN(startDt.getTime()) ? '20260101T090000' : fmtCal(startDt);
+    const gCalEnd = isNaN(endDt.getTime()) ? '20260101T110000' : fmtCal(endDt);
     const gCalUrl = "https://calendar.google.com/calendar/render?action=TEMPLATE&text=" + encodeURIComponent("Cita Tecnica: " + (pending.service || "Plomeria") + " - Morales Plumbing") + "&dates=" + gCalStart + "/" + gCalEnd + "&details=" + encodeURIComponent("Cliente: " + pending.name + "\nTel: " + pending.phone + "\nEmail: " + pending.email + "\nDireccion: " + pending.address + "\nTicket: " + pending.id + "\nNotas: " + (pending.notes || "Ninguna")) + "&location=" + encodeURIComponent(pending.address || "San Jose, CA") + "&add=moralesplumbing026@gmail.com";
 
     // Enlace de confirmación técnica para despacho (permite al técnico marcar recibido / ETA)
@@ -13461,15 +13580,7 @@ async function verifyBookingCode() {
         " [Reportar Demora / Reprogramar](" + techRescheduleUrl + ")\n\n" +
         " *Lic. C-36 #1156542 | San Jose & Santa Clara, CA*";
 
-    fetch("https://api.telegram.org/bot8851834588:AAGBVYYM0pK5EtNgdb-CIWmvKZIOvawi_Lk/sendMessage", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-            chat_id: "5989183300",
-            text: finalTgMsg,
-            parse_mode: "Markdown"
-        })
-    }).catch(e => console.warn('TG final error:', e.message));
+    dispatchAdminTelegram(finalTgMsg, 'booking_confirmed');
 
     // 2. Segundo correo formal al cliente: Políticas legales, paquetes Morales Plumbing y enlace a Calendar
     const secondEmailSubject = lang === 'es'
@@ -13841,7 +13952,7 @@ if(typeof translations !== 'undefined' && translations['es']) {
     "ai_intro_2": "En Morales Plumbing, hemos dejado atrs la era de la adivinanza manual para entrar en la era de la 'precisión quirrgica'. Ustedes no son simples aprendices; son la nueva Élite técnica de Silicon Valley, una fuerza operativa que combina el sudor del oficio con el cerebro de la inteligencia artificial de Grado Militar.",
     "ai_intro_3": "Observen nuestro escudo: esa gota de agua translcida que resguíarda un microchip en su interior no es solo diseño. Simboliza nuestra filosofa de 'Tech-Service': el control absoluto del flujo mediante la innovacin digital.",
     "ai_quote": "\"Nuestra misin es brindar soluciones de la más alta calidad, fusionando la experiencia técnica artesanal con tecnologías avanzadas de IA para proteger la salud pblica y la integridad de los hogares de forma rápida y definitiva.\"  Filosofa Morales Plumbing",
-    "ai_intro_4": "Esta mentalidad de vanguíardia es lo que separa a un plomero convencional de un consultor tecnológico de la Academia Morales. Para dominar este entorno, su primera herramienta no ser un soplete, sino su copiloto digital.",
+    "ai_intro_4": "Esta mentalidad de vanguardia es lo que separa a un plomero convencional de un consultor tecnológico de la Academia Morales. Para dominar este entorno, su primera herramienta no ser un soplete, sino su copiloto digital.",
     "ai_s1_title": "1. Tu Copiloto Digital: Quin es Karla AI?",
     "ai_s1_p1": "En el campo de batalla de la infraestructura hdrica, el conocimiento es poder. Karla AI es nuestra asistente virtual muúltimodal, un Modelo de Lenguíaje de Gran Escala (LLM) que ha sido fine-tuned (ajustado finamente) especficamente con el Código de Plomería de California (CPC) y los esquemas técúúnicos de fabricantes lderes. Karla no 'adivina'; Karla procesa datos vectoriales en tiempo real.",
     "ai_s1_p2": "A travs del Reconocimiento óptico de Caracteres (OCR), ustedes pueden escanear la placa de datos de cualquier equipo y Karla AI les entregar, en menos de 3 segundos, el manual exacto y el rbol de diagnóstico paso a paso. Esta herramienta es la razn por la cual reducimos el tiempo de diagnóstico en un 40%.",
@@ -13853,7 +13964,7 @@ if(typeof translations !== 'undefined' && translations['es']) {
     "ai_t_r1_3": "Basado en datos vectoriales y manuales exactos.",
     "ai_t_r2_1": "Recuperacin de Conocimiento",
     "ai_t_r2_2": "Minutos u horas buscando en PDFs.",
-    "ai_t_r2_3": "< 3 segundos va lenguíaje natural.",
+    "ai_t_r2_3": "< 3 segundos va lenguaje natural.",
     "ai_t_r3_1": "Información",
     "ai_t_r3_2": "Bsqueda manual en libros o internet.",
     "ai_t_r3_3": "Acceso instantneo va OCR de placas de datos.",
@@ -14158,33 +14269,80 @@ function switchAuthMode(mode) {
     }
 }
 
-function submitUserSignIn() {
+function setAuthError(msg) {
+    const box = document.getElementById('auth-error-msg');
+    if (!box) return;
+    if (msg) {
+        box.textContent = msg;
+        box.style.display = 'block';
+    } else {
+        box.textContent = '';
+        box.style.display = 'none';
+    }
+}
+
+function mapFirebaseAuthError(err) {
+    const code = err?.code || '';
+    if (code === 'auth/wrong-password' || code === 'auth/invalid-credential' || code === 'auth/user-not-found') {
+        return 'Correo o contrasena incorrectos. Verifica tus datos o recupera tu contrasena.';
+    }
+    if (code === 'auth/email-already-in-use') {
+        return 'Este correo ya esta registrado. Inicia sesion con tu cuenta.';
+    }
+    if (code === 'auth/weak-password') {
+        return 'La contrasena debe tener al menos 6 caracteres.';
+    }
+    if (code === 'auth/invalid-email') {
+        return 'Ingresa un correo electronico valido.';
+    }
+    if (code === 'auth/too-many-requests') {
+        return 'Demasiados intentos fallidos. Espera unos minutos e intenta de nuevo.';
+    }
+    return err?.message || 'No se pudo completar la autenticacion.';
+}
+
+async function submitUserSignIn() {
+    setAuthError('');
     const email = document.getElementById('auth-signin-email').value.trim();
     const password = document.getElementById('auth-signin-password').value.trim();
 
     if (!email || !password) {
-        alert('Por favor completa tu correo y contraseña.');
+        setAuthError('Por favor completa tu correo y contrasena.');
         return;
     }
 
-    let profile = loadClientProfile();
-    profile.email = email;
-    profile.isLoggedIn = true;
-    if (!profile.name) profile.name = email.split('@')[0];
-    if (!profile.accountType) profile.accountType = 'standard';
-    localStorage.setItem('morales_client_profile', JSON.stringify(profile));
+    if (!window.MoralesFirebase || typeof window.MoralesFirebase.signInWithEmail !== 'function') {
+        setAuthError('Servicio de autenticacion Firebase no disponible. Recarga la pagina.');
+        return;
+    }
 
-    updateAuthUI();
-    showPortalNotification('¡Sesión iniciada con éxito!');
-    
-    if (profile.accountType === 'payment') {
-        switchPortalTab('payments');
-    } else {
-        switchPortalTab('dashboard');
+    const btn = document.getElementById('auth-signin-submit-btn');
+    const prevText = btn ? btn.textContent : '';
+    if (btn) { btn.disabled = true; btn.textContent = 'Verificando...'; }
+
+    try {
+        const { profile } = await window.MoralesFirebase.signInWithEmail(email, password);
+        updateAuthUI();
+        updatePortalUI();
+        updateMembershipCardsUI();
+        updatePricePreview();
+        showPortalNotification('Sesion iniciada con exito.');
+
+        if (profile.accountType === 'payment' && profile.membership === 'free') {
+            switchPortalTab('payments');
+        } else {
+            switchPortalTab('dashboard');
+        }
+    } catch (err) {
+        console.warn('[Auth SignIn Error]', err);
+        setAuthError(mapFirebaseAuthError(err));
+    } finally {
+        if (btn) { btn.disabled = false; btn.textContent = prevText; }
     }
 }
 
-function submitUserSignUp() {
+async function submitUserSignUp() {
+    setAuthError('');
     const name = document.getElementById('auth-signup-name').value.trim();
     const phone = document.getElementById('auth-signup-phone').value.trim();
     const email = document.getElementById('auth-signup-email').value.trim();
@@ -14192,43 +14350,75 @@ function submitUserSignUp() {
     const accountType = document.getElementById('auth-account-type-select').value;
 
     if (!name || !phone || !email || !password) {
-        alert('Por favor completa todos los campos.');
+        setAuthError('Por favor completa todos los campos.');
+        return;
+    }
+    if (password.length < 6) {
+        setAuthError('La contrasena debe tener al menos 6 caracteres.');
+        return;
+    }
+    if (!window.MoralesFirebase || typeof window.MoralesFirebase.signUpWithEmail !== 'function') {
+        setAuthError('Servicio de registro Firebase no disponible. Recarga la pagina.');
         return;
     }
 
-    const profile = {
-        name,
-        phone,
-        email,
-        accountType: accountType || 'standard',
-        membership: accountType === 'payment' ? 'standard' : 'free',
-        isLoggedIn: true,
-        createdAt: new Date().toISOString()
-    };
+    try {
+        // Seguridad P0: Toda cuenta nueva inicia en plan FREE hasta confirmar pago verificado
+        await window.MoralesFirebase.signUpWithEmail(email, password, {
+            name,
+            phone,
+            accountType: accountType || 'standard',
+            requestedPlan: accountType === 'payment' ? 'standard' : 'free'
+        });
 
-    localStorage.setItem('morales_client_profile', JSON.stringify(profile));
-    
-    if (window.MoralesFirebase && typeof window.MoralesFirebase.saveProfile === 'function') {
-        window.MoralesFirebase.saveProfile(profile);
-    }
+        updateAuthUI();
+        updatePortalUI();
+        updateMembershipCardsUI();
+        updatePricePreview();
+        showPortalNotification('Cuenta creada con exito.');
 
-    updateAuthUI();
-    updatePortalUI();
-    showPortalNotification('¡Cuenta creada con éxito!');
-
-    if (accountType === 'payment') {
-        switchPortalTab('payments');
-    } else {
-        switchPortalTab('dashboard');
+        if (accountType === 'payment') {
+            switchPortalTab('payments');
+        } else {
+            switchPortalTab('dashboard');
+        }
+    } catch (err) {
+        console.warn('[Auth SignUp Error]', err);
+        setAuthError(mapFirebaseAuthError(err));
     }
 }
 
-function handleUserSignOut() {
-    const profile = loadClientProfile();
-    profile.isLoggedIn = false;
-    localStorage.setItem('morales_client_profile', JSON.stringify(profile));
+async function handlePasswordReset() {
+    setAuthError('');
+    const email = (document.getElementById('auth-signin-email')?.value || '').trim();
+    if (!email) {
+        setAuthError('Escribe tu correo electronico arriba para enviarte el enlace de recuperacion.');
+        return;
+    }
+    try {
+        await window.MoralesFirebase.sendPasswordReset(email);
+        showPortalNotification('Enlace de recuperacion enviado a tu correo electronico.');
+    } catch (err) {
+        setAuthError(mapFirebaseAuthError(err));
+    }
+}
+window.handlePasswordReset = handlePasswordReset;
+
+async function handleUserSignOut() {
+    if (window.MoralesFirebase && typeof window.MoralesFirebase.signOut === 'function') {
+        await window.MoralesFirebase.signOut();
+    } else {
+        const profile = loadClientProfile();
+        profile.isLoggedIn = false;
+        profile.membership = 'free';
+        profile.membershipVerified = false;
+        localStorage.setItem('morales_client_profile', JSON.stringify(profile));
+    }
     updateAuthUI();
-    showPortalNotification('Has cerrado sesión.');
+    updatePortalUI();
+    updateMembershipCardsUI();
+    updatePricePreview();
+    showPortalNotification('Has cerrado sesion.');
 }
 
 function updateAuthUI() {
@@ -14941,6 +15131,46 @@ document.addEventListener('DOMContentLoaded', () => {
                     openBookingWithService(service || '');
                 }
             }, 400);
+        }
+        const ticket = urlParams.get('ticket');
+        if (action === 'tech_ack' && ticket) {
+            const tech = urlParams.get('tech') || 'master_alex';
+            if (typeof dispatchAdminTelegram === 'function') {
+                dispatchAdminTelegram(`[DESPACHO CONFIRMADO] Tecnico ${tech} confirmo recepcion del ticket ${ticket}.`, 'tech_ack');
+            }
+            if (typeof showPortalNotification === 'function') {
+                showPortalNotification(`Despacho confirmado para Ticket ${ticket}.`);
+            }
+            window.history.replaceState({}, document.title, window.location.pathname);
+        } else if (action === 'tech_reschedule' && ticket) {
+            if (typeof dispatchAdminTelegram === 'function') {
+                dispatchAdminTelegram(`[REPROGRAMACION] Solicitud de demora/reprogramacion abierta para Ticket ${ticket}.`, 'tech_reschedule');
+            }
+            if (typeof showPortalNotification === 'function') {
+                showPortalNotification(`Solicitud de reprogramacion registrada para Ticket ${ticket}.`);
+            }
+            window.history.replaceState({}, document.title, window.location.pathname);
+        }
+        if (urlParams.get('payment_success') === 'true' || urlParams.get('service_payment_success') === 'true') {
+            setTimeout(async () => {
+                if (window.MoralesFirebase && typeof window.MoralesFirebase.loadProfile === 'function') {
+                    await window.MoralesFirebase.loadProfile();
+                }
+                if (typeof updateMembershipCardsUI === 'function') updateMembershipCardsUI();
+                if (typeof updatePortalUI === 'function') updatePortalUI();
+                if (typeof updatePricePreview === 'function') updatePricePreview();
+                if (typeof showPortalNotification === 'function') {
+                    showPortalNotification('Pago recibido con exito. Tu cuenta se actualizara automaticamente tras confirmacion de Stripe.');
+                }
+                window.history.replaceState({}, document.title, window.location.pathname);
+            }, 600);
+        } else if (urlParams.get('payment_cancelled') === 'true') {
+            setTimeout(() => {
+                if (typeof showPortalNotification === 'function') {
+                    showPortalNotification('Proceso de pago cancelado. Puedes reintentar cuando gustes en Opciones de Pago.');
+                }
+                window.history.replaceState({}, document.title, window.location.pathname);
+            }, 500);
         }
     } catch(e) {}
 });
@@ -16364,7 +16594,7 @@ window.closeTermsModal = window.closeTermsModal;
   },
   "privacy_sec6_desc": {
     "en": "All direct email communications originating from moralesplumbing026@gmail.com comply with federal CAN-SPAM regulations, clearly identifying our physical licensed address in San Jose, CA, and providing transparent contact options.",
-    "es": "Todías las comunicaciones por correo electrónico originadas en moralesplumbing026@gmail.com cumplen plenamente con las regulaciones federales CAN-SPAM, identificando claramente nuestra dirección física comercial en San Jose, CA y opciones transparentes de contacto.",
+    "es": "Todas las comunicaciones por correo electrónico originadas en moralesplumbing026@gmail.com cumplen plenamente con las regulaciones federales CAN-SPAM, identificando claramente nuestra dirección física comercial en San Jose, CA y opciones transparentes de contacto.",
     "zh": "来自 moralesplumbing026@gmail.com 的所有直接电子邮件通信均严格遵守联邦 CAN-SPAM 法规，清晰标明我们在加利福尼亚州圣何塞的实体经营地址并提供透明的联系方式。",
     "tl": "Lahat ng komunikasyon sa email mula sa moralesplumbing026@gmail.com ay sumusunod sa mga pederal na regulasyon ng CAN-SPAM, na malinaw na nagpapakita ng aming opisyal na address sa San Jose, CA.",
     "vi": "Mọi liên lạc qua email từ moralesplumbing026@gmail.com đều tuân thủ quy định CAN-SPAM của liên bang, nêu rõ địa chỉ văn phòng tại San Jose, CA và cung cấp các kênh phản hồi minh bạch.",
@@ -16460,7 +16690,7 @@ window.closeTermsModal = window.closeTermsModal;
   },
   "terms_sec3_desc": {
     "en": "The Karla AI / Joe AI assistants and ORION diagnostics provide preliminary automated estimates and troubleshooting orientation. All online quotes are preliminary non-binding estimates. Final pricing and formal scope of work require on-site technical inspection and written contract execution by a licensed C-36 technician.",
-    "es": "Los asistentes Karla IA / Joe IA y el sistema ORION brindan asesoría técnica preliminar y cálculos estimativos de referencia. Todías las cotizaciones en línea son estimaciones no vinculantes. El precio definitivo y el alcance formal del trabajo requieren la inspección presencial y la firma de contrato por un técnico con licencia C-36.",
+    "es": "Los asistentes Karla IA / Joe IA y el sistema ORION brindan asesoría técnica preliminar y cálculos estimativos de referencia. Todas las cotizaciones en línea son estimaciones no vinculantes. El precio definitivo y el alcance formal del trabajo requieren la inspección presencial y la firma de contrato por un técnico con licencia C-36.",
     "zh": "Karla AI / Joe AI 智能助手与 ORION 诊断系统提供初步计算与故障排查建议。所有在线估价均为非约束性参考报价。最终工程价格与正式施工范围必须由持有 C-36 执照的专业技师进行现场技术勘验并签署书面合同后方告确立。",
     "tl": "Ang mga katulong na Karla AI / Joe AI at ORION diagnostics ay nagbibigay ng paunang awtomatikong pagtatantiya. Ang lahat ng online quotes ay paunang non-binding estimates. Ang pinal na presyo ay nangangailangan ng on-site inspection ng lisensyadong C-36 technician.",
     "vi": "Trợ lý Karla AI / Joe AI và hệ thống chẩn đoán ORION cung cấp ước tính sơ bộ và định hướng xử lý sự cố. Mọi báo giá trực tuyến đều là ước tính sơ bộ không ràng buộc. Giá chính thức và khối lượng thi công yêu cầu khảo sát trực tiếp tại hiện trường và hợp đồng bằng văn bản từ kỹ thuật viên C-36.",

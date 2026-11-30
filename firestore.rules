@@ -104,8 +104,25 @@ service cloud.firestore {
     // CCPA: contains PII. Owner-only access enforced.
     // ════════════════════════════════════════════════════════════════════════
     match /user_profiles/{userId} {
-      allow read, write: if request.auth != null
+      allow read: if request.auth != null
         && request.auth.uid == userId;
+
+      // Seguridad P0: el cliente solo puede crear su perfil con plan 'free' (nunca auto-asignarse 'standard'/'premium')
+      allow create: if request.auth != null
+        && request.auth.uid == userId
+        && (!('membership' in request.resource.data) || request.resource.data.membership == 'free')
+        && (!('membershipVerified' in request.resource.data) || request.resource.data.membershipVerified == false);
+
+      // Seguridad P0: el cliente no puede escalar membership ni membershipVerified (solo Admin SDK / Webhook Stripe)
+      allow update: if request.auth != null
+        && request.auth.uid == userId
+        && (!('membership' in request.resource.data)
+            || request.resource.data.membership == resource.data.membership
+            || request.resource.data.membership == 'free')
+        && (!('membershipVerified' in request.resource.data)
+            || request.resource.data.membershipVerified == resource.data.membershipVerified);
+
+      allow delete: if false;
     }
 
     // ════════════════════════════════════════════════════════════════════════
@@ -277,7 +294,7 @@ service cloud.firestore {
     // CCPA: minimal PII (userId). Code is functional data, not personal data,
     //   but the document is still owner-only as a best practice.
     // ════════════════════════════════════════════════════════════════════════
-    match /confirmation_codes/{uid} {
+    match /confirmation_codes/{codeId} {
 
       // Helper: required fields present in the incoming write.
       function codeHasRequiredFields() {
@@ -288,20 +305,22 @@ service cloud.firestore {
         ]);
       }
 
-      // CREATE – authenticated owner only; doc ID must equal the caller's UID;
-      //          userId field must also equal the caller's UID.
+      // CREATE – authenticated owner only; userId must match caller's UID.
       allow create: if request.auth != null
-        && uid == request.auth.uid
         && codeHasRequiredFields()
         && request.resource.data.userId == request.auth.uid;
 
-      // READ – authenticated owner only (doc ID == caller's UID).
+      // READ – authenticated owner only.
       allow read: if request.auth != null
-        && uid == request.auth.uid;
+        && resource.data.userId == request.auth.uid;
 
-      // UPDATE – denied for clients; the code is write-once from the client.
-      //          Use Admin SDK / Cloud Functions to rotate or invalidate codes.
-      allow update: if false;
+      // UPDATE – owner may ONLY mark a pending code as 'used' without altering code or userId.
+      allow update: if request.auth != null
+        && resource.data.userId == request.auth.uid
+        && request.resource.data.userId == resource.data.userId
+        && request.resource.data.code == resource.data.code
+        && resource.data.status == 'pending'
+        && request.resource.data.status == 'used';
 
       // DELETE – denied for clients; use Admin SDK or scheduled cleanup.
       allow delete: if false;
