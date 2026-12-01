@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Technical Requirements - Tank to Tankless</title>
-    <link href="https://fonts.googleapis.com/css2family=Orbitron:wght@400;700&family=Rajdhani:wght@400;600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Rajdhani:wght@400;600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../style.css">
     <style>
         body { background-color: var(--bg-dark); color: #fff; font-family: 'Inter', sans-serif; padding-top: 100px; }
@@ -129,7 +129,7 @@
                 if (cb && cb !== 'none') document.documentElement.dataset.colorblind = cb;
                 var fs = localStorage.getItem('morales_a11y_fontsize');
                 if (fs && fs !== 'normal') document.documentElement.dataset.fontSize = fs;
-                var lang = localStorage.getItem('morales_language') || localStorage.getItem('mp_language') || 'es';
+                var lang = localStorage.getItem('morales_lang') || localStorage.getItem('morales_language') || localStorage.getItem('mp_language') || 'es';
                 if (typeof setLanguage === 'function') setLanguage(lang);
                 else if (typeof switchLang === 'function') switchLang(lang);
             } catch(e) {}

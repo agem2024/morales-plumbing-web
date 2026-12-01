@@ -71,7 +71,9 @@ exports.handler = async function(event, context) {
                 }
             };
         } else {
-            const amountInCents = Math.round((parseFloat(body.amount) || 50) * 100);
+            const parsedAmount = parseFloat(body.amount);
+            const clampedDollars = Number.isFinite(parsedAmount) ? Math.max(1, Math.min(50000, parsedAmount)) : 50;
+            const amountInCents = Math.round(clampedDollars * 100);
             sessionParams = {
                 payment_method_types: ['card'],
                 mode: 'payment',

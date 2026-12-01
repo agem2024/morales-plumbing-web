@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>2027 Zero-NOx Mandate - Heat Pump Water Heaters</title>
     <!-- CSS and Fonts matching Orion aesthetic -->
-    <link href="https://fonts.googleapis.com/css2family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../style.css">
     <style>
         .promo-container {
@@ -95,7 +95,7 @@
                 if (cb && cb !== 'none') document.documentElement.dataset.colorblind = cb;
                 var fs = localStorage.getItem('morales_a11y_fontsize');
                 if (fs && fs !== 'normal') document.documentElement.dataset.fontSize = fs;
-                var lang = localStorage.getItem('morales_language') || localStorage.getItem('mp_language') || 'es';
+                var lang = localStorage.getItem('morales_lang') || localStorage.getItem('morales_language') || localStorage.getItem('mp_language') || 'es';
                 if (typeof setLanguage === 'function') setLanguage(lang);
                 else if (typeof switchLang === 'function') switchLang(lang);
             } catch(e) {}
@@ -393,7 +393,7 @@
     </main>
 
     <footer class="cyber-footer">
-        <p data-i18n="footer_print_watermark">Â© MORALES PLUMBING 2026</p>
+        <p data-i18n="footer_print_watermark">&copy; MORALES PLUMBING 2026</p>
     </footer>
 
     <!-- Script to handle language selection -->

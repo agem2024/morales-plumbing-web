@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Reporte de Plomería Técnica y ánálisis de Precios - Morales Plumbing</title>
-    <link href="https://fonts.googleapis.com/css2family=Orbitron:wght@400;700;900&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
     <style>
         :root {
             --primary: #002b5e;
@@ -168,7 +168,7 @@
                 if (cb && cb !== 'none') document.documentElement.dataset.colorblind = cb;
                 var fs = localStorage.getItem('morales_a11y_fontsize');
                 if (fs && fs !== 'normal') document.documentElement.dataset.fontSize = fs;
-                var lang = localStorage.getItem('morales_language') || localStorage.getItem('mp_language') || 'es';
+                var lang = localStorage.getItem('morales_lang') || localStorage.getItem('morales_language') || localStorage.getItem('mp_language') || 'es';
                 if (typeof setLanguage === 'function') setLanguage(lang);
                 else if (typeof switchLang === 'function') switchLang(lang);
             } catch(e) {}

@@ -54,7 +54,7 @@ exports.handler = async function(event, context) {
             <div style="font-family: 'Inter', Arial, sans-serif; max-width: 600px; margin: 0 auto; background: #0A192F; color: #e2e8f0; border-radius: 12px; overflow: hidden;">
                 <div style="background: linear-gradient(135deg, #0A192F 0%, #112240 100%); padding: 25px 30px; border-bottom: 4px solid #D4AF37;">
                     <h1 style="margin: 0; font-size: 1.4rem; color: #D4AF37; letter-spacing: 2px;">MORALES PLUMBING</h1>
-                    <p style="margin: 5px 0 0; font-size: 0.85rem; color: #00f5ff;">🔔 NUEVA CITA RECIBIDA — ORION Booking System</p>
+                    <p style="margin: 5px 0 0; font-size: 0.85rem; color: #00f5ff;">NUEVA CITA RECIBIDA — ORION Booking System</p>
                 </div>
                 <div style="padding: 25px 30px;">
                     <table style="width: 100%; border-collapse: collapse; font-size: 0.9rem;">

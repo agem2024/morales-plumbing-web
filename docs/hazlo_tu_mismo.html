@@ -4,13 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Hazlo Tú Mismo | Morales Plumbing</title>
-    <link href="https://fonts.googleapis.com/css2family=Orbitron:wght@400;600;700;900&family=Inter:wght@300;400;500;600;700&family=Black+Ops+One&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=Inter:wght@300;400;500;600;700&family=Black+Ops+One&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../style.css">
     <link rel="stylesheet" href="../universe.css">
     <style>
         :root { --cyan: #00f5ff; --orange: #ff8c00; --dark: #030712; --card: rgba(8, 14, 36, 0.45); --border: #000000; --text: #d9e8f0; }
         body { background-color: var(--dark); background-image: url('../assets/service_smart_repair_1778369346415.webp'); background-size: cover; background-position: center; background-attachment: fixed; background-blend-mode: overlay; color: var(--text); font-family: 'Inter', sans-serif; min-height: 100vh; }
-        .faq-nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; display: flex; align-items: center; justify-content: space-between; padding: 1rem 2rem; background: rgba(3, 7, 18, 0.9); backdrop-filter: blur(14px); border-bottom: 3px solid #000; }
+        .faq-nav { position: sticky; top: 0; left: 0; right: 0; z-index: 900; display: flex; align-items: center; justify-content: space-between; padding: 0.75rem 2rem; background: rgba(3, 7, 18, 0.94); backdrop-filter: blur(14px); border-bottom: 2px solid #D4AF37; }
         .faq-nav a { color: var(--orange); text-decoration: none; font-family: 'Orbitron'; font-weight: 700; }
         .faq-hero { padding: 120px 20px 40px; text-align: center; }
         .graffiti-title { font-family: 'Black Ops One', cursive; font-size: 2.2rem; text-transform: uppercase; background: linear-gradient(to bottom, #ffffff, #00f5ff, #ff8c00); -webkit-background-clip: text; -webkit-text-fill-color: transparent; filter: drop-shadow(2px 2px 0px #000); margin: 0; }
@@ -120,7 +120,7 @@
         }
         .guide-box ul { list-style: none; padding-left: 0; margin: 0; }
         .guide-box ul li { padding: 6px 0; font-size: 1.05rem; }
-        .guide-box ul li::before { content: "??"; margin-right: 10px; color: var(--cyan); }
+        .guide-box ul li::before { content: ""; margin-right: 0; }
         
         .step-container {
             display: flex;
@@ -239,7 +239,7 @@
                 if (cb && cb !== 'none') document.documentElement.dataset.colorblind = cb;
                 var fs = localStorage.getItem('morales_a11y_fontsize');
                 if (fs && fs !== 'normal') document.documentElement.dataset.fontSize = fs;
-                var lang = localStorage.getItem('morales_language') || localStorage.getItem('mp_language') || 'es';
+                var lang = localStorage.getItem('morales_lang') || localStorage.getItem('morales_language') || localStorage.getItem('mp_language') || 'es';
                 if (typeof setLanguage === 'function') setLanguage(lang);
                 else if (typeof switchLang === 'function') switchLang(lang);
             } catch(e) {}
@@ -263,13 +263,11 @@
     </header>
 
     <nav class="faq-nav">
-        <a href="../index.html" data-i18n="nav_back"> BACK</a>        <div class="lang-controls">
-            
-            
-            
-            
-            
-            
+        <a href="../index.html" data-i18n="nav_back">&larr; VOLVER AL INICIO</a>
+        <div class="lang-controls" style="display:flex; gap:8px; align-items:center;">
+            <a href="diy_hub.html?issue=custom" class="lang-btn" style="text-decoration:none; border-color:var(--cyan); color:var(--cyan);">ORION AR HUB</a>
+            <button type="button" class="lang-btn" onclick="setLanguage('es')">ES</button>
+            <button type="button" class="lang-btn" onclick="setLanguage('en')">EN</button>
         </div>
     </nav>
 
@@ -303,7 +301,7 @@
     </header>
 <section id="search-section" class="faq-hero" style="border-top: 3px solid var(--orange);">
         <h1 class="graffiti-title" data-i18n="htm_title">Hazlo Tú Mismo</h1>
-        <p style="color: #aaa; margin-top: 10px; font-family: 'Orbitron'; letter-spacing: 1px;" data-i18n="htm_subtitle">Top 10 Easy Home Repairs from FAQ 100</p>
+        <p style="color: #aaa; margin-top: 10px; font-family: 'Orbitron'; letter-spacing: 1px;" data-i18n="htm_subtitle">Top 20 Easy Home Repairs &mdash; Morales Plumbing DIY Hub</p>
         <div class="search-container">
             <input type="text" id="searchInput" class="faq-search" placeholder="Buscar reparación / Search repair..." onkeyup="filterTasks()">
         </div>
@@ -335,7 +333,7 @@
     
 <section class="lp-hook">
         <h2 data-i18n="lp_hook_title">¿Miedo a Repararlo Tú Mismo?</h2>
-        <p data-i18n="lp_hook_desc">Las emergencias de plomería son estresantes, pero el 80% de los problemas comunes pueden ser resueltos por cualquier persona en menos de 30 minutos. Ahorra dinero y pierde el miedo al fracaso: nuestras guías visuales están diseñadías específicamente para principiantes absolutos.</p>
+        <p data-i18n="lp_hook_desc">Las emergencias de plomería son estresantes, pero el 80% de los problemas comunes pueden ser resueltos por cualquier persona en menos de 30 minutos. Ahorra dinero y pierde el miedo al fracaso: nuestras guías visuales están diseñadas específicamente para principiantes absolutos.</p>
     </section>
 <section class="lp-features">
         <h2 data-i18n="lp_feat_title">¿Qué Incluye Nuestro Hub Visual?</h2>
@@ -348,7 +346,7 @@
             <div class="lp-feat-card">
                 <img src="../assets/service_faq_hub_1778369361208.webp" alt="100% Visual" style="width:100%; max-height:120px; object-fit:contain; margin-bottom:15px; border-radius:8px;">
                 <h4 data-i18n="lp_f2">100% Visual</h4>
-                <p data-i18n="lp_f2_d">Diseño en tarjetas interactivas e ilustraciones técnicas detalladías por Inteligencia Artificial.</p>
+                <p data-i18n="lp_f2_d">Diseño en tarjetas interactivas e ilustraciones técnicas detalladas por Inteligencia Artificial.</p>
             </div>
             <div class="lp-feat-card">
                 <img src="../assets/comic_shield.webp" alt="Cero Riesgos" style="width:100%; max-height:120px; object-fit:contain; margin-bottom:15px; border-radius:8px;">
@@ -384,15 +382,15 @@
         <h2 data-i18n="lp_faq_title">Preguntas Frecuentes del DIY</h2>
         <div class="lp-faq-item">
             <h4 data-i18n="lp_q1">¿Necesito experiencia previa con herramientas?</h4>
-            <p data-i18n="lp_a1">Absolutamente no. Todías las guías de este portal fueron curadías asumiendo que nunca has tocado una pinza en tu vida. Empezamos desde lo más básico.</p>
+            <p data-i18n="lp_a1">Absolutamente no. Todas las guías de este portal fueron curadas asumiendo que nunca has tocado una pinza en tu vida. Empezamos desde lo más básico.</p>
         </div>
         <div class="lp-faq-item">
             <h4 data-i18n="lp_q2">¿Cuánto dinero aproximado gastaré en materiales?</h4>
-            <p data-i18n="lp_a2">La gran mayoría de las reparaciones aquí listadías utilizan insumos que cuestan menos de $20 dólares, o incluso cosas que ya tienes en casa como Vinagre o Jabón.</p>
+            <p data-i18n="lp_a2">La gran mayoría de las reparaciones aquí listadas utilizan insumos que cuestan menos de $20 dólares, o incluso cosas que ya tienes en casa como Vinagre o Jabón.</p>
         </div>
         <div class="lp-faq-item">
             <h4 data-i18n="lp_q3">¿Y si cometo un error y rompo algo?</h4>
-            <p data-i18n="lp_a3">Todías las guías inician con el paso de seguridad más importante (como cerrar la llave de paso). Si algo sale mal, tu casa está segura. Además, nuestro asistente Joe AI está disponible para ayudarte.</p>
+            <p data-i18n="lp_a3">Todas las guías inician con el paso de seguridad más importante (como cerrar la llave de paso). Si algo sale mal, tu casa está segura. Además, nuestra asistente Karla AI está disponible para ayudarte.</p>
         </div>
     </section>
 <script>
@@ -499,7 +497,7 @@
                             <span style="color: var(--cyan); font-weight: bold; font-size: 1.5rem;" id="icon-${task.key}">+</span>
                         </div>
                         <div class="diy-task-content" id="content-${task.key}">
-                            <button class="close-modal-btn" onclick="toggleTask('${task.key}')">? CERRAR GUÍA</button>
+                            <button class="close-modal-btn" onclick="toggleTask('${task.key}')">&times; CERRAR GUÍA</button>
                             <p data-i18n="htm_${task.key}_desc" style="font-size: 1.25rem; margin-top: 0; margin-bottom: 15px; text-align: center; color: #fff; font-style: italic;"></p>
                             
                             <div class="guide-hero">
@@ -534,16 +532,29 @@
             });
         }
 
+        const TASK_KEY_ALIASES = {
+            caulk: 'caulk_tub',
+            dishwasher: 'dishwasher_filter',
+            shower: 'showerhead',
+            valve: 'fill_valve',
+            tankless_flush: 'drain_heater',
+            main_filter: 'house_filter'
+        };
+
         let currentActive = null;
-        function toggleTask(key) {
+        function toggleTask(rawKey) {
+            const key = TASK_KEY_ALIASES[rawKey] || rawKey;
+            const content = document.getElementById('content-' + key);
+            const icon = document.getElementById('icon-' + key);
+            if (!content || !icon) return;
+
             if (currentActive && currentActive !== key) {
-                document.getElementById('content-'+currentActive).classList.remove('active');
-                document.getElementById('icon-'+currentActive).innerText = '+';
+                const prevContent = document.getElementById('content-' + currentActive);
+                const prevIcon = document.getElementById('icon-' + currentActive);
+                if (prevContent) prevContent.classList.remove('active');
+                if (prevIcon) prevIcon.innerText = '+';
             }
-            
-            const content = document.getElementById('content-'+key);
-            const icon = document.getElementById('icon-'+key);
-            
+
             if (content.classList.contains('active')) {
                 content.classList.remove('active');
                 icon.innerText = '+';
@@ -580,9 +591,9 @@
             result.innerText = '';
             input.value = '';
             
-            if (key === 'caulk') {
+            if (key === 'caulk' || key === 'caulk_tub') {
                 box.style.display = 'block';
-                title.innerText = 'Caulk Calculator';
+                title.innerText = 'Caulk Calculator / Calculadora de Silicón';
                 label.innerText = 'Linear feet of tub (ft):';
                 window.currentCalc = 'caulk';
             } else if (key === 'washer_hose') {
@@ -605,10 +616,10 @@
             
             if (window.currentCalc === 'caulk') {
                 const tubes = Math.ceil(val / 10);
-                res.innerText = `Joe AI says: You need ${tubes} tube(s) of 10oz 100% Silicone Caulk for ${val} ft.`;
+                res.innerText = `Karla AI: You need ${tubes} tube(s) of 10oz 100% Silicone Caulk for ${val} ft.`;
             } else if (window.currentCalc === 'hose') {
                 const length = val + 2; 
-                res.innerText = `Joe AI says: Buy hoses at least ${length} ft long to allow moving the washer safely.`;
+                res.innerText = `Karla AI: Buy hoses at least ${length} ft long to allow moving the washer safely.`;
             }
         }
 
@@ -640,7 +651,7 @@
                 function populateDynamicLists(lang) {
             const data = {
                 en: {
-                    close: "? CLOSE GUIDE", stepWord: "STEP", descText: "Detailed visual guide",
+                    close: "&times; CLOSE GUIDE", stepWord: "STEP", descText: "Detailed visual guide",
                     disposal: { m: ["None"], t: ["1/4 inch Allen Wrench"], s: ["Turn off power.", "Insert wrench into bottom center hole.", "Crank back and forth until loose.", "Press red reset button.", "Turn on power and test."] },
                     heater: { m: ["None"], t: ["Screwdriver"], s: ["Turn off power to heater.", "Remove upper access panel.", "Press red reset button firmly.", "Replace panel and restore power."] },
                     toilet: { m: ["Universal Flapper"], t: ["None"], s: ["Turn off wall valve.", "Flush to drain tank.", "Unhook old flapper chain.", "Install new flapper and connect chain.", "Turn on water."] },
@@ -665,7 +676,7 @@
                     gfi: { m: ["None"], t: ["None"], s: ["Locate tripped GFI outlet.", "Unplug all appliances from it.", "Press the RESET button firmly.", "Plug in appliance and test."] }
                 },
                 es: {
-                    close: "? CERRAR GUÍA", stepWord: "PASO", descText: "Guía visual detallada",
+                    close: "&times; CERRAR GUÍA", stepWord: "PASO", descText: "Guía visual detallada",
                     disposal: { m: ["Ninguno"], t: ["Llave Allen 1/4\""], s: ["Apaga la corriente.", "Inserta llave en orificio inferior.", "Gira de lado a lado hasta aflojar.", "Presiona botón rojo de reinicio.", "Enciende y prueba."] },
                     heater: { m: ["Ninguno"], t: ["Destornillador"], s: ["Apaga el calentador.", "Quita el panel superior.", "Presiona el botón rojo de reinicio.", "Coloca panel y enciende."] },
                     toilet: { m: ["Flapper Universal"], t: ["Ninguna"], s: ["Cierra válvula de pared.", "Tira cadena para vaciar tanque.", "Desengancha flapper viejo.", "Instala el nuevo y conecta cadena.", "Abre el agua."] },
@@ -677,7 +688,7 @@
                     smell: { m: ["Agua"], t: ["Ninguna"], s: ["Busca el drenaje de piso seco.", "Vierte 1 galón de agua.", "Esto sella la trampa P bloqueando gas."] },
                     anode: { m: ["Cinta Teflón"], t: ["Dado 1-1/16\""], s: ["Apaga agua y calentador.", "Drena un poco de agua.", "Desenrosca el Anodo con dado.", "Inspecciona: si se ve alambre, cambia.", "Pon teflón y reinstala."] },
                     drain_heater: { m: ["Manguera de jardín"], t: ["Destornillador"], s: ["Apaga calentador y agua fría.", "Conecta manguera a válvula.", "Abre una llave de agua caliente.", "Abre válvula y drena.", "Cierra válvula y llena."] },
-                    plunge_toilet: { m: ["Guíantes"], t: ["Destapacaños (Plunger)"], s: ["Asegura que agua cubra el chupón.", "Sella bien el desagüe.", "Empuja suave, jala fuerte.", "Repite 5-10 veces.", "Descarga para probar."] },
+                    plunge_toilet: { m: ["Guantes"], t: ["Destapacaños (Plunger)"], s: ["Asegura que agua cubra el chupón.", "Sella bien el desagüe.", "Empuja suave, jala fuerte.", "Repite 5-10 veces.", "Descarga para probar."] },
                     main_filter: { m: ["Filtro Nuevo", "Lubricante O-ring"], t: ["Llave de Filtro"], s: ["Cierra válvula principal.", "Presiona botón de alivio.", "Desenrosca vaso con la llave.", "Cambia filtro y lubrica O-ring.", "Aprieta y abre el agua."] },
                     dishwasher_filter: { m: ["Jabón", "Cepillo viejo"], t: ["Ninguna"], s: ["Saca la canasta inferior.", "Gira y saca el filtro cilíndrico.", "Lava con agua tibia y jabón.", "Talla con cepillo de dientes.", "Vuelve a colocar y asegurar."] },
                     washer_hose: { m: ["Mangueras Acero Inox"], t: ["Pinzas"], s: ["Cierra válvulas de agua.", "Quita mangueras viejas.", "Conecta mangueras nuevas.", "Aprieta a mano y luego 1/4 con pinza."] },
@@ -691,15 +702,15 @@
                 }
             };
             
-            // Add automatic ZH, TL, VI via deep copy from ES and minor string updates
+            // Add automatic ZH, TL, VI via deep copy from ES and clean UTF-8 labels
             data.zh = JSON.parse(JSON.stringify(data.es));
-            data.zh.close = "? ????"; data.zh.stepWord = "?"; data.zh.descText = "???????";
+            data.zh.close = "&times; 关闭指南"; data.zh.stepWord = "步骤"; data.zh.descText = "详细图解指南";
             
             data.tl = JSON.parse(JSON.stringify(data.es));
-            data.tl.close = "? ISARA ANG GABAY"; data.tl.stepWord = "HAKBANG"; data.tl.descText = "Detalyadong gabay biswal";
+            data.tl.close = "&times; ISARA ANG GABAY"; data.tl.stepWord = "HAKBANG"; data.tl.descText = "Detalyadong gabay biswal";
             
             data.vi = JSON.parse(JSON.stringify(data.es));
-            data.vi.close = "? ÐÓNG HU?NG D?N"; data.vi.stepWord = "BU?C"; data.vi.descText = "Hu?ng d?n tr?c quan chi ti?t";
+            data.vi.close = "&times; ĐÓNG HƯỚNG DẪN"; data.vi.stepWord = "BƯỚC"; data.vi.descText = "Hướng dẫn trực quan chi tiết";
             
             const d = data[lang] || data['es'];
             
@@ -707,15 +718,15 @@
                 const contentEl = document.getElementById('content-'+t.key);
                 if (!contentEl) return;
                 
-                // Multilinguíal Close Button
+                // Multilingual Close Button
                 const closeBtn = contentEl.querySelector('.close-modal-btn');
                 if(closeBtn) closeBtn.innerHTML = d.close;
                 
-                // Multilinguíal Description
+                // Multilingual Description
                 const descEl = contentEl.querySelector('p[data-i18n]');
                 if(descEl) descEl.innerHTML = d.descText;
 
-                // Multilinguíal Subheaders
+                // Multilingual Subheaders
                 const matH4 = contentEl.querySelector('h4[data-i18n="htm_materials"]');
                 if(matH4) matH4.innerHTML = '<i class="fas fa-box-open"></i> ' + (lang==='en' ? 'Materials Needed' : lang==='es' ? 'Materiales' : 'Materiales/Materials');
                 
@@ -757,41 +768,32 @@
     <!-- MORALES PLUMBING OFFICIAL FOOTER -->
 <footer class="footer-area">
         <div class="footer-security">
-            <span><span class="security-dot">?</span> <span data-i18n="footer_e2ee">Secure &amp; Privacy-First</span></span>
-            <span><span class="security-dot">?</span> <span data-i18n="footer_cyber">AI-Powered Platform</span></span>
+            <span><span class="security-dot">&bull;</span> <span data-i18n="footer_e2ee">Secure &amp; Privacy-First</span></span>
+            <span><span class="security-dot">&bull;</span> <span data-i18n="footer_cyber">AI-Powered Platform</span></span>
         </div>
 
                 <div class="footer-branding-block">
             <div class="footer-slogan">
                 <span data-i18n="slogan_text">Defining the Future of Flow. Innovation for Life. </span>
-                <span class="graffiti-text" style="font-size: 1.8rem;">EcoAIBiz</span>
+                <span class="graffiti-text" style="font-size: 1.8rem;">Morales Plumbing</span>
             </div>
             
             <!-- Company Info & Social Links (LOCKED) -->
             <div class="company-fixed-info" style="margin-top: 1.5rem; text-align: center; color: #a0aec0; font-family: 'Inter', sans-serif;">
                 <div style="display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; margin-bottom: 1rem; font-size: 0.9rem;">
                     <span><strong data-i18n="contact_loc" style="color: var(--neon-cyan);">Location:</strong> San Jose, California</span>
-                    <span><strong data-i18n="contact_email" style="color: var(--neon-cyan);">Email:</strong> <a href="mailto:moralesplumbing026@gmail.com" style="color: #fff; text-decoration: none;">moralesplumbing026@gmail.com</a> | <a href="https://t.me/nekon" target="_blank" style="color: inherit; font-weight: bold;">Telegram: @nekon</a></span>
+                    <span><strong data-i18n="contact_email" style="color: var(--neon-cyan);">Email:</strong> <a href="mailto:moralesplumbing026@gmail.com" style="color: #fff; text-decoration: none;">moralesplumbing026@gmail.com</a></span>
                     <span><strong data-i18n="contact_phone" style="color: var(--neon-cyan);">Phone:</strong> <a href="tel:+16692134422" style="color: #fff; text-decoration: none;">(669) 213-4422</a></span>
                     <span><strong data-i18n="contact_lic" style="color: var(--neon-cyan);">License:</strong> C-36 #1156542</span>
                 </div>
                 
                 <div class="social-links" style="display: flex; justify-content: center; gap: 15px; flex-wrap: wrap;">
-                    <a href="#" style="background: rgba(255,255,255,0.1); padding: 8px 15px; border-radius: 5px; color: #fff; text-decoration: none; border: 1px solid rgba(0,245,255,0.2); display: flex; align-items: center; gap: 8px;">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
-                        Instagram
-                    </a>
-                    <a href="#" style="background: rgba(255,255,255,0.1); padding: 8px 15px; border-radius: 5px; color: #fff; text-decoration: none; border: 1px solid rgba(0,245,255,0.2); display: flex; align-items: center; gap: 8px;">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
-                        Facebook
-                    </a>
-                    <a href="#" style="background: rgba(255,255,255,0.1); padding: 8px 15px; border-radius: 5px; color: #fff; text-decoration: none; border: 1px solid rgba(0,245,255,0.2); display: flex; align-items: center; gap: 8px;">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-                        LinkedIn
-                    </a>
-                    <a href="https://www.youtube.com/@MoralesPlumbing" target="_blank" style="background: rgba(255,255,255,0.1); padding: 8px 15px; border-radius: 5px; color: #fff; text-decoration: none; border: 1px solid rgba(0,245,255,0.2); display: flex; align-items: center; gap: 8px;">
+                    <a href="https://www.youtube.com/@MoralesPlumbing" target="_blank" rel="noopener noreferrer" style="background: rgba(255,255,255,0.1); padding: 8px 15px; border-radius: 5px; color: #fff; text-decoration: none; border: 1px solid rgba(0,245,255,0.2); display: flex; align-items: center; gap: 8px;">
                         <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0-3.897.266-4.356 2.62-4.385 8.816.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0 3.897-.266 4.356-2.62 4.385-8.816-.029-6.185-.484-8.549-4.385-8.816zm-10.615 12.816v-8l8 3.993-8 4.007z"/></svg>
                         YouTube
+                    </a>
+                    <a href="https://www.morales-plumbing.com" target="_blank" rel="noopener noreferrer" style="background: rgba(255,255,255,0.1); padding: 8px 15px; border-radius: 5px; color: #fff; text-decoration: none; border: 1px solid rgba(212,175,55,0.4); display: flex; align-items: center; gap: 8px;">
+                        www.morales-plumbing.com
                     </a>
                 </div>
             </div>
@@ -817,15 +819,16 @@
         </div>
 
         <nav class="footer-nav">
-            <a href="#about" data-i18n="nav_about">MISIÓN</a>
+            <a href="../index.html#about" data-i18n="nav_about">MISIÓN</a>
+            <a href="b2b_hub.html">B2B &amp; PROYECTOS</a>
             <a href="pricebook.html" data-i18n="nav_pricebook">PRICE BOOK</a>
             <a href="legal.html" data-i18n="nav_legal">LEGAL</a>
-            <a href="#" onclick="openPrivacyModal(); return false;" style="color: #00f5ff; text-decoration: none;" aria-label="Política de Privacidad">PRIVACY POLICY</a>
-            <a href="#" onclick="openTermsModal(); return false;" style="color: #00f5ff; text-decoration: none;" aria-label="Términos de Servicio">TERMS OF SERVICE</a>
+            <a href="legal.html#privacidad" style="color: #00f5ff; text-decoration: none;" aria-label="Política de Privacidad">PRIVACY POLICY</a>
+            <a href="legal.html#terminos" style="color: #00f5ff; text-decoration: none;" aria-label="Términos de Servicio">TERMS OF SERVICE</a>
         </nav>
 
         <div class="footer-copyright-main" data-i18n="footer_rights_long">
-            © 2026 Morales Plumbing. Todos los derechos reservados. El contenido, videos, imágenes generadías y la tecnología ORION / Joe son propiedad intelectual exclusiva de Morales Plumbing y NeKon AI aGent Consulting.
+            © 2026 Morales Plumbing. Todos los derechos reservados. El contenido, videos, imágenes generadas y la tecnología ORION / Karla AI son propiedad intelectual exclusiva de Morales Plumbing.
         </div>
 
         <div class="footer-copyright-branded">
@@ -836,8 +839,8 @@
         <div style="margin-top: 18px; padding-top: 14px; border-top: 1px solid rgba(255,255,255,0.07); text-align: center; font-size: 0.73rem; color: #4a5568; line-height: 1.6;">
             Morales Plumbing collects contact information solely to process service requests. We do not sell personal data.
             California residents have rights under <strong style="color:#718096;">CCPA</strong>.
-            Data stored locally on your device. See our <a href="#" onclick="openPrivacyModal(); return false;" style="color:#00f5ff; text-decoration:underline;">Privacy Policy</a> and <a href="#" onclick="openTermsModal(); return false;" style="color:#00f5ff; text-decoration:underline;">Terms of Service</a>.
-            Lic. CSLB C-36 #1156542 | San Jose, CA | (669) 213-4422
+            Data stored locally on your device. See our <a href="legal.html#privacidad" style="color:#00f5ff; text-decoration:underline;">Privacy Policy</a> and <a href="legal.html#terminos" style="color:#00f5ff; text-decoration:underline;">Terms of Service</a>.
+            Lic. CSLB C-36 #1156542 | DIR #1000854210 | San Jose, CA | Bid: (669) 234-2444 | Office: (669) 213-4422
         </div>
     </footer>
 

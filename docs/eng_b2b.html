@@ -38,7 +38,7 @@
                 if (cb && cb !== 'none') document.documentElement.dataset.colorblind = cb;
                 var fs = localStorage.getItem('morales_a11y_fontsize');
                 if (fs && fs !== 'normal') document.documentElement.dataset.fontSize = fs;
-                var lang = localStorage.getItem('morales_language') || localStorage.getItem('mp_language') || 'es';
+                var lang = localStorage.getItem('morales_lang') || localStorage.getItem('morales_language') || localStorage.getItem('mp_language') || 'es';
                 if (typeof setLanguage === 'function') setLanguage(lang);
                 else if (typeof switchLang === 'function') switchLang(lang);
             } catch(e) {}
@@ -107,8 +107,11 @@
             </ul>
         </div>
         
-        <div style="text-align: center; margin-top: 50px;">
-            <a href="../index.html#services" class="back-btn" data-i18n="eng_back">← Volver a Servicios Centrales</a>
+        <div style="text-align: center; margin-top: 40px; display: flex; justify-content: center; gap: 14px; flex-wrap: wrap;">
+            <a href="b2b_hub.html" class="back-btn" style="background: #D4AF37; color: #0A192F; border-color: #D4AF37;">Hub B2B &amp; Bid Desk</a>
+            <a href="b2b_proyectos_nuevos.html" class="back-btn">Proyectos Nuevos (New Construction)</a>
+            <a href="b2b_renovaciones_ti.html" class="back-btn" style="border-color: #ff8c00; color: #ff8c00;">Renovaciones &amp; Commercial TI</a>
+            <a href="../index.html#services" class="back-btn" data-i18n="eng_back">&larr; Volver a Servicios Centrales</a>
         </div>
     </div>
 
@@ -116,7 +119,7 @@
     <script>
         document.addEventListener('DOMContentLoaded', () => {
             if (typeof setLanguage === 'function') {
-                setLanguage(localStorage.getItem('morales_lang') || 'en');
+                setLanguage(localStorage.getItem('morales_lang') || localStorage.getItem('morales_language') || 'es');
             }
         });
     </script>
@@ -125,10 +128,12 @@
     <footer style="background: linear-gradient(135deg, #0A192F 0%, #112240 100%); border-top: 4px solid #D4AF37; padding: 30px 20px; text-align: center; font-family: 'Inter', sans-serif; color: #fff; margin-top: 50px;">
         <div style="max-width: 800px; margin: 0 auto;">
             <h3 style="color: #D4AF37; margin-bottom: 15px; font-weight: bold;">MORALES PLUMBING</h3>
-            <p style="margin: 5px 0; font-size: 0.9rem;">San Jose, CA | Lic. C-36 #1156542</p>
+            <p style="margin: 5px 0; font-size: 0.9rem;">San Jose, CA | Lic. C-36 #1156542 | DIR PWCR #1000854210</p>
             <p style="margin: 5px 0; font-size: 0.9rem;">
-                <a href="tel:+16692134422" style="color: #00f5ff; text-decoration: none;">(669) 213-4422</a> | 
-                <a href="mailto:moralesplumbing026@gmail.com" style="color: #00f5ff; text-decoration: none;">moralesplumbing026@gmail.com</a>
+                Bid/B2B: <a href="tel:+16692342444" style="color: #D4AF37; text-decoration: none; font-weight: 700;">(669) 234-2444</a> |
+                Office: <a href="tel:+16692134422" style="color: #00f5ff; text-decoration: none;">(669) 213-4422</a> | 
+                <a href="mailto:moralesplumbing026@gmail.com" style="color: #00f5ff; text-decoration: none;">moralesplumbing026@gmail.com</a> |
+                <a href="https://www.morales-plumbing.com" style="color: #D4AF37; text-decoration: none;">www.morales-plumbing.com</a>
             </p>
             <p style="margin: 20px 0 0; font-size: 0.8rem; color: #888;">
                 &copy; 2026 Morales Plumbing. Todos los derechos reservados.

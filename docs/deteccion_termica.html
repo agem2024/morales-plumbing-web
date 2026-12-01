@@ -382,7 +382,7 @@
     <script>
         window.addEventListener('DOMContentLoaded', () => {
             if (typeof setLanguage === 'function') {
-                setLanguage(localStorage.getItem('morales_lang') || 'en');
+                setLanguage(localStorage.getItem('morales_lang') || localStorage.getItem('morales_language') || 'es');
             }
         });
     </script>

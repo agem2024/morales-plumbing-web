@@ -149,7 +149,7 @@
                 if (cb && cb !== 'none') document.documentElement.dataset.colorblind = cb;
                 var fs = localStorage.getItem('morales_a11y_fontsize');
                 if (fs && fs !== 'normal') document.documentElement.dataset.fontSize = fs;
-                var lang = localStorage.getItem('morales_language') || localStorage.getItem('mp_language') || 'es';
+                var lang = localStorage.getItem('morales_lang') || localStorage.getItem('morales_language') || localStorage.getItem('mp_language') || 'es';
                 if (typeof setLanguage === 'function') setLanguage(lang);
                 else if (typeof switchLang === 'function') switchLang(lang);
             } catch(e) {}
@@ -217,7 +217,7 @@
                 
                 <ul class="tier-list">
                     <li class="tier-good">
-                        <strong>Nivel GOOD (Estándar) â $450 - $700</strong><br><span data-i18n="svc_1_good_desc">Resolución mediante un diagnóstico visual y acústico básico. Se emplea un parche estándar y equipo manual para fugas accesibles. Ideal para reparaciones rápidías de bajo impacto.</span></li>
+                        <strong>Nivel GOOD (Estándar) â $450 - $700</strong><br><span data-i18n="svc_1_good_desc">Resolución mediante un diagnóstico visual y acústico básico. Se emplea un parche estándar y equipo manual para fugas accesibles. Ideal para reparaciones rápidas de bajo impacto.</span></li>
                     <li class="tier-better">
                         <strong>Nivel BETTER (Premium) â $585 - $900</strong><br><span data-i18n="svc_1_better_desc">Integración de termografía (FLIR) y prueba de caída de presión. Reparación mediante recubrimiento epóxico, lo cual garantiza una mayor longevidad sin reemplazar la línea completa.</span></li>
                     <li class="tier-best">

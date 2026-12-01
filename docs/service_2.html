@@ -149,7 +149,7 @@
                 if (cb && cb !== 'none') document.documentElement.dataset.colorblind = cb;
                 var fs = localStorage.getItem('morales_a11y_fontsize');
                 if (fs && fs !== 'normal') document.documentElement.dataset.fontSize = fs;
-                var lang = localStorage.getItem('morales_language') || localStorage.getItem('mp_language') || 'es';
+                var lang = localStorage.getItem('morales_lang') || localStorage.getItem('morales_language') || localStorage.getItem('mp_language') || 'es';
                 if (typeof setLanguage === 'function') setLanguage(lang);
                 else if (typeof switchLang === 'function') switchLang(lang);
             } catch(e) {}
@@ -209,7 +209,7 @@
             
             <div class="service-text-block">
                 <p data-i18n="svc_2_p1">El reemplazo total de tuberías (Repipe) no es un simple parche, es un trasplante de corazón para su hogar. En <strong>Morales Plumbing</strong> entendemos que las tuberías viejas de hierro galvanizado o plomo representan un peligro inminente de inundaciones y degradación de la calidad del agua.</p>
-                <p data-i18n="svc_2_p2">Con nuestros métodos modernos, reemplazamos por completo la infraestructura de agua utilizando sistemas híbridos de cobre y PEX de grado comercial. Esta inversión erradica el agua turbia, la baja presión y las fugas crónicas, revalorizando su propiedad instantáneamente y asegurando un flujo puro por las próximas décadías.</p>
+                <p data-i18n="svc_2_p2">Con nuestros métodos modernos, reemplazamos por completo la infraestructura de agua utilizando sistemas híbridos de cobre y PEX de grado comercial. Esta inversión erradica el agua turbia, la baja presión y las fugas crónicas, revalorizando su propiedad instantáneamente y asegurando un flujo puro por las próximas décadas.</p>
 
                 <h2 class="tech-spec-header" data-i18n="lbl_tech_specs">Especificaciones para el Técnico (G/B/B)</h2>
                 <p style="font-size: 0.9em; color: #a0a0a0;">Este servicio exige un protocolo de diagnóstico riguroso. El técnico debe aislar las líneas, purgar el sistema si es necesario y mapear la firma térmica o el diferencial acústico para justificar la venta de la reparación basándose en los siguientes tres niveles escalonados:</p>

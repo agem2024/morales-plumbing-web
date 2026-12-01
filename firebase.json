@@ -35,6 +35,11 @@
       "**/*.sh",
       "**/*.ps1",
       "**/*.md",
+      "firestore.rules",
+      "firestore.indexes.json",
+      "netlify/**",
+      "netlify.toml",
+      ".firebaserc",
       "package.json",
       "package-lock.json"
     ],

@@ -127,7 +127,7 @@
                 if (cb && cb !== 'none') document.documentElement.dataset.colorblind = cb;
                 var fs = localStorage.getItem('morales_a11y_fontsize');
                 if (fs && fs !== 'normal') document.documentElement.dataset.fontSize = fs;
-                var lang = localStorage.getItem('morales_language') || localStorage.getItem('mp_language') || 'es';
+                var lang = localStorage.getItem('morales_lang') || localStorage.getItem('morales_language') || localStorage.getItem('mp_language') || 'es';
                 if (typeof setLanguage === 'function') setLanguage(lang);
                 else if (typeof switchLang === 'function') switchLang(lang);
             } catch(e) {}
@@ -195,7 +195,7 @@
                 
                 renderMedia(currentLang);
             } catch(e) {
-                document.getElementById('gallery').innerHTML = "<div class='empty-state'>An no hay imgenes publicadías o ocurri un error al cargar los datos.</div>";
+                document.getElementById('gallery').innerHTML = "<div class='empty-state'>An no hay imgenes publicadas o ocurri un error al cargar los datos.</div>";
                 console.error(e);
             }
         }

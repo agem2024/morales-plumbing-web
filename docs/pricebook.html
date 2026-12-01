@@ -9,7 +9,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>PRICE BOOK v6.0 PRO - ORION Tech</title>
-    <link href="https://fonts.googleapis.com/css2family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../style.css">
     <style>
         html { scroll-behavior: smooth; }
@@ -44,6 +44,14 @@
             border-color: rgba(0, 245, 255, 0.3);
             background: rgba(0, 245, 255, 0.05);
         }
+    
+        /* Responsive Mobile Fix (Audit Phase 2) */
+        html, body { max-width: 100%; overflow-x: hidden; }
+        @media (max-width: 768px) {
+            header, .mp-global-header { height: auto !important; min-height: 60px; flex-wrap: wrap !important; gap: 8px !important; padding: 10px 14px !important; }
+            header h2 { font-size: 1rem !important; line-height: 1.2 !important; }
+            header p { font-size: 0.75rem !important; line-height: 1.25 !important; }
+        }
     </style>
     <link rel="stylesheet" href="../universe.css">
 
@@ -60,7 +68,7 @@
                 if (cb && cb !== 'none') document.documentElement.dataset.colorblind = cb;
                 var fs = localStorage.getItem('morales_a11y_fontsize');
                 if (fs && fs !== 'normal') document.documentElement.dataset.fontSize = fs;
-                var lang = localStorage.getItem('morales_language') || localStorage.getItem('mp_language') || 'es';
+                var lang = localStorage.getItem('morales_lang') || localStorage.getItem('morales_language') || localStorage.getItem('mp_language') || 'es';
                 if (typeof setLanguage === 'function') setLanguage(lang);
                 else if (typeof switchLang === 'function') switchLang(lang);
             } catch(e) {}

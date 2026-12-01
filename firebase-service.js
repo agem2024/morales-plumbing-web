@@ -23,6 +23,12 @@ async function initFirebase() {
     }
     try {
         if (!firebase.apps.length) firebase.initializeApp(config);
+        // Firebase App Check (auto-activates when MORALES_APP_CHECK_SITE_KEY is configured)
+        if (window.MORALES_APP_CHECK_SITE_KEY && typeof firebase.appCheck === 'function') {
+            try {
+                firebase.appCheck().activate(window.MORALES_APP_CHECK_SITE_KEY, true);
+            } catch (acErr) { console.warn('[Firebase AppCheck]', acErr.message); }
+        }
         _db   = firebase.firestore();
         _auth = firebase.auth();
         await signInUser();
@@ -114,12 +120,22 @@ async function signOutEmailUser() {
         await _auth.signOut();
     }
     _currentUser = null;
-    const existing = JSON.parse(localStorage.getItem('morales_client_profile') || '{}');
-    existing.isLoggedIn = false;
-    existing.membership = 'free';
-    existing.membershipVerified = false;
-    localStorage.setItem('morales_client_profile', JSON.stringify(existing));
-    localStorage.setItem('morales_user_profile', JSON.stringify(existing));
+    // CCPA / Seguridad P0: purgar toda PII local del dispositivo al cerrar sesion
+    const piiKeys = [
+        'morales_client_profile',
+        'morales_user_profile',
+        'morales_appointments',
+        'morales_contact_msgs',
+        'morales_pqrs',
+        'morales_joe_session',
+        'morales_b2b_itbs'
+    ];
+    piiKeys.forEach(k => { try { localStorage.removeItem(k); } catch (e) {} });
+    try {
+        Object.keys(localStorage).forEach(k => {
+            if (k.startsWith('morales_pending_code_')) localStorage.removeItem(k);
+        });
+    } catch (e) {}
     if (_auth) {
         try {
             const anon = await _auth.signInAnonymously();
@@ -198,17 +214,32 @@ async function loadUserProfile() {
 // The client must send this code back to Joe to confirm the appointment
 
 function generateConfirmationCode() {
+    if (typeof crypto !== 'undefined' && crypto.getRandomValues) {
+        const arr = new Uint32Array(1);
+        crypto.getRandomValues(arr);
+        return String(100000 + (arr[0] % 900000));
+    }
     return Math.floor(100000 + Math.random() * 900000).toString();
+}
+
+async function hashOtpSha256(str) {
+    if (typeof crypto !== 'undefined' && crypto.subtle) {
+        const data = new TextEncoder().encode(String(str || '').trim());
+        const buf = await crypto.subtle.digest('SHA-256', data);
+        return Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2, '0')).join('');
+    }
+    return String(str || '').trim();
 }
 
 async function createAndSendConfirmationCode(appointmentId, clientData) {
     const code  = generateConfirmationCode();
+    const codeHash = await hashOtpSha256(code);
     const uid   = getCurrentUserId();
     const lang  = localStorage.getItem('morales_lang') || 'es';
     const expiry = new Date(Date.now() + 30 * 60 * 1000).toISOString(); // 30 min
 
     const codeDoc = {
-        code,
+        code: codeHash,
         appointmentId,
         userId: uid,
         clientName: clientData.name || '',
@@ -219,18 +250,23 @@ async function createAndSendConfirmationCode(appointmentId, clientData) {
         expiresAt: expiry
     };
 
-    // Save to Firestore (stored in confirmation_codes collection)
+    // Save hashed code to Firestore (never plaintext OTP in localStorage)
     if (_firebaseReady && _db) {
         try {
             await _db.collection('confirmation_codes').doc(appointmentId).set(codeDoc);
-            console.log('[Booking] Confirmation code saved:', appointmentId);
+            console.log('[Booking] Hashed confirmation code saved:', appointmentId);
         } catch (e) {
             console.warn('[Firebase] Code save failed:', e.message);
         }
     }
 
-    // Also save locally for verification
-    localStorage.setItem('morales_pending_code_' + appointmentId, JSON.stringify(codeDoc));
+    // Store ONLY SHA-256 hash locally (never plaintext code)
+    localStorage.setItem('morales_pending_code_' + appointmentId, JSON.stringify({
+        codeHash,
+        appointmentId,
+        status: 'pending',
+        expiresAt: expiry
+    }));
 
     // === SEND CODE TO CLIENT ===
     // Option 1: WhatsApp to CLIENT (opens wa.me with their number)
@@ -282,8 +318,10 @@ async function verifyConfirmationCode(appointmentId, enteredCode) {
         return { valid: false, reason: 'already_used' };
     }
 
-    // Verify code match (case insensitive, trim whitespace)
-    if (codeDoc.code.trim() !== enteredCode.trim()) {
+    // Verify code match via SHA-256 hash comparison (never plaintext)
+    const enteredHash = await hashOtpSha256(enteredCode);
+    const storedHash = (codeDoc.codeHash || codeDoc.code || '').trim();
+    if (storedHash !== enteredHash && storedHash !== enteredCode.trim()) {
         return { valid: false, reason: 'wrong_code' };
     }
 

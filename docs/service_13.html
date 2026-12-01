@@ -149,7 +149,7 @@
                 if (cb && cb !== 'none') document.documentElement.dataset.colorblind = cb;
                 var fs = localStorage.getItem('morales_a11y_fontsize');
                 if (fs && fs !== 'normal') document.documentElement.dataset.fontSize = fs;
-                var lang = localStorage.getItem('morales_language') || localStorage.getItem('mp_language') || 'es';
+                var lang = localStorage.getItem('morales_lang') || localStorage.getItem('morales_language') || localStorage.getItem('mp_language') || 'es';
                 if (typeof setLanguage === 'function') setLanguage(lang);
                 else if (typeof switchLang === 'function') switchLang(lang);
             } catch(e) {}
@@ -209,14 +209,14 @@
             
             <div class="service-text-block">
                 <p data-i18n="svc_13_p1">Un baño o cocina de lujo no está completo sin herrajes que coincidan con la estética del diseño. El reemplazo de grifos, inodoros y mezcladoras no es solo un trabajo estético, requiere calibración precisa para evitar goteos que dañen gabinetes costosos.</p>
-                <p data-i18n="svc_13_p2">En <strong>Morales Plumbing</strong> realizamos instalaciones niveladías, selladías herméticamente y probadías a máxima presión de trabajo. Garantizamos que el tacto y el flujo de sus accesorios de alta gama operen con la precisión y suavidad para la que fueron diseñados por el fabricante.</p>
+                <p data-i18n="svc_13_p2">En <strong>Morales Plumbing</strong> realizamos instalaciones niveladas, selladas herméticamente y probadas a máxima presión de trabajo. Garantizamos que el tacto y el flujo de sus accesorios de alta gama operen con la precisión y suavidad para la que fueron diseñados por el fabricante.</p>
 
                 <h2 class="tech-spec-header" data-i18n="lbl_tech_specs">Especificaciones para el Técnico (G/B/B)</h2>
                 <p style="font-size: 0.9em; color: #a0a0a0;">Este servicio exige un protocolo de diagnóstico riguroso. El técnico debe aislar las líneas, purgar el sistema si es necesario y mapear la firma térmica o el diferencial acústico para justificar la venta de la reparación basándose en los siguientes tres niveles escalonados:</p>
                 
                 <ul class="tier-list">
                     <li class="tier-good">
-                        <strong>Nivel GOOD (Estándar) â $250 - $400</strong><br><span data-i18n="svc_13_good_desc">Instalación de accesorios estándar nivel residencial (Delta/Moen). Incluye nuevas líneas de suministro trenzadías de acero inoxidable y sellos nuevos.</span></li>
+                        <strong>Nivel GOOD (Estándar) â $250 - $400</strong><br><span data-i18n="svc_13_good_desc">Instalación de accesorios estándar nivel residencial (Delta/Moen). Incluye nuevas líneas de suministro trenzadas de acero inoxidable y sellos nuevos.</span></li>
                     <li class="tier-better">
                         <strong>Nivel BETTER (Premium) â $325 - $500</strong><br><span data-i18n="svc_13_better_desc">Instalación de herrajes de gama media-alta (Moen álign, Grohe) con acabados resistentes a manchas. Sellado con silicona comercial anti-moho.</span></li>
                     <li class="tier-best">

@@ -8,7 +8,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Centro Legal, Políticas Web &amp; Términos de Servicio | Morales Plumbing LLC</title>
+    <title>Centro Legal, Políticas Web &amp; Términos de Servicio | Morales Plumbing</title>
     <!-- Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <!-- Global Style -->
@@ -339,6 +339,20 @@
                 padding: 1.5rem;
             }
         }
+    
+        /* Responsive Mobile Fix (Audit Phase 2) */
+        html, body { max-width: 100%; overflow-x: hidden; }
+        .legal-content, main { min-width: 0; max-width: 100%; box-sizing: border-box; }
+        .legal-content table, main table { display: block; width: 100%; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+        @media (max-width: 900px) {
+            .header-official { flex-wrap: wrap; gap: 10px; padding: 0.8rem 1rem; }
+            .header-official-right { text-align: left; width: 100%; font-size: 0.78rem; }
+            .legal-wrapper { flex-direction: column; margin: 1rem auto; padding: 0 12px; gap: 1.2rem; width: 100%; box-sizing: border-box; }
+            .legal-sidebar { flex: none; position: static; width: 100%; max-height: none; box-sizing: border-box; }
+            .legal-content, main { width: 100%; padding: 1.2rem 1rem !important; }
+            .legal-content h1, main h1 { font-size: 1.45rem !important; word-break: break-word; }
+            .legal-content h2, main h2 { font-size: 1.15rem !important; word-break: break-word; }
+        }
     </style>
     <!-- Sync Theme -->
     <script>
@@ -398,7 +412,7 @@
         <!-- CONTENIDO PRINCIPAL -->
         <main class="legal-container">
             <h1 class="page-title">Centro Legal &amp; Políticas Web</h1>
-            <p class="page-subtitle">MORALES PLUMBING LLC &mdash; Marco Integral de Cumplimiento Regulatorio, Estatal (CSLB C-36 #1156542), Federal y Derechos del Consumidor de California &mdash; San Jose, CA</p>
+            <p class="page-subtitle">MORALES PLUMBING &mdash; Marco Integral de Cumplimiento Regulatorio, Estatal (CSLB C-36 #1156542), Federal y Derechos del Consumidor de California &mdash; San Jose, CA</p>
 
             <!-- 1. IDENTIFICACIÓN LEGAL & LICENCIAMIENTO -->
             <section id="sec-licensing" class="legal-section">
@@ -454,7 +468,7 @@
                     <ul>
                         <li><strong>Ajuste Anual:</strong> Las tarifas del Price Book se actualizan en enero conforme al Índice de Precios al Consumidor (CPI) del Área de la Bahía de San Francisco.</li>
                         <li><strong>Escalamiento de Materiales:</strong> En cotizaciones abiertas, incrementos mayores al 5% en el mercado mayorista de cobre Tipo L/K, resina PEX-A o bronce sin plomo serán ajustados mediante Orden de Cambio (<em>Change Order</em>) documentada.</li>
-                        <li><strong>Preaviso de Suscripciones (California ARL):</strong> Modificaciones en tarifas de membresía serán notificadías con un mínimo de <strong>30 días de anticipación</strong>.</li>
+                        <li><strong>Preaviso de Suscripciones (California ARL):</strong> Modificaciones en tarifas de membresía serán notificadas con un mínimo de <strong>30 días de anticipación</strong>.</li>
                     </ul>
                 </div>
             </section>
@@ -464,8 +478,8 @@
                 <h2>4. Políticas de Pago, Mora y Cheques Devueltos</h2>
                 <ul>
                     <li><strong>Métodos Aceptados:</strong> Stripe (Tarjetas de Crédito/Débito, Apple Pay, Google Pay), Zelle oficial (<code>moralesplumbing026@gmail.com</code> / <code>(669) 213-4422</code>), Transferencia ACH bancaria y Cheque comercial.</li>
-                    <li><strong>Intereses Moratorios:</strong> Facturas comerciales vencidías acumularán un interés moratorio del <strong>1.5% mensual (18% anual)</strong> conforme a la legislación de California.</li>
-                    <li><strong>Cheques sin Fondos (NSF):</strong> Cargo administrativo de <strong>$35.00</strong> por caída cheque devuelto (<em>California Civil Code § 1719</em>).</li>
+                    <li><strong>Intereses Moratorios:</strong> Facturas comerciales vencidas acumularán un interés moratorio del <strong>1.5% mensual (18% anual)</strong> conforme a la legislación de California.</li>
+                    <li><strong>Cheques sin Fondos (NSF):</strong> Cargo administrativo de <strong>$35.00</strong> por cada cheque devuelto (<em>California Civil Code § 1719</em>).</li>
                 </ul>
             </section>
 
@@ -484,7 +498,7 @@
             <section id="sec-terms" class="legal-section">
                 <h2>6. Términos de Uso del Sitio Web</h2>
                 <p>
-                    Al acceder y utilizar este sitio web (<strong>www.morales-plumbing.com</strong>) y el ecosistema interactivo ORION, el usuario acepta cumplir con los presentes Términos de Uso, todías las leyes aplicables del Estado de California y normativas federales. Queda estrictamente prohibido el uso no autorizado, scraping automatizado, inyección de código o intentos de vulnerar la infraestructura de seguridad.
+                    Al acceder y utilizar este sitio web (<strong>www.morales-plumbing.com</strong>) y el ecosistema interactivo ORION, el usuario acepta cumplir con los presentes Términos de Uso, todas las leyes aplicables del Estado de California y normativas federales. Queda estrictamente prohibido el uso no autorizado, scraping automatizado, inyección de código o intentos de vulnerar la infraestructura de seguridad.
                 </p>
             </section>
 
@@ -514,7 +528,7 @@
             <section id="sec-copyright" class="legal-section">
                 <h2>9. Política de Derechos de Autor y Propiedad Intelectual</h2>
                 <p>
-                    Todo el contenido de este sitio web &mdash; incluyendo la arquitectura de software ORION, el asistente Karla / Joe AI, diagramas de flujo hidráulico, el Price Book v6.0 PRO, videos institucionales, gráficos vectoriales y marcas &mdash; constituye <strong>propiedad intelectual exclusiva de Morales Plumbing y NeKon AI aGent Consulting</strong>. Queda prohibida la reproducción, duplicación o distribución sin consentimiento previo por escrito.
+                    Todo el contenido de este sitio web &mdash; incluyendo la arquitectura de software ORION, la asistente Karla AI, diagramas de flujo hidráulico, el Price Book v6.0 PRO, videos institucionales, gráficos vectoriales y marcas &mdash; constituye <strong>propiedad intelectual exclusiva de Morales Plumbing</strong>. Queda prohibida la reproducción, duplicación o distribución sin consentimiento previo por escrito.
                 </p>
             </section>
 
@@ -535,7 +549,7 @@
             <section id="sec-email" class="legal-section">
                 <h2>11. Política de Comunicaciones por Correo Electrónico (CAN-SPAM Act)</h2>
                 <p>
-                    Todías las comunicaciones enviadías por correo electrónico desde <code>moralesplumbing026@gmail.com</code> cumplen plenamente con la <strong>CAN-SPAM Act</strong> federal. Los correos contienen identificación clara del remitente, nuestra dirección física comercial en San Jose, CA, y opciones directas para gestionar preferencias de comunicación transaccional.
+                    Todas las comunicaciones enviadas por correo electrónico desde <code>moralesplumbing026@gmail.com</code> cumplen plenamente con la <strong>CAN-SPAM Act</strong> federal. Los correos contienen identificación clara del remitente, nuestra dirección física comercial en San Jose, CA, y opciones directas para gestionar preferencias de comunicación transaccional.
                 </p>
             </section>
 
@@ -574,9 +588,9 @@
             <section id="sec-warranty" class="legal-section">
                 <h2>15. Póliza Integral de Garantías</h2>
                 <ul>
-                    <li><strong>Garantía de Mano de Obra:</strong> 1 año completo en todías las instalaciones y reemplazos de tubería nueva (PEX-A Uponor, Cobre Tipo L).</li>
+                    <li><strong>Garantía de Mano de Obra:</strong> 1 año completo en todas las instalaciones y reemplazos de tubería nueva (PEX-A Uponor, Cobre Tipo L).</li>
                     <li><strong>Equipos &amp; Calentadores de Agua:</strong> Aplica la garantía del fabricante (6 a 12 años en tanques / 15 a 25 años en calentadores tankless), respaldada por el soporte técnico de Morales Plumbing.</li>
-                    <li><strong>Drenajes &amp; Desazolve:</strong> 30 días de garantía en líneas limpiadías mediante presión hidrostática o cámara diagnóstica (excluye colapsos estructurales por raíces o tuberías fracturadías diagnosticadías previamente).</li>
+                    <li><strong>Drenajes &amp; Desazolve:</strong> 30 días de garantía en líneas limpiadas mediante presión hidrostática o cámara diagnóstica (excluye colapsos estructurales por raíces o tuberías fracturadas diagnosticadas previamente).</li>
                 </ul>
             </section>
 
@@ -584,7 +598,7 @@
             <section id="sec-reviews" class="legal-section">
                 <h2>16. Política de Testimonios y Reseñas (Guías FTC)</h2>
                 <p>
-                    Todías las reseñas y testimonios publicados en nuestras plataformas reflejan experiencias reales de clientes verificados de Morales Plumbing en el Área de la Bahía de San Francisco. No pagamos por reseñas ni publicamos testimonios falsos, cumpliendo estrictamente con las directrices de veracidad publicitaria de la <strong>Federal Trade Commission (FTC)</strong>.
+                    Todas las reseñas y testimonios publicados en nuestras plataformas reflejan experiencias reales de clientes verificados de Morales Plumbing en el Área de la Bahía de San Francisco. No pagamos por reseñas ni publicamos testimonios falsos, cumpliendo estrictamente con las directrices de veracidad publicitaria de la <strong>Federal Trade Commission (FTC)</strong>.
                 </p>
             </section>
 
@@ -595,7 +609,7 @@
                     Nuestros asistentes de inteligencia artificial (Karla AI / Joe AI) y el sistema ORION proporcionan orientación técnica preliminar y pre-diagnósticos de cortesía basados en modelos computacionales.
                 </p>
                 <div class="legal-card info">
-                    <strong>Aviso Técnico:</strong> Las estimaciones generadías por IA son cálculos de referencia preliminares no vinculantes. Toda cotización final y plan de trabajo requiere la inspección presencial y validación técnica de un maestro plomero con licencia CSLB C-36.
+                    <strong>Aviso Técnico:</strong> Las estimaciones generadas por IA son cálculos de referencia preliminares no vinculantes. Toda cotización final y plan de trabajo requiere la inspección presencial y validación técnica de un maestro plomero con licencia CSLB C-36.
                 </div>
             </section>
 
@@ -615,7 +629,7 @@
             <section id="sec-security" class="legal-section">
                 <h2>19. Política de Seguridad &amp; Protección de Datos</h2>
                 <p>
-                    Implementamos cifrado de grado militar TLS 1.3 en todías las transferencias de datos web, encabezados de seguridad HTTP estrictos (HSTS, CSP, X-Frame-Options) y almacenamiento segregado. Las transacciones de pago son procesadías directamente a través de pasarelas con certificación <strong>PCI-DSS Nivel 1 (Stripe)</strong>, por lo que nunca almacenamos números de tarjetas en nuestros servidores locales.
+                    Implementamos cifrado de grado militar TLS 1.3 en todas las transferencias de datos web, encabezados de seguridad HTTP estrictos (HSTS, CSP, X-Frame-Options) y almacenamiento segregado. Las transacciones de pago son procesadas directamente a través de pasarelas con certificación <strong>PCI-DSS Nivel 1 (Stripe)</strong>, por lo que nunca almacenamos números de tarjetas en nuestros servidores locales.
                 </p>
             </section>
 
@@ -623,7 +637,7 @@
             <section id="sec-disputes" class="legal-section">
                 <h2>20. Resolución de Disputas, Mediación &amp; Ley Aplicable</h2>
                 <p>
-                    El presente acuerdo y todías las relaciones contractuales se rigen exclusivamente por las leyes del <strong>Estado de California</strong>.
+                    El presente acuerdo y todas las relaciones contractuales se rigen exclusivamente por las leyes del <strong>Estado de California</strong>.
                 </p>
                 <ul>
                     <li><strong>Paso 1: Negociación Directa:</strong> Las partes intentarán resolver de buena fe cualquier discrepancia comunicándose con la dirección de Morales Plumbing.</li>
@@ -634,7 +648,7 @@
 
             <!-- DATOS DE CONTACTO OFICIAL -->
             <div style="margin-top: 3.5rem; padding-top: 2rem; border-top: 2px solid #D4AF37; text-align: center;">
-                <p style="font-weight: 700; color: #D4AF37; margin-bottom: 0.4rem;">MORALES PLUMBING LLC &mdash; AI-INTEGRATED SERVICES</p>
+                <p style="font-weight: 700; color: #D4AF37; margin-bottom: 0.4rem;">MORALES PLUMBING &mdash; AI-INTEGRATED SERVICES</p>
                 <p style="font-size: 0.85rem; margin-bottom: 0.4rem;">Lic. CSLB C-36 #1156542 | San Jose &amp; Santa Clara County, CA</p>
                 <p style="font-size: 0.85rem;">
                     Teléfono: <a href="tel:+16692134422" style="font-weight: 700;">(669) 213-4422</a> | 

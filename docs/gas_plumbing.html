@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Gas Plumbing | Morales Plumbing</title>
-    <link href="https://fonts.googleapis.com/css2family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;600&family=Permanent+Marker&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;600&family=Permanent+Marker&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../style.css">
     <style>
         body { background-color: var(--dark-bg); color: #fff; overflow-x: hidden; }
@@ -46,7 +46,7 @@
                 if (cb && cb !== 'none') document.documentElement.dataset.colorblind = cb;
                 var fs = localStorage.getItem('morales_a11y_fontsize');
                 if (fs && fs !== 'normal') document.documentElement.dataset.fontSize = fs;
-                var lang = localStorage.getItem('morales_language') || localStorage.getItem('mp_language') || 'es';
+                var lang = localStorage.getItem('morales_lang') || localStorage.getItem('morales_language') || localStorage.getItem('mp_language') || 'es';
                 if (typeof setLanguage === 'function') setLanguage(lang);
                 else if (typeof switchLang === 'function') switchLang(lang);
             } catch(e) {}
@@ -96,7 +96,7 @@
                 <img src="../assets/service_gas.png" alt="Gas Line Installation" class="service-img-large">
                 <div>
                     <h2 class="service-title-large">Gas Line Installation & Rerouting</h2>
-                    <p style="font-size: 1.2rem; color: #aaa;">Construcción y modificación de infraestructuras de gas rígidías.</p>
+                    <p style="font-size: 1.2rem; color: #aaa;">Construcción y modificación de infraestructuras de gas rígidas.</p>
                 </div>
             </div>
             <div class="info-grid">
@@ -114,7 +114,7 @@
                 </div>
                 <div class="info-item methodology full-width">
                     <h4>Metodología y ácción (¿Qué se debería hacer)</h4>
-                    <p>CAlculo estricto de carga térmica (BTU/h) para dimensionar correctamente el diámetro del tubo. Uso de ácero Inoxidable Corrugado (CSST) o tuberías rígidías de hierro negro. Prueba final de presión a 15 PSI monitoreada durante 24 horas, obteniendo la certificación oficial antes de la inspección municipal.</p>
+                    <p>CAlculo estricto de carga térmica (BTU/h) para dimensionar correctamente el diámetro del tubo. Uso de ácero Inoxidable Corrugado (CSST) o tuberías rígidas de hierro negro. Prueba final de presión a 15 PSI monitoreada durante 24 horas, obteniendo la certificación oficial antes de la inspección municipal.</p>
                 </div>
             </div>
         </div>

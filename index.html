@@ -353,6 +353,8 @@ html[data-motion="reduced"] #warp-canvas {
                 <li><a href="#home" class="active" data-i18n="nav_nexus" onclick="navigate('home'); return false;">Nexus</a></li>
                 <li><a href="#ecosystem" data-i18n="nav_orion" onclick="navigate('ecosystem'); return false;">Ecosistema</a></li>
                 <li><a href="#services" data-i18n="nav_services" onclick="navigate('services'); return false;">Servicios</a></li>
+                <li><a href="docs/b2b_hub.html" style="color: #D4AF37; font-weight: 700;">B2B &amp; Proyectos</a></li>
+                <li><a href="#memberships" onclick="document.getElementById('memberships').scrollIntoView({behavior:'smooth'}); return false;">Membresías</a></li>
                 
                 <!-- DROPDOWN FOR ORION TECH HUB -->
                 <li class="nav-dropdown" id="nav-dropdown-techhub">
@@ -746,7 +748,7 @@ html[data-motion="reduced"] #warp-canvas {
         <section id="ecosystem" class="page-section">
             <div class="section-title">
                 <h2 data-i18n="eco_title" class="graffiti-3d-metallic" style="font-size: 4rem;">Ecosistema ORION</h2>
-                <p data-i18n="eco_desc">Una suite unificaída de aplicaciones de plomería inteligente diseñadías para la eficiencia profesional y la Plomería Técnica de precisión.</p>
+                <p data-i18n="eco_desc">Una suite unificaída de aplicaciones de plomería inteligente diseñadas para la eficiencia profesional y la Plomería Técnica de precisión.</p>
             </div>
             <div class="eco-grid">
                 <!-- Featured: Price Book -->
@@ -1001,7 +1003,7 @@ html[data-motion="reduced"] #warp-canvas {
                     <div class="diy-content">
                         <h3 data-i18n="diy_custom_title" style="color: var(--neon-lime);">Diagnóstico en Casa (AI)</h3>
                         <p data-i18n="diy_custom_desc">Describe libremente tu problema a Joe AI para obtener un diagnóstico en tiempo real, materiales y presupuesto estimado.</p>
-                        <button class="btn-primary-glow" onclick="window.location.href='docs/hazlo_tu_mismo.html?issue=custom'" data-i18n="btn_diy_guide" style="border-color: var(--neon-lime); color: var(--neon-lime);">Iniciar Diagnóstico AI</button>
+                        <button class="btn-primary-glow" onclick="window.location.href='docs/diy_hub.html?issue=custom'" data-i18n="btn_diy_guide" style="border-color: var(--neon-lime); color: var(--neon-lime);">Iniciar Diagnóstico AI</button>
                     </div>
                 </div>
 
@@ -1061,7 +1063,7 @@ html[data-motion="reduced"] #warp-canvas {
                     <div class="diy-content">
                         <h3 data-i18n="diy_shower_title">Low Shower Pressure</h3>
                         <p data-i18n="diy_shower_desc">Descale your showerhead for maximum flow and pressure restoration.</p>
-                        <button class="btn-primary-glow" onclick="window.location.href='docs/hazlo_tu_mismo.html?issue=shower'" data-i18n="btn_diy_guide">Start AI Guide</button>
+                        <button class="btn-primary-glow" onclick="window.location.href='docs/hazlo_tu_mismo.html?issue=showerhead'" data-i18n="btn_diy_guide">Start AI Guide</button>
                     </div>
                 </div>
 
@@ -1073,7 +1075,7 @@ html[data-motion="reduced"] #warp-canvas {
                     <div class="diy-content">
                         <h3 data-i18n="diy_valve_title">Emergency Shut-Off</h3>
                         <p data-i18n="diy_valve_desc">Locate and shut off your main water valve to prevent flood damage.</p>
-                        <button class="btn-primary-glow" onclick="window.location.href='docs/hazlo_tu_mismo.html?issue=valve'" data-i18n="btn_diy_guide">Start AI Guide</button>
+                        <button class="btn-primary-glow" onclick="window.location.href='docs/hazlo_tu_mismo.html?issue=fill_valve'" data-i18n="btn_diy_guide">Start AI Guide</button>
                     </div>
                 </div>
 
@@ -1120,7 +1122,7 @@ html[data-motion="reduced"] #warp-canvas {
                     <div class="diy-content">
                         <h3 data-i18n="diy_tankless_flush_title">Tankless Heater Flush</h3>
                         <p data-i18n="diy_tankless_flush_desc">Descalcifica tu calentador sin tanque para mantener la eficiencia térmica.</p>
-                        <button class="btn-primary-glow" onclick="window.location.href='docs/hazlo_tu_mismo.html?issue=tankless_flush'" data-i18n="btn_diy_guide">Start AI Guide</button>
+                        <button class="btn-primary-glow" onclick="window.location.href='docs/hazlo_tu_mismo.html?issue=drain_heater'" data-i18n="btn_diy_guide">Start AI Guide</button>
                     </div>
                 </div>
 
@@ -1132,7 +1134,7 @@ html[data-motion="reduced"] #warp-canvas {
                     <div class="diy-content">
                         <h3 data-i18n="diy_caulk_title">Re-Caulk Bathtub</h3>
                         <p data-i18n="diy_caulk_desc">Sella tu tina para prevenir daños por agua y moho dañino.</p>
-                        <button class="btn-primary-glow" onclick="window.location.href='docs/hazlo_tu_mismo.html?issue=caulk'" data-i18n="btn_diy_guide">Start AI Guide</button>
+                        <button class="btn-primary-glow" onclick="window.location.href='docs/hazlo_tu_mismo.html?issue=caulk_tub'" data-i18n="btn_diy_guide">Start AI Guide</button>
                     </div>
                 </div>
 
@@ -1168,7 +1170,7 @@ html[data-motion="reduced"] #warp-canvas {
                     <div class="diy-content">
                         <h3 data-i18n="diy_dishwasher_title">Dishwasher Drain</h3>
                         <p data-i18n="diy_dishwasher_desc">Limpia la trampa de aire o manguera de la lavavajillas atascaída.</p>
-                        <button class="btn-primary-glow" onclick="window.location.href='docs/hazlo_tu_mismo.html?issue=dishwasher'" data-i18n="btn_diy_guide">Start AI Guide</button>
+                        <button class="btn-primary-glow" onclick="window.location.href='docs/hazlo_tu_mismo.html?issue=dishwasher_filter'" data-i18n="btn_diy_guide">Start AI Guide</button>
                     </div>
                 </div>
 
@@ -1180,7 +1182,7 @@ html[data-motion="reduced"] #warp-canvas {
                     <div class="diy-content">
                         <h3 data-i18n="diy_showerhead_title">Showerhead Upgrade</h3>
                         <p data-i18n="diy_showerhead_desc">Instala una cabeza de ducha de lluvia de forma profesional sin fugas.</p>
-                        <button class="btn-primary-glow" onclick="window.location.href='docs/hazlo_tu_mismo.html?issue=showerhead'" data-i18n="btn_diy_guide">Start AI Guide</button>
+                        <button class="btn-primary-glow" onclick="window.location.href='docs/hazlo_tu_mismo.html?issue=showerheadhead'" data-i18n="btn_diy_guide">Start AI Guide</button>
                     </div>
                 </div>
 
@@ -1386,7 +1388,7 @@ html[data-motion="reduced"] #warp-canvas {
                         <img loading="lazy" decoding="async" src="assets/service_inspect.png" alt="Inspections" style="width: 80px; height: 80px; border-radius: 50%; filter: drop-shadow(0 0 10px var(--neon-blue)); object-fit: cover;">
                     </div>
                     <h4 data-i18n="service_inspect_title">Inspecciones</h4>
-                    <p data-i18n="service_inspect_desc">Asesoría para viviendías nuevas, usadías y ampliaciones.</p>
+                    <p data-i18n="service_inspect_desc">Asesoría para viviendas nuevas, usadas y ampliaciones.</p>
                     <a href="docs/eng_inspect.html" class="btn-eco-link" data-i18n="eng_btn_details" style="margin-top: 15px; display: inline-block; font-size: 0.9em;">Ver Detalles →</a>
                 </div>
                 <div class="service-card glass">
@@ -1394,7 +1396,7 @@ html[data-motion="reduced"] #warp-canvas {
                         <img loading="lazy" decoding="async" src="assets/service_training.png" alt="Training" style="width: 80px; height: 80px; border-radius: 50%; filter: drop-shadow(0 0 10px var(--neon-orange)); object-fit: cover;">
                     </div>
                     <h4 data-i18n="service_training_title">Capacitaciones</h4>
-                    <p data-i18n="service_training_desc">Formación de personal para empresas asociadías.</p>
+                    <p data-i18n="service_training_desc">Formación de personal para empresas asociadas.</p>
                     <a href="docs/eng_training.html" class="btn-eco-link" data-i18n="eng_btn_details" style="margin-top: 15px; display: inline-block; font-size: 0.9em;">Ver Detalles →</a>
                 </div>
                 <div class="service-card glass">
@@ -1532,7 +1534,7 @@ html[data-motion="reduced"] #warp-canvas {
                             <div class="contact-card">
                                 <img src="assets/admin_ops.webp" alt="Email" loading="lazy">
                                 <h4 data-i18n="contact_card_email_title">EMAIL / TELEGRAM</h4>
-                                <p>moralesplumbing026@gmail.com <br> <span style="color:#00f5ff;">@nekon</span></p>
+                                <p>moralesplumbing026@gmail.com</p>
                             </div>
                         </a>
 
@@ -1757,7 +1759,7 @@ html[data-motion="reduced"] #warp-canvas {
                     <h3 class="contact-name" style="color: var(--neon-orange); font-family: 'Orbitron', sans-serif; font-size: 2.2rem; margin-bottom: 0.5rem; text-shadow: 0 0 20px rgba(255, 140, 0, 0.6);">Morales Plumbing</h3>
                     <p class="contact-tagline" style="color: var(--neon-lime); font-family: 'Orbitron', sans-serif; font-size: 0.95rem; letter-spacing: 2px; margin-bottom: 1.5rem; text-shadow: 0 0 10px rgba(57, 255, 20, 0.4); display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
                         <span data-i18n="slogan_text">Defining the Future of Flow. Innovation for Life. —</span>
-                        <span class="graffiti-text">EcoAIBiz</span>
+                        <span class="graffiti-text">Morales Plumbing</span>
                     </p>
                 </div>
             </div>
@@ -1824,6 +1826,83 @@ html[data-motion="reduced"] #warp-canvas {
         </div>
     </div>
 
+        <!-- B2B Commercial: Proyectos Nuevos y Renovaciones -->
+    <section id="b2b-commercial" style="padding: 3rem 1.5rem; background: linear-gradient(135deg, rgba(10,25,47,0.92) 0%, rgba(17,34,64,0.92) 100%); border-top: 2px solid #D4AF37; border-bottom: 2px solid rgba(212,175,55,0.35); position: relative; z-index: 5; font-family: 'Inter', sans-serif;">
+        <div style="max-width: 1120px; margin: 0 auto;">
+            <div style="text-align: center; margin-bottom: 2rem;">
+                <span style="display: inline-block; background: rgba(212,175,55,0.16); border: 1px solid #D4AF37; color: #D4AF37; padding: 6px 16px; border-radius: 20px; font-size: 0.78rem; font-weight: 700; letter-spacing: 1px; text-transform: uppercase;">Division B2B &bull; General Contractors &amp; Developers &bull; DIR #1000854210</span>
+                <h2 style="font-family: 'Orbitron', sans-serif; font-size: 1.75rem; color: #FFFFFF; margin: 1rem 0 0.5rem;">B2B Comercial: Proyectos Nuevos y Renovaciones</h2>
+                <p style="color: #cbd5e1; max-width: 780px; margin: 0 auto; font-size: 0.95rem; line-height: 1.6;">Subcontratista licenciado C-36 (#1156542) y registrado DIR (#1000854210) para Construccion Nueva, ADUs, Multifamily, Commercial Tenant Improvements (TI) y Renovaciones en Tiendas Activas (Turno Nocturno). Estimaciones directas: <a href="tel:+16692342444" style="color: #D4AF37; font-weight: 700; text-decoration: none;">(669) 234-2444</a>.</p>
+            </div>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 1.4rem;">
+                <div style="background: rgba(5,12,28,0.85); border: 1px solid rgba(212,175,55,0.4); border-radius: 12px; padding: 1.6rem; display: flex; flex-direction: column; justify-content: space-between; gap: 1rem;">
+                    <div>
+                        <span style="color: #D4AF37; font-family: 'Orbitron', sans-serif; font-size: 0.75rem; letter-spacing: 1px;">B2B-01 &bull; HUB &amp; BID DESK</span>
+                        <h3 style="color: #fff; font-size: 1.15rem; margin: 0.5rem 0;">Hub B2B y Precalificacion GC</h3>
+                        <p style="color: #94a3b8; font-size: 0.9rem; line-height: 1.55;">Capability Statement, matriz de aceptacion de proyectos, cumplimiento CSLB/DIR/ACORD 25/W-9 y recepcion directa de planos (ITB / BuildingConnected / Procore).</p>
+                    </div>
+                    <a href="docs/b2b_hub.html" style="display: inline-block; text-align: center; background: #D4AF37; color: #0A192F; padding: 11px 18px; border-radius: 8px; font-weight: 800; text-decoration: none; font-size: 0.9rem;">Explorar Hub B2B &rarr;</a>
+                </div>
+                <div style="background: rgba(5,12,28,0.85); border: 1px solid rgba(0,245,255,0.35); border-radius: 12px; padding: 1.6rem; display: flex; flex-direction: column; justify-content: space-between; gap: 1rem;">
+                    <div>
+                        <span style="color: #00f5ff; font-family: 'Orbitron', sans-serif; font-size: 0.75rem; letter-spacing: 1px;">B2B-02 &bull; NEW CONSTRUCTION</span>
+                        <h3 style="color: #fff; font-size: 1.15rem; margin: 0.5rem 0;">Proyectos Nuevos (Ground-Up / ADU)</h3>
+                        <p style="color: #94a3b8; font-size: 0.9rem; line-height: 1.55;">CSI Division 22 completa: Underground, Rough-In, Top-Out, Trim-Out, Cobre Tipo L / PEX-a ProPress, DWV No-Hub, Gas comercial, pruebas 150 PSI y Closeout Package.</p>
+                    </div>
+                    <a href="docs/b2b_proyectos_nuevos.html" style="display: inline-block; text-align: center; background: transparent; border: 1px solid #00f5ff; color: #00f5ff; padding: 11px 18px; border-radius: 8px; font-weight: 700; text-decoration: none; font-size: 0.9rem;">Ver Proyectos Nuevos &rarr;</a>
+                </div>
+                <div style="background: rgba(5,12,28,0.85); border: 1px solid rgba(255,140,0,0.4); border-radius: 12px; padding: 1.6rem; display: flex; flex-direction: column; justify-content: space-between; gap: 1rem;">
+                    <div>
+                        <span style="color: #ff8c00; font-family: 'Orbitron', sans-serif; font-size: 0.75rem; letter-spacing: 1px;">B2B-03 &bull; COMMERCIAL TI &amp; REMODELS</span>
+                        <h3 style="color: #fff; font-size: 1.15rem; margin: 0.5rem 0;">Renovaciones y Commercial TI</h3>
+                        <p style="color: #94a3b8; font-size: 0.9rem; line-height: 1.55;">Remodelaciones comerciales, restaurantes, oficinas, turno nocturno en tiendas activas (22:00-06:00), Modalidad A (-4&quot; FFE) o Turnkey, Zero-NOx BAAQMD y contratos PPM.</p>
+                    </div>
+                    <a href="docs/b2b_renovaciones_ti.html" style="display: inline-block; text-align: center; background: transparent; border: 1px solid #ff8c00; color: #ff8c00; padding: 11px 18px; border-radius: 8px; font-weight: 700; text-decoration: none; font-size: 0.9rem;">Ver Renovaciones &amp; TI &rarr;</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Membership Plans Section ($19.99 Standard / $49.99 Premium) -->
+    <section id="memberships" style="padding: 3rem 1.5rem; background: rgba(4, 10, 24, 0.88); border-bottom: 1px solid rgba(0,245,255,0.2); position: relative; z-index: 5; font-family: 'Inter', sans-serif;">
+        <div style="max-width: 980px; margin: 0 auto;">
+            <div style="text-align: center; margin-bottom: 2rem;">
+                <span style="display: inline-block; background: rgba(0,245,255,0.12); border: 1px solid rgba(0,245,255,0.4); color: #00f5ff; padding: 6px 16px; border-radius: 20px; font-size: 0.78rem; font-weight: 700; letter-spacing: 1px; text-transform: uppercase;">Proteccion Preventiva Anual &bull; Bay Area</span>
+                <h2 style="font-family: 'Orbitron', sans-serif; font-size: 1.7rem; color: #FFFFFF; margin: 0.9rem 0 0.5rem;">Membresias Morales Plumbing</h2>
+                <p style="color: #94a3b8; font-size: 0.95rem; max-width: 700px; margin: 0 auto;">Ahorra en cada servicio, previene fugas costosas con inspecciones anuales y accede a prioridad de agenda 24/7. Cancelacion en 1 clic conforme a California ARL (B&amp;P &sect; 17600).</p>
+            </div>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 1.5rem;">
+                <div style="background: rgba(10,25,47,0.85); border: 1px solid rgba(0,245,255,0.35); border-radius: 14px; padding: 1.8rem; display: flex; flex-direction: column; justify-content: space-between; gap: 1.2rem;">
+                    <div>
+                        <span style="color: #00f5ff; font-family: 'Orbitron', sans-serif; font-size: 0.8rem; font-weight: 700;">PLAN STANDARD</span>
+                        <div style="font-size: 2.2rem; font-weight: 800; color: #fff; margin: 0.5rem 0;">$19.99 <span style="font-size: 0.95rem; color: #94a3b8; font-weight: 500;">/ mes</span></div>
+                        <ul style="list-style: none; padding: 0; margin: 1rem 0 0; color: #cbd5e1; font-size: 0.92rem; line-height: 1.8;">
+                            <li>&bull; 10% de descuento en todos los servicios residenciales</li>
+                            <li>&bull; 1 inspeccion preventiva anual sin costo</li>
+                            <li>&bull; Revision de presion estatica y valvulas principales</li>
+                            <li>&bull; Prioridad en agendamiento</li>
+                        </ul>
+                    </div>
+                    <button type="button" id="stripe-pay-btn-standard" onclick="if(window.MoralesStripe){MoralesStripe.checkoutMembership('standard');}" style="width: 100%; background: #00f5ff; color: #0A192F; border: none; padding: 12px 20px; border-radius: 8px; font-weight: 800; font-size: 0.95rem; cursor: pointer;">Activar Plan Standard ($19.99/mes)</button>
+                </div>
+                <div style="background: linear-gradient(160deg, rgba(17,34,64,0.95) 0%, rgba(10,25,47,0.95) 100%); border: 2px solid #D4AF37; border-radius: 14px; padding: 1.8rem; display: flex; flex-direction: column; justify-content: space-between; gap: 1.2rem; box-shadow: 0 12px 30px rgba(212,175,55,0.15);">
+                    <div>
+                        <span style="color: #D4AF37; font-family: 'Orbitron', sans-serif; font-size: 0.8rem; font-weight: 700;">PLAN PREMIUM &bull; RECOMENDADO</span>
+                        <div style="font-size: 2.2rem; font-weight: 800; color: #fff; margin: 0.5rem 0;">$49.99 <span style="font-size: 0.95rem; color: #94a3b8; font-weight: 500;">/ mes</span></div>
+                        <ul style="list-style: none; padding: 0; margin: 1rem 0 0; color: #e2e8f0; font-size: 0.92rem; line-height: 1.8;">
+                            <li>&bull; 20% de descuento en servicios residenciales y comerciales</li>
+                            <li>&bull; 2 inspecciones preventivas anuales (SeeSnake CCTV / Termografia)</li>
+                            <li>&bull; Mantenimiento anual de Water Heater / Tankless incluido</li>
+                            <li>&bull; Despacho prioritario de emergencias 24/7</li>
+                        </ul>
+                    </div>
+                    <button type="button" id="stripe-pay-btn-premium" onclick="if(window.MoralesStripe){MoralesStripe.checkoutMembership('premium');}" style="width: 100%; background: #D4AF37; color: #0A192F; border: none; padding: 12px 20px; border-radius: 8px; font-weight: 800; font-size: 0.95rem; cursor: pointer;">Activar Plan Premium ($49.99/mes)</button>
+                </div>
+            </div>
+            <p style="text-align: center; color: #94a3b8; font-size: 0.8rem; margin-top: 1.2rem;">Pagos seguros via Stripe o Zelle (<code>moralesplumbing026@gmail.com</code>). Renovacion mensual automatica cancelable en cualquier momento desde <a href="#" onclick="if(window.MoralesStripe){MoralesStripe.openBillingPortal();} return false;" style="color: #00f5ff; text-decoration: underline;">Portal de Suscripciones</a> o escribiendo a moralesplumbing026@gmail.com.</p>
+        </div>
+    </section>
+
         <!-- Public Contact Section (Subtle & Elegant) -->
     <section id="contact-us" class="public-contact-section" style="padding: 2rem 0; background: transparent; position: relative; z-index: 5;">
         <div class="container" style="max-width: 700px; margin: 0 auto; background: rgba(10, 15, 30, 0.45); border: 1px solid rgba(0, 245, 255, 0.15); border-radius: 12px; padding: 2rem; backdrop-filter: blur(12px); box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
@@ -1859,7 +1938,7 @@ html[data-motion="reduced"] #warp-canvas {
                 <div class="footer-branding-block">
             <div class="footer-slogan">
                 <span data-i18n="slogan_text">Defining the Future of Flow. Innovation for Life. —</span>
-                <span class="graffiti-text" style="font-size: 1.8rem;">EcoAIBiz</span>
+                <span class="graffiti-text" style="font-size: 1.8rem;">Morales Plumbing</span>
             </div>
         </div>
             
@@ -1897,6 +1976,9 @@ html[data-motion="reduced"] #warp-canvas {
 
         <nav class="footer-nav">
             <a href="#about" data-i18n="nav_about">MISIÓN</a>
+            <a href="docs/b2b_hub.html">B2B &amp; PROYECTOS</a>
+            <a href="#memberships">MEMBRESÍAS</a>
+            <a href="docs/hazlo_tu_mismo.html">HAZLO TÚ MISMO</a>
             <a href="docs/pricebook.html" data-i18n="nav_pricebook">PRICE BOOK</a>
             <a href="docs/legal.html" data-i18n="nav_legal">LEGAL</a>
             <a href="#" onclick="openPrivacyModal(); return false;" data-i18n="footer_btn_privacy" aria-label="Política de Privacidad">PRIVACY POLICY</a>
@@ -1907,7 +1989,7 @@ html[data-motion="reduced"] #warp-canvas {
         
         <div class="footer-bottom-legal" style="width: 100%; text-align: center; margin: 1.5rem auto 0 auto; display: flex; flex-direction: column; align-items: center; justify-content: center;">
             <div class="footer-copyright-main" data-i18n="footer_rights_long" style="text-align: center; max-width: 850px; margin: 0 auto 0.8rem auto; line-height: 1.6; font-size: 0.82rem;">
-                © 2026 Morales Plumbing. Todos los derechos reservados. El contenido, videos, imágenes generadías y la tecnología ORION / Joe son propiedad intelectual exclusiva de Morales Plumbing y NeKon AI aGent Consulting.
+                © 2026 Morales Plumbing. Todos los derechos reservados. El contenido, videos, imágenes generadas y la tecnología ORION / Karla AI son propiedad intelectual exclusiva de Morales Plumbing.
             </div>
 
             <div class="footer-copyright-branded" style="text-align: center; display: flex; justify-content: center; align-items: center; gap: 8px; flex-wrap: wrap; margin: 0.4rem auto 1rem auto; font-size: 0.88rem;">
@@ -1917,7 +1999,7 @@ html[data-motion="reduced"] #warp-canvas {
             <!-- CCPA/CalOPPA Legal Notice -->
             <div class="footer-ccpa-block" data-i18n="footer_ccpa_notice" style="width: 100%; max-width: 900px; margin: 0 auto; padding-top: 14px; border-top: 1px solid rgba(255,255,255,0.07); text-align: center; font-size: 0.73rem; line-height: 1.6;">
                 Morales Plumbing recopila información de contacto únicamente para procesar solicitudes de servicio. No vendemos datos personales. Los residentes de California tienen derechos bajo <strong class="ccpa-tag">CCPA</strong>. Datos almacenados localmente en su dispositivo. Consulte nuestra <a href="#" onclick="openPrivacyModal(); return false;" class="footer-legal-link">Política de Privacidad</a> y <a href="#" onclick="openTermsModal(); return false;" class="footer-legal-link">Términos de Servicio</a>.
-                <div style="margin-top: 4px; font-weight: 600;">Lic. CSLB C-36 #1156542 | San Jose, CA | (669) 213-4422</div>
+                <div style="margin-top: 4px; font-weight: 600;">Lic. CSLB C-36 #1156542 | DIR PWCR #1000854210 | 5553 Walnut Blossom Dr #8, San Jose, CA 95123 | Bid/B2B: (669) 234-2444 | Office: (669) 213-4422 | www.morales-plumbing.com</div>
             </div>
         </div>
     </footer>
@@ -1942,7 +2024,7 @@ html[data-motion="reduced"] #warp-canvas {
         <div class="legal-modal-card" style="max-width:850px; margin:40px auto; background:#0A192F; border:2px solid #D4AF37; border-radius:12px; padding:40px; font-family:'Inter',sans-serif; color:#CBD5E1; font-size:0.88rem; line-height:1.7; position:relative;">
             <button onclick="closePrivacyModal()" aria-label="Close" style="position:absolute; top:16px; right:20px; background:transparent; border:none; color:#718096; font-size:1.5rem; cursor:pointer;">&times;</button>
             <h2 id="privacy-modal-title" data-i18n="privacy_modal_title" style="font-family:'Orbitron',sans-serif; color:#D4AF37; font-size:1.3rem; margin-bottom:6px;">Privacy Policy &amp; Data Protection</h2>
-            <p data-i18n="privacy_modal_sub" style="color:#94A3B8; font-size:0.78rem; margin-bottom:24px;">Effective Date: January 1, 2026 · Morales Plumbing LLC · San Jose, CA · CSLB Lic. C-36 #1156542</p>
+            <p data-i18n="privacy_modal_sub" style="color:#94A3B8; font-size:0.78rem; margin-bottom:24px;">Effective Date: January 1, 2026 · Morales Plumbing · San Jose, CA · CSLB Lic. C-36 #1156542</p>
 
             <h3 data-i18n="privacy_sec1_title" style="color:#38BDF8; font-size:0.98rem; margin-top:20px;">1. Information We Collect</h3>
             <p data-i18n="privacy_sec1_desc">We collect information you voluntarily provide when utilizing our website, booking services, or communicating with our dispatch team, including: full name, contact phone number, email address, physical service address in Santa Clara County, and specific plumbing requirements. Data is stored locally on your device (Web LocalStorage) and is only transmitted securely when requesting a quote or booking.</p>
@@ -1966,7 +2048,7 @@ html[data-motion="reduced"] #warp-canvas {
             <p data-i18n="privacy_sec7_desc">We enforce TLS 1.3 encryption across all website data transfers and maintain PCI-DSS Level 1 compliance for all payment processing via Stripe. Sensitive credit card details are never stored on local servers.</p>
 
             <h3 data-i18n="privacy_sec8_title" style="color:#38BDF8; font-size:0.98rem; margin-top:20px;">8. Privacy Contact</h3>
-            <p data-i18n="privacy_sec8_desc">For privacy inquiries or CCPA requests: MORALES PLUMBING LLC · San Jose, CA · Email: moralesplumbing026@gmail.com · Tel: (669) 213-4422.</p>
+            <p data-i18n="privacy_sec8_desc">For privacy inquiries or CCPA requests: MORALES PLUMBING · San Jose, CA · Email: moralesplumbing026@gmail.com · Tel: (669) 213-4422.</p>
 
             <div style="margin-top:30px; padding-top:20px; border-top:1px solid rgba(255,255,255,0.1); text-align:center;">
                 <button onclick="closePrivacyModal()" data-i18n="legal_modal_close" style="background:#0A192F; color:#D4AF37; border:1px solid #D4AF37; padding:10px 32px; border-radius:6px; font-weight:700; cursor:pointer; font-family:'Inter',sans-serif;">Close</button>
@@ -1983,7 +2065,7 @@ html[data-motion="reduced"] #warp-canvas {
         <div class="legal-modal-card" style="max-width:850px; margin:40px auto; background:#0A192F; border:2px solid #D4AF37; border-radius:12px; padding:40px; font-family:'Inter',sans-serif; color:#CBD5E1; font-size:0.88rem; line-height:1.7; position:relative;">
             <button onclick="closeTermsModal()" aria-label="Close" style="position:absolute; top:16px; right:20px; background:transparent; border:none; color:#718096; font-size:1.5rem; cursor:pointer;">&times;</button>
             <h2 id="terms-modal-title" data-i18n="terms_modal_title" style="font-family:'Orbitron',sans-serif; color:#D4AF37; font-size:1.3rem; margin-bottom:6px;">Terms of Service &amp; Operational Policies</h2>
-            <p data-i18n="terms_modal_sub" style="color:#94A3B8; font-size:0.78rem; margin-bottom:24px;">Effective Date: January 1, 2026 · Morales Plumbing LLC · San Jose, CA · CSLB Lic. C-36 #1156542</p>
+            <p data-i18n="terms_modal_sub" style="color:#94A3B8; font-size:0.78rem; margin-bottom:24px;">Effective Date: January 1, 2026 · Morales Plumbing · San Jose, CA · CSLB Lic. C-36 #1156542</p>
 
             <h3 data-i18n="terms_sec1_title" style="color:#38BDF8; font-size:0.98rem; margin-top:20px;">1. Acceptance of Terms &amp; State Licensure</h3>
             <p data-i18n="terms_sec1_desc">By accessing or using the Morales Plumbing website and ORION software ecosystem, you agree to be bound by these Terms of Service. Morales Plumbing operates as a licensed plumbing contractor under the Contractors State License Board of California (CSLB License C-36 #1156542), bonded with a $25,000 contractor surety bond, Commercial General Liability, and Workers' Compensation insurance.</p>
@@ -2010,7 +2092,7 @@ html[data-motion="reduced"] #warp-canvas {
             <p data-i18n="terms_sec8_desc">Preventative maintenance memberships ($19.99/mo standard, $49.99/mo premium) renew monthly under California Automatic Renewal Law (BPC § 17600). Members may cancel at any time with one click or via email to moralesplumbing026@gmail.com without cancellation fees.</p>
 
             <h3 data-i18n="terms_sec9_title" style="color:#38BDF8; font-size:0.98rem; margin-top:20px;">9. Intellectual Property</h3>
-            <p data-i18n="terms_sec9_desc">All website content, ORION hydraulic calculator engine, Karla AI technology, Price Book v6.0 PRO, and graphics are the exclusive intellectual property of Morales Plumbing and NeKon AI aGent Consulting.</p>
+            <p data-i18n="terms_sec9_desc">All website content, ORION hydraulic calculator engine, Karla AI technology, Price Book v6.0 PRO, and graphics are the exclusive intellectual property of Morales Plumbing.</p>
 
             <h3 data-i18n="terms_sec10_title" style="color:#38BDF8; font-size:0.98rem; margin-top:20px;">10. Governing Law &amp; Dispute Resolution</h3>
             <p data-i18n="terms_sec10_desc">These terms are governed exclusively by the laws of the State of California. Any unresolved disputes shall be submitted to CSLB mediation/arbitration or the exclusive jurisdiction of the state courts in Santa Clara County, California.</p>
@@ -2815,7 +2897,7 @@ html[data-motion="reduced"] #warp-canvas {
                 "qs_leak_d3": "Predictive system with IoT sensors that alerts leaks before they occur. Installation available.",
                 "qs_btn_more": "More Information",
                 "qs_rep_t1": "Complete Re-Pipe",
-                "qs_rep_d1": "Total replacement of corroded galvanized or copper pipes. Guíaranteed work with CSLB permit.",
+                "qs_rep_d1": "Total replacement of corroded galvanized or copper pipes. Guaranteed work with CSLB permit.",
                 "qs_rep_t2": "PEX Piping",
                 "qs_rep_d2": "Installation of latest generation PEX piping. Flexible, corrosion-resistant, and low cost.",
                 "qs_btn_call_now": "View Details",

@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hub B2B Comercial &amp; Subcontratacion C-36 | Morales Plumbing</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700;800&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root { --navy: #0A192F; --navy-light: #112240; --gold: #D4AF37; --cyan: #00f5ff; --orange: #ff8c00; --text: #e2e8f0; --muted: #94a3b8; }
+        * { box-sizing: border-box; }
+        html, body { margin: 0; padding: 0; background: var(--navy); color: var(--text); font-family: 'Inter', sans-serif; line-height: 1.6; max-width: 100%; overflow-x: hidden; }
+        header.mp-header { background: linear-gradient(135deg, #0A192F 0%, #112240 100%); border-bottom: 4px solid #D4AF37; padding: 12px 24px; display: flex; justify-content: space-between; align-items: center; gap: 14px; flex-wrap: wrap; position: sticky; top: 0; z-index: 1000; box-shadow: 0 8px 30px rgba(0,0,0,0.45); }
+        .mp-brand { display: flex; align-items: center; gap: 14px; text-decoration: none; color: #fff; }
+        .mp-brand img { height: 48px; width: auto; }
+        .mp-brand h1 { margin: 0; font-family: 'Orbitron', sans-serif; font-size: 1.1rem; color: var(--gold); letter-spacing: 1px; }
+        .mp-brand span { display: block; font-size: 0.72rem; color: var(--cyan); letter-spacing: 0.8px; }
+        .mp-nav { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+        .mp-nav a { color: #e2e8f0; text-decoration: none; font-size: 0.84rem; font-weight: 600; padding: 7px 12px; border-radius: 6px; border: 1px solid rgba(212,175,55,0.3); background: rgba(255,255,255,0.03); transition: all 0.2s; }
+        .mp-nav a.active, .mp-nav a:hover { background: var(--gold); color: var(--navy); border-color: var(--gold); }
+        .lang-select { background: rgba(5,12,28,0.95); color: var(--gold); border: 1px solid var(--gold); border-radius: 6px; padding: 7px 10px; font-weight: 700; font-size: 0.82rem; cursor: pointer; font-family: 'Inter', sans-serif; }
+        .hero { position: relative; padding: 64px 24px; background: linear-gradient(120deg, rgba(10,25,47,0.92) 0%, rgba(17,34,64,0.85) 100%), url('../assets/b2b_precon_mep.jpg') center/cover no-repeat; border-bottom: 2px solid rgba(212,175,55,0.45); }
+        .container { max-width: 1160px; margin: 0 auto; }
+        .hero-grid { display: grid; grid-template-columns: 1.25fr 0.95fr; gap: 32px; align-items: center; }
+        .hero-photo-card { border-radius: 14px; overflow: hidden; border: 2px solid var(--gold); box-shadow: 0 20px 50px rgba(0,0,0,0.6); background: rgba(5,12,28,0.9); }
+        .hero-photo-card img { width: 100%; height: 290px; object-fit: cover; display: block; }
+        .hero-photo-cap { padding: 14px 18px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; border-top: 1px solid rgba(212,175,55,0.3); font-size: 0.82rem; color: var(--gold); font-weight: 700; }
+        .badge { display: inline-block; padding: 6px 14px; border-radius: 20px; border: 1px solid var(--gold); background: rgba(212,175,55,0.14); color: var(--gold); font-size: 0.76rem; font-weight: 700; letter-spacing: 0.8px; text-transform: uppercase; }
+        .hero h2 { font-family: 'Orbitron', sans-serif; font-size: clamp(1.55rem, 3vw, 2.3rem); color: #fff; margin: 14px 0 12px; line-height: 1.22; }
+        .hero p { color: #cbd5e1; font-size: 0.98rem; margin: 0; }
+        .cta-row { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 22px; }
+        .btn-gold { background: linear-gradient(135deg, #D4AF37, #F3E5AB); color: var(--navy); padding: 12px 22px; border-radius: 8px; font-weight: 800; text-decoration: none; border: none; cursor: pointer; font-size: 0.9rem; box-shadow: 0 6px 20px rgba(212,175,55,0.3); }
+        .btn-outline { background: transparent; color: var(--cyan); border: 1px solid var(--cyan); padding: 12px 22px; border-radius: 8px; font-weight: 700; text-decoration: none; font-size: 0.9rem; }
+        section { padding: 52px 24px; }
+        .sec-title { font-family: 'Orbitron', sans-serif; font-size: 1.45rem; color: var(--gold); margin: 0 0 8px; }
+        .sec-sub { color: var(--muted); margin: 0 0 28px; max-width: 780px; }
+        .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 24px; }
+        .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+        .card { background: rgba(17,34,64,0.88); border: 1px solid rgba(212,175,55,0.32); border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 12px 30px rgba(0,0,0,0.35); }
+        .card-img { width: 100%; height: 210px; object-fit: cover; display: block; border-bottom: 2px solid rgba(212,175,55,0.35); }
+        .card-body { padding: 22px; display: flex; flex-direction: column; justify-content: space-between; flex: 1; gap: 14px; }
+        .card h3 { margin: 0; color: #fff; font-size: 1.12rem; }
+        .card p, .card li { color: #cbd5e1; font-size: 0.91rem; }
+        .card ul { padding-left: 18px; margin: 8px 0; }
+        .gallery-card { background: rgba(5,12,28,0.9); border: 1px solid rgba(0,245,255,0.28); border-radius: 12px; overflow: hidden; }
+        .gallery-card img { width: 100%; height: 220px; object-fit: cover; display: block; }
+        .gallery-card div { padding: 14px 16px; font-size: 0.86rem; color: #cbd5e1; }
+        .gallery-card strong { display: block; color: var(--gold); margin-bottom: 4px; font-family: 'Orbitron', sans-serif; font-size: 0.85rem; }
+        .table-wrap { width: 100%; overflow-x: auto; }
+        table { width: 100%; border-collapse: collapse; background: rgba(17,34,64,0.85); border: 1px solid rgba(212,175,55,0.28); }
+        th, td { padding: 12px 14px; text-align: left; border-bottom: 1px solid rgba(255,255,255,0.08); font-size: 0.9rem; }
+        th { background: rgba(212,175,55,0.16); color: var(--gold); font-weight: 700; }
+        .status-yes { color: #4ade80; font-weight: 700; }
+        .status-scope { color: #fbbf24; font-weight: 700; }
+        .form-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; }
+        input, select, textarea { width: 100%; padding: 11px 12px; border-radius: 8px; border: 1px solid rgba(0,245,255,0.3); background: rgba(5,12,28,0.92); color: #fff; font-family: 'Inter', sans-serif; font-size: 0.9rem; }
+        .spec-banner { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-bottom: 20px; }
+        .spec-box { background: rgba(5,12,28,0.9); border: 1px solid rgba(212,175,55,0.35); border-left: 4px solid var(--cyan); border-radius: 8px; padding: 12px 14px; font-size: 0.83rem; color: #cbd5e1; }
+        .spec-box strong { display: block; color: var(--gold); font-size: 0.78rem; text-transform: uppercase; margin-bottom: 4px; letter-spacing: 0.6px; }
+        .dropzone { border: 2px dashed rgba(0,245,255,0.55); border-radius: 10px; padding: 22px 16px; text-align: center; background: rgba(0,245,255,0.04); cursor: pointer; transition: all 0.2s; margin-top: 8px; }
+        .dropzone.dragover, .dropzone:hover { border-color: var(--gold); background: rgba(212,175,55,0.08); }
+        .file-list { list-style: none; padding: 0; margin: 12px 0 0; display: flex; flex-direction: column; gap: 8px; }
+        .file-item { display: flex; justify-content: space-between; align-items: center; gap: 10px; background: rgba(5,12,28,0.95); border: 1px solid rgba(0,245,255,0.25); padding: 8px 12px; border-radius: 6px; font-size: 0.84rem; }
+        .file-item button { background: #ef4444; color: #fff; border: none; border-radius: 4px; padding: 3px 9px; cursor: pointer; font-weight: 700; font-size: 0.78rem; }
+        .dispatch-panel { display: none; margin-top: 20px; background: rgba(5,12,28,0.95); border: 2px solid var(--gold); border-radius: 12px; padding: 20px; }
+        .dispatch-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; margin-top: 14px; }
+        .channel-card { background: rgba(17,34,64,0.85); border: 1px solid rgba(255,255,255,0.12); border-radius: 8px; padding: 12px; font-size: 0.84rem; }
+        .channel-card strong { display: block; color: var(--gold); margin-bottom: 4px; }
+        .ch-ok { color: #4ade80; font-weight: 700; }
+        .ch-warn { color: #fbbf24; font-weight: 700; }
+        .action-links { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 16px; }
+        .btn-cal { background: #0284c7; color: #fff; padding: 10px 16px; border-radius: 8px; text-decoration: none; font-weight: 700; font-size: 0.86rem; border: none; cursor: pointer; }
+        .btn-wa { background: #16a34a; color: #fff; padding: 10px 16px; border-radius: 8px; text-decoration: none; font-weight: 700; font-size: 0.86rem; }
+        .btn-mail { background: #334155; color: #fff; padding: 10px 16px; border-radius: 8px; text-decoration: none; font-weight: 700; font-size: 0.86rem; }
+        .compliance-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(185px, 1fr)); gap: 14px; margin-top: 28px; }
+        .comp-pill { background: rgba(5,12,28,0.88); border-left: 4px solid var(--gold); padding: 14px; border-radius: 6px; }
+        .comp-pill strong { display: block; color: var(--gold); font-size: 0.76rem; text-transform: uppercase; }
+        .comp-pill span { color: #fff; font-weight: 700; font-size: 0.93rem; }
+        footer.mp-footer { background: linear-gradient(135deg, #0A192F 0%, #112240 100%); border-top: 4px solid #D4AF37; padding: 34px 24px; text-align: center; font-size: 0.85rem; color: #cbd5e1; }
+        footer.mp-footer a { color: var(--cyan); text-decoration: none; }
+        @media (max-width: 900px) { .hero-grid { grid-template-columns: 1fr; } .hero-photo-card img { height: 220px; } }
+    </style>
+</head>
+<body data-lang="es">
+    <header class="mp-header">
+        <a href="../index.html" class="mp-brand">
+            <img src="../assets/logo_portada.png" alt="Morales Plumbing Logo" onerror="this.src='../assets/logo_portada.webp'; this.onerror=null;">
+            <div>
+                <h1>MORALES PLUMBING</h1>
+                <span>AI-INTEGRATED SERVICES &bull; LIC. C-36 #1156542 &bull; DIR #1000854210</span>
+            </div>
+        </a>
+        <nav class="mp-nav" aria-label="Navegacion B2B">
+            <a href="../index.html" data-b2b-i18n="nav_home">Inicio</a>
+            <a href="b2b_hub.html" class="active" data-b2b-i18n="nav_hub">Hub B2B</a>
+            <a href="b2b_proyectos_nuevos.html" data-b2b-i18n="nav_new">Proyectos Nuevos</a>
+            <a href="b2b_renovaciones_ti.html" data-b2b-i18n="nav_ti">Renovaciones &amp; TI</a>
+            <a href="#bid-desk" data-b2b-i18n="nav_bid">Bid Desk</a>
+            <select id="b2b-lang-select" class="lang-select" aria-label="Idioma / Language" onchange="setB2BLang(this.value)">
+                <option value="es">ES - Español</option>
+                <option value="en">EN - English</option>
+                <option value="zh">ZH - 中文</option>
+                <option value="vi">VI - Tiếng Việt</option>
+                <option value="tl">TL - Tagalog</option>
+                <option value="hi">HI - हिन्दी</option>
+            </select>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <div class="hero-grid">
+                <div>
+                    <span class="badge" data-b2b-i18n="hub_badge">CSI Division 22 · CSLB C-36 #1156542 · DIR PWCR #1000854210</span>
+                    <h2 data-b2b-i18n="hub_h2">Subcontratación B2B de Plomería: Proyectos Nuevos y Renovaciones Comerciales</h2>
+                    <p data-b2b-i18n="hub_p">Socio técnico de plomería para General Contractors, Desarrolladores, Propietarios Comerciales y Obra Pública en Silicon Valley y el Bay Area.</p>
+                    <div class="cta-row">
+                        <a href="#bid-desk" class="btn-gold" data-b2b-i18n="btn_submit_plans">Enviar Planos / Solicitar Bid</a>
+                        <a href="b2b_proyectos_nuevos.html" class="btn-outline" data-b2b-i18n="btn_explore_new">Ver Proyectos Nuevos</a>
+                        <a href="b2b_renovaciones_ti.html" class="btn-outline" style="border-color: var(--orange); color: var(--orange);" data-b2b-i18n="btn_explore_ti">Ver Renovaciones &amp; TI</a>
+                    </div>
+                </div>
+                <div class="hero-photo-card">
+                    <img src="../assets/b2b_precon_mep.jpg" alt="Preconstruccion MEP y Estimacion B2B Morales Plumbing">
+                    <div class="hero-photo-cap">
+                        <span>PRECON &amp; MEP TAKEOFF</span>
+                        <span>BID DESK: (669) 234-2444</span>
+                    </div>
+                </div>
+            </div>
+            <div class="compliance-strip">
+                <div class="comp-pill"><strong>CSLB License</strong><span>C-36 #1156542 (Active)</span></div>
+                <div class="comp-pill"><strong>DIR Public Works</strong><span>PWCR #1000854210</span></div>
+                <div class="comp-pill"><strong>Bid / Estimating Desk</strong><span>(669) 234-2444</span></div>
+                <div class="comp-pill"><strong>Insurance &amp; Bond</strong><span>ACORD 25 / Bond $25K</span></div>
+                <div class="comp-pill"><strong>Bid Platforms</strong><span>BuildingConnected / Procore</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="container">
+            <h2 class="sec-title" data-b2b-i18n="div_sec_title">Dos Divisiones Especializadas B2B</h2>
+            <p class="sec-sub" data-b2b-i18n="div_sec_sub">Cobertura integral desde obra nueva desde cero hasta remodelaciones complejas en locales comerciales en operación.</p>
+            <div class="grid-2">
+                <div class="card">
+                    <img src="../assets/b2b_commercial_roughin.jpg" alt="Proyectos Nuevos Rough-In Comercial Morales Plumbing" class="card-img">
+                    <div class="card-body">
+                        <div>
+                            <span class="badge" style="border-color: var(--cyan); color: var(--cyan);">DIVISION 01 &bull; NEW CONSTRUCTION</span>
+                            <h3 style="margin-top: 12px;" data-b2b-i18n="div1_title">Proyectos Nuevos (Ground-Up, ADU, Multifamily, Custom Homes)</h3>
+                            <ul>
+                                <li data-b2b-i18n="div1_li1">Fases completas: Underground, Rough-In, Top-Out, Trim-Out y Pruebas 150 PSI / 10-ft Head.</li>
+                                <li data-b2b-i18n="div1_li2">Agua potable en Cobre ASTM B88 Tipo L / PEX-a con manifolds Viega ProPress.</li>
+                                <li data-b2b-i18n="div1_li3">DWV hierro fundido No-Hub + Husky SD 4000, gas natural alta demanda BTU y Backflow RPZ/DC.</li>
+                            </ul>
+                        </div>
+                        <a href="b2b_proyectos_nuevos.html" class="btn-outline" style="text-align: center;" data-b2b-i18n="div1_cta">Ver Alcance de Proyectos Nuevos &rarr;</a>
+                    </div>
+                </div>
+                <div class="card" style="border-color: rgba(255,140,0,0.45);">
+                    <img src="../assets/service_b2b.png" alt="Renovaciones Comerciales y Tenant Improvements Morales Plumbing" class="card-img">
+                    <div class="card-body">
+                        <div>
+                            <span class="badge" style="border-color: var(--orange); color: var(--orange);">DIVISION 02 &bull; RENOVATIONS &amp; TI</span>
+                            <h3 style="margin-top: 12px;" data-b2b-i18n="div2_title">Renovaciones Comerciales y Tenant Improvements (TI)</h3>
+                            <ul>
+                                <li data-b2b-i18n="div2_li1">Retail, oficinas, bancos, clínicas y restaurantes (trampas de grasa y gas comercial).</li>
+                                <li data-b2b-i18n="div2_li2">Turno nocturno en tiendas activas (22:00-06:00) con contención HEPA y entrega 05:30 AM.</li>
+                                <li data-b2b-i18n="div2_li3">Modalidad A (-4&quot; FFE) o Modalidad B Turnkey (GPR, corte húmedo, dowels y reposición de losa).</li>
+                            </ul>
+                        </div>
+                        <a href="b2b_renovaciones_ti.html" class="btn-outline" style="text-align: center; border-color: var(--orange); color: var(--orange);" data-b2b-i18n="div2_cta">Ver Alcance de Renovaciones &amp; TI &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section style="background: rgba(5,12,28,0.72); border-top: 1px solid rgba(212,175,55,0.22); border-bottom: 1px solid rgba(212,175,55,0.22);">
+        <div class="container">
+            <h2 class="sec-title" data-b2b-i18n="gal_title">Calidad de Ingeniería y Metodología Visual Morales Plumbing</h2>
+            <p class="sec-sub" data-b2b-i18n="gal_sub">Estándar visual y técnico C-36 ejecutado en campo para contratistas generales y propietarios comerciales.</p>
+            <div class="grid-3">
+                <div class="gallery-card">
+                    <img src="../assets/service_new_construction_1778369331147.webp" alt="Obra Nueva CSI Division 22">
+                    <div><strong>CSI DIV. 22 &bull; NEW CONSTRUCTION</strong>Infraestructura hidráulica, DWV y gas de alta precisión para Ground-Up y ADU.</div>
+                </div>
+                <div class="gallery-card">
+                    <img src="../assets/service_copper_plumbing_1778369068107.webp" alt="Cobre Tipo L Viega ProPress">
+                    <div><strong>TYPE L COPPER &amp; PROPRESS</strong>Manifolds comerciales ASTM B88 Tipo L sin flama y pruebas hidrostáticas 150 PSI.</div>
+                </div>
+                <div class="gallery-card">
+                    <img src="../assets/b2b_comic.png" alt="Metodologia B2B Storyboard Morales Plumbing">
+                    <div><strong>WORKFLOW PRECON &rarr; CLOSEOUT</strong>Takeoff cuantitativo, pre-inspección QA/QC, bitácora fotográfica y Lien Releases.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="container">
+            <h2 class="sec-title" data-b2b-i18n="mat_title">Matriz de Aceptación de Proyectos (Capability Statement)</h2>
+            <p class="sec-sub" data-b2b-i18n="mat_sub">Territorio operativo: San Jose, Santa Clara, Sunnyvale, Mountain View, Palo Alto, Los Gatos, Campbell, Cupertino, Milpitas, Fremont y Bay Area.</p>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th data-b2b-i18n="th_type">Tipo de Proyecto</th>
+                            <th data-b2b-i18n="th_status">Disponibilidad</th>
+                            <th data-b2b-i18n="th_deliv">Entregables Clave</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>ADU &amp; Detached Living Units</td><td class="status-yes">YES / IMMEDIATE BIDDING</td><td>Underground, Rough-In, Top-Out, Trim-Out, Title 24</td></tr>
+                        <tr><td>High-End Custom Homes &amp; Residential New Construction</td><td class="status-yes">YES / IMMEDIATE BIDDING</td><td>Type L Copper / PEX-a ProPress, Recirculation, Testing</td></tr>
+                        <tr><td>Commercial Tenant Improvements (TI) &amp; Retail Renovations</td><td class="status-yes">YES / IMMEDIATE BIDDING</td><td>Day or Night Shift, -4&quot; FFE or Turnkey, AIA G702/G703</td></tr>
+                        <tr><td>Multifamily Construction &amp; Re-Pipe</td><td class="status-scope">SUBJECT TO CAPACITY</td><td>Phased Risers, Manifolds, Pressure Logs, Closeout</td></tr>
+                        <tr><td>Restaurants &amp; Food Service</td><td class="status-scope">SUBJECT TO SCOPE</td><td>Grease Interceptors, High-BTU Gas, Commercial Fixtures</td></tr>
+                        <tr><td>Public Works / Prevailing Wage (DIR #1000854210)</td><td class="status-scope">DIR REGISTERED</td><td>eCPR Certified Payroll, 5% Retention (PCC &sect; 7201), PLA Ready</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <section id="bid-desk" style="background: rgba(5,12,28,0.65); border-top: 1px solid rgba(212,175,55,0.22);">
+        <div class="container">
+            <h2 class="sec-title" data-b2b-i18n="bid_title">Bid Desk: Envío de Planos e Invitaciones a Licitar (ITB)</h2>
+            <p class="sec-sub" data-b2b-i18n="bid_sub">Atención directa por Alex G. Espinosa Morales (Principal &amp; Estimating Lead). Teléfono Bid Desk: (669) 234-2444 | Correo: moralesplumbing026@gmail.com.</p>
+
+            <!-- Industry Standard File Format & Capacity Specs -->
+            <div class="spec-banner">
+                <div class="spec-box">
+                    <strong data-b2b-i18n="spec_fmt_t">Formatos Aceptados (AEC / CSI Div. 22)</strong>
+                    <span data-b2b-i18n="spec_fmt_d">PDF vectorial (MEP/Arq/Civil), DWG, DXF, RVT/IFC (BIM), ZIP, XLSX/CSV (Fixture Schedule) y fotos JPG/PNG.</span>
+                </div>
+                <div class="spec-box">
+                    <strong data-b2b-i18n="spec_cap_t">Capacidad de Carga Directa</strong>
+                    <span data-b2b-i18n="spec_cap_d">Hasta 5 archivos adjuntos (máximo 10 MB totales) enviados directo al correo de estimaciones.</span>
+                </div>
+                <div class="spec-box">
+                    <strong data-b2b-i18n="spec_cloud_t">Paquetes Pesados (&gt; 10 MB / Plan Rooms)</strong>
+                    <span data-b2b-i18n="spec_cloud_d">Para sets completos de planos usa enlace directo de BuildingConnected, Procore, PlanHub, Bluebeam, Drive, Dropbox o Box.</span>
+                </div>
+                <div class="spec-box">
+                    <strong data-b2b-i18n="spec_sla_t">Tiempo de Respuesta &amp; Flujo Integrado</strong>
+                    <span data-b2b-i18n="spec_sla_d">Confirmación inmediata por Correo + Alerta Telegram/WhatsApp + Evento Google Calendar / archivo .ICS para Bid Due Date y Job Walk.</span>
+                </div>
+            </div>
+
+            <form id="b2b-itb-form" enctype="multipart/form-data" onsubmit="submitB2BForm(event)" style="background: rgba(17,34,64,0.88); border: 1px solid rgba(212,175,55,0.38); border-radius: 12px; padding: 24px;">
+                <div class="form-grid">
+                    <div><label style="font-size:0.82rem; color:var(--gold);">General Contractor / Empresa *</label><input type="text" id="itb-company" name="company" required placeholder="Ej. Devcon / Turner / Propietario"></div>
+                    <div><label style="font-size:0.82rem; color:var(--gold);">Contacto / Estimador *</label><input type="text" id="itb-contact" name="contact" required placeholder="Nombre completo"></div>
+                    <div><label style="font-size:0.82rem; color:var(--gold);">Teléfono *</label><input type="tel" id="itb-phone" name="phone" required placeholder="(669) 000-0000"></div>
+                    <div><label style="font-size:0.82rem; color:var(--gold);">Email *</label><input type="email" id="itb-email" name="email" required placeholder="estimating@company.com"></div>
+                    <div><label style="font-size:0.82rem; color:var(--gold);">Nombre del Proyecto y Ciudad *</label><input type="text" id="itb-project" name="project_name" required placeholder="Ej. Plaza Retail TI — San Jose, CA"></div>
+                    <div>
+                        <label style="font-size:0.82rem; color:var(--gold);">Categoría de Obra *</label>
+                        <select id="itb-type" name="project_type" required>
+                            <option value="New Construction / Ground-Up">Proyecto Nuevo (New Construction / Ground-Up)</option>
+                            <option value="ADU / Custom Home">ADU / Custom Home</option>
+                            <option value="Multifamily Construction">Multifamily / Condominios</option>
+                            <option value="Commercial TI / Renovation">Renovación Comercial / Tenant Improvement (TI)</option>
+                            <option value="Active Retail Night Shift">Tienda Activa — Turno Nocturno (22:00-06:00)</option>
+                            <option value="Public Works DIR">Obra Pública / Prevailing Wage (DIR #1000854210)</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label style="font-size:0.82rem; color:var(--gold);">Modalidad de Losa / Alcance</label>
+                        <select id="itb-slab" name="slab_mode">
+                            <option value="Mode A: C-36 Subcontract to -4 FFE">Modalidad A: Subcontrato C-36 a -4&quot; FFE (Concreto por GC)</option>
+                            <option value="Mode B: Turnkey (GPR + Saw-cut + Slab)">Modalidad B: Turnkey Llave en Mano (GPR + Corte + Losa)</option>
+                            <option value="Above-Grade / No Slab Cut">Solo Elevado / Sin Corte de Losa</option>
+                            <option value="TBD in RFI / Job Walk">Por definir en RFI / Job Walk</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label style="font-size:0.82rem; color:var(--gold);">Plataforma / Plan Room</label>
+                        <select id="itb-platform" name="plan_room">
+                            <option value="Direct Upload">Carga Directa en este Formulario</option>
+                            <option value="BuildingConnected">BuildingConnected</option>
+                            <option value="Procore">Procore</option>
+                            <option value="PlanHub">PlanHub</option>
+                            <option value="Bluebeam Studio">Bluebeam Studio</option>
+                            <option value="Google Drive / Dropbox / Box">Google Drive / Dropbox / Box</option>
+                        </select>
+                    </div>
+                    <div><label style="font-size:0.82rem; color:var(--gold);">Fecha Límite de Bid (Bid Due Date) *</label><input type="date" id="itb-due-date" name="bid_due_date" required></div>
+                    <div><label style="font-size:0.82rem; color:var(--gold);">Hora Límite de Bid (PST)</label><input type="time" id="itb-due-time" name="bid_due_time" value="14:00"></div>
+                    <div><label style="font-size:0.82rem; color:var(--gold);">Fecha de Visita Técnica (Job Walk - Opcional)</label><input type="date" id="itb-walk-date" name="job_walk_date"></div>
+                    <div><label style="font-size:0.82rem; color:var(--gold);">Enlace a Planos (Plan Room / Nube)</label><input type="url" id="itb-plans-url" name="plans_url" placeholder="https://app.buildingconnected.com/..."></div>
+                </div>
+
+                <!-- Standardized Drag & Drop Plan Uploader -->
+                <div style="margin-top: 16px;">
+                    <label style="font-size:0.82rem; color:var(--gold); font-weight:700;" data-b2b-i18n="upload_label">Cargar Planos / Especificaciones / Fixture Schedule (PDF, DWG, DXF, RVT, ZIP, XLSX — Máx. 5 archivos / 10 MB total)</label>
+                    <div id="b2b-dropzone" class="dropzone" onclick="document.getElementById('b2b-plan-files').click()">
+                        <input type="file" id="b2b-plan-files" name="attachment" multiple accept=".pdf,.dwg,.dxf,.rvt,.ifc,.zip,.xlsx,.xls,.csv,.png,.jpg,.jpeg" style="display:none;" onchange="handlePlanFiles(this.files)">
+                        <div style="color: var(--cyan); font-weight: 700; font-size: 0.95rem;" data-b2b-i18n="upload_cta">Haz clic aquí o arrastra tus planos (PDF, DWG, ZIP, XLSX)</div>
+                        <div style="color: #94a3b8; font-size: 0.8rem; margin-top: 4px;" id="b2b-upload-quota">0 / 5 archivos &bull; 0.00 MB / 10.00 MB utilizados</div>
+                    </div>
+                    <div id="b2b-file-error" style="color: #f87171; font-size: 0.82rem; margin-top: 6px; display: none;"></div>
+                    <ul id="b2b-file-list" class="file-list"></ul>
+                </div>
+
+                <div style="margin-top: 14px;">
+                    <label style="font-size:0.82rem; color:var(--gold);">Alcance CSI División 22 / Notas Técnicas / Requisitos DIR-Seguro *</label>
+                    <textarea id="itb-notes" name="notes" rows="3" required placeholder="Indica hojas de planos (P0, P1, P2), número de fixtures, si requiere DIR/PLA, turno nocturno, o notas de acceso..."></textarea>
+                </div>
+
+                <div style="margin-top: 18px; display: flex; gap: 14px; align-items: center; flex-wrap: wrap;">
+                    <button type="submit" id="b2b-submit-btn" class="btn-gold" data-b2b-i18n="bid_btn">Enviar ITB al Bid Desk</button>
+                    <span id="b2b-form-status" style="font-size: 0.9rem; color: var(--cyan);"></span>
+                </div>
+            </form>
+
+            <!-- Live 4-Channel Dispatch Confirmation Panel (Email + Telegram/WhatsApp + Google Calendar + ICS) -->
+            <div id="b2b-dispatch-panel" class="dispatch-panel">
+                <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
+                    <h3 style="margin:0; color:var(--gold); font-family:'Orbitron',sans-serif; font-size:1.05rem;">CONFIRMACIÓN DE RECEPCIÓN ITB &bull; <span id="itb-ticket-label" style="color:var(--cyan);"></span></h3>
+                    <span style="font-size:0.8rem; color:#94a3b8;">Principal: Alex G. Espinosa Morales | (669) 234-2444</span>
+                </div>
+                <div class="dispatch-grid">
+                    <div class="channel-card">
+                        <strong>1. Correo Oficial (Estimaciones)</strong>
+                        <span id="ch-email-status">Procesando...</span>
+                    </div>
+                    <div class="channel-card">
+                        <strong>2. Alerta Mensajería (Telegram / WhatsApp)</strong>
+                        <span id="ch-msg-status">Procesando...</span>
+                    </div>
+                    <div class="channel-card">
+                        <strong>3. Calendario (Google Calendar + .ICS)</strong>
+                        <span id="ch-cal-status" class="ch-ok">Evento listo para agendar</span>
+                    </div>
+                    <div class="channel-card">
+                        <strong>4. Planos / Adjuntos Registrados</strong>
+                        <span id="ch-files-status">Verificando...</span>
+                    </div>
+                </div>
+                <div class="action-links">
+                    <a id="btn-gcal-link" href="#" target="_blank" rel="noopener noreferrer" class="btn-cal">Agregar Bid Due Date a Google Calendar</a>
+                    <button type="button" id="btn-ics-download" class="btn-cal" style="background:#0f766e;" onclick="downloadCurrentICS()">Descargar .ICS (Outlook / Apple)</button>
+                    <a id="btn-wa-link" href="#" target="_blank" rel="noopener noreferrer" class="btn-wa">Confirmar por WhatsApp Bid Desk</a>
+                    <a id="btn-mailto-link" href="#" class="btn-mail">Abrir Respaldo en Correo</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="mp-footer">
+        <p style="margin: 0 0 8px; color: var(--gold); font-weight: 800; letter-spacing: 1px;">MORALES PLUMBING &bull; AI-INTEGRATED SERVICES</p>
+        <p style="margin: 4px 0;">Lic. CSLB C-36 #1156542 &bull; DIR PWCR #1000854210 &bull; 5553 Walnut Blossom Dr #8, San Jose, CA 95123</p>
+        <p style="margin: 4px 0;">Bid/Estimating: <a href="tel:+16692342444">(669) 234-2444</a> &bull; Office: <a href="tel:+16692134422">(669) 213-4422</a> &bull; <a href="mailto:moralesplumbing026@gmail.com">moralesplumbing026@gmail.com</a> &bull; <a href="https://www.morales-plumbing.com">www.morales-plumbing.com</a></p>
+        <p style="margin: 12px 0 0; font-size: 0.78rem; color: #94a3b8;">&copy; 2026 Morales Plumbing. Todos los derechos reservados. | <a href="legal.html">Centro Legal &amp; CCPA</a></p>
+    </footer>
+
+    <script src="b2b_i18n.js"></script>
+    <script>
+        const ALLOWED_EXT = ['pdf', 'dwg', 'dxf', 'rvt', 'ifc', 'zip', 'xlsx', 'xls', 'csv', 'png', 'jpg', 'jpeg'];
+        const MAX_FILES = 5;
+        const MAX_TOTAL_BYTES = 10 * 1024 * 1024; // 10 MB direct web limit
+        let selectedPlanFiles = [];
+        let lastIcsContent = '';
+        let lastIcsFilename = 'Morales_Plumbing_ITB.ics';
+
+        // Drag & Drop bindings
+        const dz = document.getElementById('b2b-dropzone');
+        if (dz) {
+            ['dragenter', 'dragover'].forEach(ev => dz.addEventListener(ev, e => { e.preventDefault(); dz.classList.add('dragover'); }));
+            ['dragleave', 'drop'].forEach(ev => dz.addEventListener(ev, e => { e.preventDefault(); dz.classList.remove('dragover'); }));
+            dz.addEventListener('drop', e => { if (e.dataTransfer && e.dataTransfer.files) handlePlanFiles(e.dataTransfer.files); });
+        }
+
+        function handlePlanFiles(fileList) {
+            const errEl = document.getElementById('b2b-file-error');
+            errEl.style.display = 'none';
+            errEl.textContent = '';
+            const errors = [];
+
+            Array.from(fileList).forEach(file => {
+                const ext = (file.name.split('.').pop() || '').toLowerCase();
+                if (!ALLOWED_EXT.includes(ext)) {
+                    errors.push('Formato no permitido: ' + file.name + ' (usa PDF, DWG, DXF, RVT, IFC, ZIP, XLSX, JPG/PNG).');
+                    return;
+                }
+                if (selectedPlanFiles.length >= MAX_FILES) {
+                    errors.push('Máximo ' + MAX_FILES + ' archivos por carga directa. Para más archivos usa un enlace de Plan Room.');
+                    return;
+                }
+                const currentTotal = selectedPlanFiles.reduce((s, f) => s + f.size, 0);
+                if (currentTotal + file.size > MAX_TOTAL_BYTES) {
+                    errors.push(file.name + ' excede el límite de 10 MB totales para carga directa. Usa BuildingConnected / Procore / Drive.');
+                    return;
+                }
+                selectedPlanFiles.push(file);
+            });
+
+            if (errors.length) {
+                errEl.textContent = errors.join(' ');
+                errEl.style.display = 'block';
+            }
+            renderSelectedFiles();
+        }
+
+        function removePlanFile(idx) {
+            selectedPlanFiles.splice(idx, 1);
+            renderSelectedFiles();
+        }
+
+        function renderSelectedFiles() {
+            const ul = document.getElementById('b2b-file-list');
+            const quota = document.getElementById('b2b-upload-quota');
+            const totalMB = (selectedPlanFiles.reduce((s, f) => s + f.size, 0) / (1024 * 1024)).toFixed(2);
+            quota.textContent = selectedPlanFiles.length + ' / ' + MAX_FILES + ' archivos · ' + totalMB + ' MB / 10.00 MB utilizados';
+            ul.innerHTML = selectedPlanFiles.map((f, i) => `
+                <li class="file-item">
+                    <span><strong>${f.name.replace(/</g, '&lt;')}</strong> (${(f.size / (1024 * 1024)).toFixed(2)} MB)</span>
+                    <button type="button" onclick="removePlanFile(${i})">Quitar</button>
+                </li>
+            `).join('');
+        }
+
+        function buildCalendarPayload(info) {
+            const targetDate = info.bid_due_date || new Date(Date.now() + 3 * 86400000).toISOString().slice(0, 10);
+            const targetTime = info.bid_due_time || '14:00';
+            const cleanDate = targetDate.replace(/-/g, '');
+            const [hh, mm] = targetTime.split(':');
+            const startStr = cleanDate + 'T' + (hh || '14').padStart(2, '0') + (mm || '00').padStart(2, '0') + '00';
+            const endHour = String(Math.min(23, (parseInt(hh || '14', 10) + 1))).padStart(2, '0');
+            const endStr = cleanDate + 'T' + endHour + (mm || '00').padStart(2, '0') + '00';
+
+            const title = '[BID DUE] ' + info.project_name + ' (' + info.company + ') - Morales Plumbing C-36';
+            const details =
+                'Ticket ITB: ' + info.ticketId + '\n' +
+                'General Contractor: ' + info.company + '\n' +
+                'Contacto: ' + info.contact + ' | Tel: ' + info.phone + ' | Email: ' + info.email + '\n' +
+                'Categoria: ' + info.project_type + ' | Losa: ' + info.slab_mode + '\n' +
+                'Plan Room: ' + info.plan_room + (info.plans_url ? ' (' + info.plans_url + ')' : '') + '\n' +
+                'Job Walk: ' + (info.job_walk_date || 'No programado') + '\n' +
+                'Archivos: ' + (info.fileNames || 'Ninguno adjunto directo') + '\n' +
+                'Notas: ' + info.notes + '\n' +
+                'Bid Desk: (669) 234-2444 | Lic. C-36 #1156542 | DIR #1000854210';
+
+            const gCalUrl = 'https://calendar.google.com/calendar/render?action=TEMPLATE' +
+                '&text=' + encodeURIComponent(title) +
+                '&dates=' + startStr + '/' + endStr +
+                '&details=' + encodeURIComponent(details) +
+                '&location=' + encodeURIComponent(info.project_name || 'San Jose, CA') +
+                '&add=moralesplumbing026@gmail.com';
+
+            const ics = [
+                'BEGIN:VCALENDAR',
+                'VERSION:2.0',
+                'PRODID:-//Morales Plumbing//B2B Bid Desk//EN',
+                'BEGIN:VEVENT',
+                'UID:' + info.ticketId + '@morales-plumbing.com',
+                'DTSTART;TZID=America/Los_Angeles:' + startStr,
+                'DTEND;TZID=America/Los_Angeles:' + endStr,
+                'SUMMARY:' + title.replace(/[\r\n]/g, ' '),
+                'DESCRIPTION:' + details.replace(/\n/g, '\\n'),
+                'LOCATION:' + (info.project_name || 'San Jose, CA').replace(/[\r\n]/g, ' '),
+                'ORGANIZER;CN=Morales Plumbing Bid Desk:mailto:moralesplumbing026@gmail.com',
+                'END:VEVENT',
+                'END:VCALENDAR'
+            ].join('\r\n');
+
+            return { gCalUrl, ics };
+        }
+
+        function downloadCurrentICS() {
+            if (!lastIcsContent) return;
+            const blob = new Blob([lastIcsContent], { type: 'text/calendar;charset=utf-8' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = lastIcsFilename;
+            document.body.appendChild(a);
+            a.click();
+            a.remove();
+            URL.revokeObjectURL(url);
+        }
+
+        async function submitB2BForm(e) {
+            e.preventDefault();
+            const form = e.target;
+            const btn = document.getElementById('b2b-submit-btn');
+            const status = document.getElementById('b2b-form-status');
+            btn.disabled = true;
+            status.style.color = 'var(--cyan)';
+            status.textContent = 'Despachando ITB (Correo + Telegram + Calendario)...';
+
+            const now = new Date();
+            const ticketId = 'MP-ITB-' + now.toISOString().slice(0, 10).replace(/-/g, '') + '-' + String(Math.floor(1000 + Math.random() * 9000));
+            const fileNames = selectedPlanFiles.map(f => f.name + ' (' + (f.size / (1024 * 1024)).toFixed(2) + ' MB)').join(', ');
+
+            const info = {
+                ticketId,
+                company: document.getElementById('itb-company').value.trim(),
+                contact: document.getElementById('itb-contact').value.trim(),
+                phone: document.getElementById('itb-phone').value.trim(),
+                email: document.getElementById('itb-email').value.trim(),
+                project_name: document.getElementById('itb-project').value.trim(),
+                project_type: document.getElementById('itb-type').value,
+                slab_mode: document.getElementById('itb-slab').value,
+                plan_room: document.getElementById('itb-platform').value,
+                bid_due_date: document.getElementById('itb-due-date').value,
+                bid_due_time: document.getElementById('itb-due-time').value,
+                job_walk_date: document.getElementById('itb-walk-date').value,
+                plans_url: document.getElementById('itb-plans-url').value.trim(),
+                notes: document.getElementById('itb-notes').value.trim(),
+                fileNames
+            };
+
+            const cal = buildCalendarPayload(info);
+            lastIcsContent = cal.ics;
+            lastIcsFilename = ticketId + '.ics';
+
+            // Save local audit record
+            try {
+                const hist = JSON.parse(localStorage.getItem('morales_b2b_itbs') || '[]');
+                hist.unshift({ ...info, createdAt: now.toISOString() });
+                localStorage.setItem('morales_b2b_itbs', JSON.stringify(hist.slice(0, 20)));
+            } catch (ex) {}
+
+            // 1. EMAIL DISPATCH via FormSubmit (supports multipart attachments!)
+            let emailOk = false;
+            try {
+                const fd = new FormData();
+                fd.append('_subject', '[B2B ITB ' + ticketId + '] ' + info.company + ' - ' + info.project_name);
+                fd.append('_captcha', 'false');
+                fd.append('_template', 'table');
+                fd.append('Ticket_ITB', ticketId);
+                fd.append('General_Contractor', info.company);
+                fd.append('Contacto', info.contact);
+                fd.append('Telefono', info.phone);
+                fd.append('Email', info.email);
+                fd.append('Proyecto_Ciudad', info.project_name);
+                fd.append('Categoria_Obra', info.project_type);
+                fd.append('Modalidad_Losa', info.slab_mode);
+                fd.append('Plan_Room', info.plan_room);
+                fd.append('Bid_Due_Date', (info.bid_due_date || '') + ' ' + (info.bid_due_time || ''));
+                fd.append('Job_Walk_Date', info.job_walk_date || 'N/A');
+                fd.append('Enlace_Planos', info.plans_url || 'Carga directa');
+                fd.append('Archivos_Adjuntos', fileNames || 'Ninguno');
+                fd.append('Google_Calendar_Event', cal.gCalUrl);
+                fd.append('Notas_Alcance', info.notes);
+                selectedPlanFiles.forEach((file, idx) => {
+                    fd.append(idx === 0 ? 'attachment' : 'attachment_' + (idx + 1), file, file.name);
+                });
+
+                const emailResp = await fetch('https://formsubmit.co/ajax/1c4314e8039be584d69ec1110f1e96dc', {
+                    method: 'POST',
+                    headers: { 'Accept': 'application/json' },
+                    body: fd
+                });
+                emailOk = emailResp.ok;
+            } catch (err) {
+                emailOk = false;
+            }
+
+            // 2. TELEGRAM DISPATCH via Render Backend (same channel as main portal)
+            let tgOk = false;
+            try {
+                const fnBase = window.MORALES_FUNCTIONS_BASE_URL || 'https://orion-cloud-1.onrender.com';
+                const tgMsg =
+                    '[B2B ITB RECIBIDO] MORALES PLUMBING BID DESK\n\n' +
+                    'Ticket: ' + ticketId + '\n' +
+                    'GC/Empresa: ' + info.company + '\n' +
+                    'Contacto: ' + info.contact + ' | ' + info.phone + '\n' +
+                    'Email: ' + info.email + '\n' +
+                    'Proyecto: ' + info.project_name + '\n' +
+                    'Tipo: ' + info.project_type + ' | ' + info.slab_mode + '\n' +
+                    'Bid Due: ' + (info.bid_due_date || 'TBD') + ' ' + (info.bid_due_time || '') + '\n' +
+                    'Job Walk: ' + (info.job_walk_date || 'N/A') + '\n' +
+                    'Planos: ' + (info.plans_url || fileNames || 'Pendiente') + '\n' +
+                    'Calendar: ' + cal.gCalUrl;
+
+                const tgResp = await fetch(fnBase + '/dispatchTelegramNotification', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ text: tgMsg, eventType: 'b2b_itb' })
+                });
+                tgOk = tgResp.ok;
+            } catch (err) {
+                tgOk = false;
+            }
+
+            // 3. UPDATE 4-CHANNEL CONFIRMATION PANEL
+            const panel = document.getElementById('b2b-dispatch-panel');
+            document.getElementById('itb-ticket-label').textContent = ticketId;
+            document.getElementById('ch-email-status').innerHTML = emailOk
+                ? '<span class="ch-ok">Enviado a moralesplumbing026@gmail.com</span>'
+                : '<span class="ch-warn">Pendiente en local — usa botón Respaldo Correo</span>';
+            document.getElementById('ch-msg-status').innerHTML = tgOk
+                ? '<span class="ch-ok">Alerta enviada a Telegram Bid Desk</span>'
+                : '<span class="ch-warn">Telegram (Render CORS local) — usa WhatsApp 1-clic</span>';
+            document.getElementById('ch-files-status').innerHTML = selectedPlanFiles.length
+                ? '<span class="ch-ok">' + selectedPlanFiles.length + ' archivo(s): ' + fileNames.replace(/</g, '&lt;') + '</span>'
+                : (info.plans_url ? '<span class="ch-ok">Enlace Plan Room registrado</span>' : '<span class="ch-warn">Sin archivo adjunto (solo alcance texto)</span>');
+
+            document.getElementById('btn-gcal-link').href = cal.gCalUrl;
+            const waText = 'Hola Morales Plumbing Bid Desk, acabo de enviar el ITB ' + ticketId + ' para ' + info.project_name + ' (' + info.company + '). Bid Due: ' + (info.bid_due_date || 'TBD') + '. Planos: ' + (info.plans_url || fileNames || 'Enviados por correo');
+            document.getElementById('btn-wa-link').href = 'https://wa.me/16692342444?text=' + encodeURIComponent(waText);
+            document.getElementById('btn-mailto-link').href = 'mailto:moralesplumbing026@gmail.com?subject=' + encodeURIComponent('[B2B ITB ' + ticketId + '] ' + info.company + ' - ' + info.project_name) + '&body=' + encodeURIComponent(waText + '\n\nNotas: ' + info.notes);
+
+            panel.style.display = 'block';
+            panel.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            status.style.color = '#4ade80';
+            status.textContent = 'ITB ' + ticketId + ' procesado. Revisa el panel de confirmación abajo.';
+            btn.disabled = false;
+        }
+    </script>
+</body>
+</html>

@@ -30,12 +30,28 @@ const ALLOWED_ORIGINS = [
     'http://localhost:5000',
     'http://localhost:5500',
     'http://127.0.0.1:5500',
-    'http://localhost:8080'
+    'http://localhost:8080',
+    'http://127.0.0.1:8091'
 ];
+
+const ALLOWED_GEMINI_MODELS = new Set(['gemini-2.5-flash', 'gemini-2.0-flash']);
+
+// Per-IP in-memory sliding window rate limiter
+const _rateMap = new Map();
+function isRateLimited(req, bucket, maxReq, windowMs) {
+    const ip = (req.headers['x-forwarded-for'] || req.ip || 'unknown').split(',')[0].trim();
+    const key = bucket + ':' + ip;
+    const now = Date.now();
+    const hits = (_rateMap.get(key) || []).filter(ts => now - ts < windowMs);
+    if (hits.length >= maxReq) return true;
+    hits.push(now);
+    _rateMap.set(key, hits);
+    return false;
+}
 
 const corsHandler = cors({
     origin: (origin, callback) => {
-        if (!origin || ALLOWED_ORIGINS.includes(origin)) {
+        if (origin && ALLOWED_ORIGINS.includes(origin)) {
             callback(null, true);
         } else {
             callback(new Error('Origin not allowed by Morales Plumbing CORS policy'));
@@ -61,6 +77,9 @@ exports.dispatchTelegramNotification = onRequest(
         corsHandler(req, res, async () => {
             if (req.method !== 'POST') {
                 return res.status(405).json({ error: 'Method Not Allowed' });
+            }
+            if (isRateLimited(req, 'tg', 6, 60000)) {
+                return res.status(429).json({ error: 'Too many requests. Please try again later.' });
             }
 
             try {
@@ -118,6 +137,9 @@ exports.karlaChatProxy = onRequest(
             if (req.method !== 'POST') {
                 return res.status(405).json({ error: 'Method Not Allowed' });
             }
+            if (isRateLimited(req, 'tg', 6, 60000)) {
+                return res.status(429).json({ error: 'Too many requests. Please try again later.' });
+            }
 
             try {
                 const { messages, systemPrompt, model } = req.body || {};
@@ -130,7 +152,8 @@ exports.karlaChatProxy = onRequest(
                     return res.status(503).json({ error: 'GEMINI_API_KEY not configured' });
                 }
 
-                const targetModel = sanitizeText(model || 'gemini-2.5-flash', 64);
+                const requestedModel = sanitizeText(model || 'gemini-2.5-flash', 64);
+                const targetModel = ALLOWED_GEMINI_MODELS.has(requestedModel) ? requestedModel : 'gemini-2.5-flash';
                 const contents = messages.slice(-16).map(m => ({
                     role: m.role === 'user' ? 'user' : 'model',
                     parts: [{ text: sanitizeText(m.content, 2000) }]
@@ -185,6 +208,9 @@ exports.karlaTtsProxy = onRequest(
         corsHandler(req, res, async () => {
             if (req.method !== 'POST') {
                 return res.status(405).json({ error: 'Method Not Allowed' });
+            }
+            if (isRateLimited(req, 'tg', 6, 60000)) {
+                return res.status(429).json({ error: 'Too many requests. Please try again later.' });
             }
 
             try {
@@ -253,6 +279,9 @@ exports.createCheckoutSession = onRequest(
         corsHandler(req, res, async () => {
             if (req.method !== 'POST') {
                 return res.status(405).json({ error: 'Method Not Allowed' });
+            }
+            if (isRateLimited(req, 'tg', 6, 60000)) {
+                return res.status(429).json({ error: 'Too many requests. Please try again later.' });
             }
 
             try {
@@ -413,12 +442,21 @@ exports.createBillingPortalSession = onRequest(
             if (req.method !== 'POST') {
                 return res.status(405).json({ error: 'Method Not Allowed' });
             }
+            if (isRateLimited(req, 'tg', 6, 60000)) {
+                return res.status(429).json({ error: 'Too many requests. Please try again later.' });
+            }
 
             try {
-                const { uid, returnUrl } = req.body || {};
-                const cleanUid = sanitizeText(uid || '', 128);
+                const authHeader = req.headers.authorization || '';
+                if (!authHeader.startsWith('Bearer ')) {
+                    return res.status(401).json({ error: 'Authentication required (Bearer ID token)' });
+                }
+                const idToken = authHeader.slice(7).trim();
+                const decoded = await admin.auth().verifyIdToken(idToken);
+                const cleanUid = sanitizeText(decoded.uid || '', 128);
+                const { returnUrl } = req.body || {};
                 if (!cleanUid) {
-                    return res.status(400).json({ error: 'User UID is required' });
+                    return res.status(401).json({ error: 'Invalid authenticated UID' });
                 }
 
                 const doc = await admin.firestore().collection('user_profiles').doc(cleanUid).get();

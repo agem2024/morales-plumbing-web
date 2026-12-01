@@ -6909,3 +6909,17 @@ body.cookie-banner-open #joe-container {
         width: 100% !important;
     }
 }
+
+
+/* Audit Phase 2 Mobile Polish */
+@media (max-width: 768px) {
+    .brand-name { font-size: 0.92rem !important; white-space: nowrap; }
+    .brand-tag { font-size: 0.65rem !important; }
+    .floating-copyright, .copyright-bar, .fixed-copyright {
+        position: static !important;
+        width: auto !important;
+        max-width: 100% !important;
+        margin: 12px auto !important;
+        transform: none !important;
+    }
+}

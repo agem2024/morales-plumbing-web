@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Dictamen Técnico Forense | Morales Plumbing</title>
-    <link href="https://fonts.googleapis.com/css2family=Roboto:wght@300;400;500;700&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
     <style>
         :root { --primary: #d9480f; --text: #000000; --bg-body: #e5e7eb; --page: #ffffff; --border: #cccccc; --insurance-color: #2563eb; --city-color: #059669; }
         body { background-color: var(--bg-body); color: var(--text); font-family: 'Roboto', árial, sans-serif; margin: 0; padding: 2rem 0; font-size: 10pt; }
@@ -64,7 +64,7 @@
                 if (cb && cb !== 'none') document.documentElement.dataset.colorblind = cb;
                 var fs = localStorage.getItem('morales_a11y_fontsize');
                 if (fs && fs !== 'normal') document.documentElement.dataset.fontSize = fs;
-                var lang = localStorage.getItem('morales_language') || localStorage.getItem('mp_language') || 'es';
+                var lang = localStorage.getItem('morales_lang') || localStorage.getItem('morales_language') || localStorage.getItem('mp_language') || 'es';
                 if (typeof setLanguage === 'function') setLanguage(lang);
                 else if (typeof switchLang === 'function') switchLang(lang);
             } catch(e) {}

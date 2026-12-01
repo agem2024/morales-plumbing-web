@@ -396,7 +396,7 @@ const translations = {
         "comic_step_2": "Isolation of the affected zone.",
         "comic_step_3": "Installation of certified components.",
         "comic_step_4": "Flow test and restoration.",
-        "svc_1_good_desc": "[EN] Resolución mediante un Diagnóstico visual y acústico básico. Se emplea un parche estándar y equipo manual para fugas accesibles. Ideal para reparaciones rápidías de bajo impacto.",
+        "svc_1_good_desc": "[EN] Resolución mediante un Diagnóstico visual y acústico básico. Se emplea un parche estándar y equipo manual para fugas accesibles. Ideal para reparaciones rápidas de bajo impacto.",
         "svc_1_better_desc": "[EN] Integración de termografía (FLIR) y prueba de caída de presión. Reparación mediante recubrimiento epóxico, lo cual garantiza una mayor longevidad sin reemplazar la línea completa.",
         "svc_1_best_desc": "[EN] Mapeo estructural completo y aislamiento sectorizado. Reparación definitiva utilizando un segmento de repipe en Cobre Tipo L con tecnología de prensado ProPress. Esta es la solución de grado comercial que garantiza integridad a largo plazo.",
         "svc_2_good_desc": "[EN] Reemplazo utilizando tubería PEX-B con conectores tipo Crimp. Incluye prueba de presión a 100 PSI. Es una solución confiable y econmica para restablecer la funcionalidad del sistema.",
@@ -405,7 +405,7 @@ const translations = {
         "svc_3_good_desc": "[EN] Instalación de ablandador de agua a base de sal estándar de 32,000 granos. Protege las tuberías y remueve la dureza básica del agua municipal.",
         "svc_3_better_desc": "[EN] Sistema Fleck 5600SXT Metered. Válvula digital bajo demanda que ahorra sal y agua en la regeneracin. Mayor eficiencia y menor mantenimiento.",
         "svc_3_best_desc": "[EN] Halo 5 Whole House System. Sistema sin sal que no requiere mantenimiento, filtra cloro, metales pesados e incluye un módulo de esterilizacin UV para protección bacteriolgica total.",
-        "svc_4_good_desc": "[EN] Instalación de válvula de bola de latn manual de 1/4 de vuelta de grado comercial para aislamiento rápidías principal.",
+        "svc_4_good_desc": "[EN] Instalación de válvula de bola de latn manual de 1/4 de vuelta de grado comercial para aislamiento rápidas principal.",
         "svc_4_better_desc": "[EN] Moen Flo Smart Valve. Monitoreo diario, detección de microfugas y cierre automático desde su smartphone.",
         "svc_4_best_desc": "[EN] Phyn Plus Smart Water Assistant con sensores ultrasónicos. Monitoreo sin partes mviles, mxima precisión de flujo e integración total con sistemas Smart Home.",
         "svc_5_good_desc": "[EN] Inspección de cámara básica hasta 50 pies. Identificacin de bloqueos y entrega de video en memoria USB.",
@@ -435,7 +435,7 @@ const translations = {
         "svc_13_good_desc": "[EN] Instalación de accesorios estándar nivel residencial (Delta/Moen). Incluye nuevas líneas de suministro trenzadas de acero inoxidable y sellos nuevos.",
         "svc_13_better_desc": "[EN] Instalación de herrajes de gama media-alta (Moen Align, Grohe) con acabados resistentes a manchas. Sellado con silicona comercial anti-moho.",
         "svc_13_best_desc": "[EN] Instalación e integración de grifería inteligente (Kohler Artifacts Smart Touch / Voice Control). Calibración de temperatura preestablecida y cableado del módulo sensor.",
-        "svc_14_good_desc": "[EN] Test rápidías in-situ. Medición de TDS (Sólidos Disueltos Totales), prueba de dureza por gotas químicas y nivel de cloro libre.",
+        "svc_14_good_desc": "[EN] Test rápidas in-situ. Medición de TDS (Sólidos Disueltos Totales), prueba de dureza por gotas químicas y nivel de cloro libre.",
         "svc_14_better_desc": "[EN] Envío de muestra a laboratorio certificado para un panel de 16 puntos (metales pesados, plomo, nitratos, VOCs). Reporte completo en 5 días hbiles.",
         "svc_14_best_desc": "[EN] Test in-situ más instalación permanente de un medidor TDS digital en línea en el fregadero de su cocina. Monitoreo en tiempo real de la pureza de su agua.",
         "svc_15_good_desc": "[EN] Desazolve pesado utilizando barrena eléctrica seccional (cable auger) de 7/8. Ideal para taponamientos duros de papel o races finas.",
@@ -1037,7 +1037,7 @@ const translations = {
         "tab_schedule": " Book Appointment",
         "tab_pqr": " File PQR",
         "tab_profile": " My Profile / Memory",
-        "tab_policies": "? Policies",
+        "tab_policies": "Policies",
         "dash_welcome": "Welcome to Your Ecosystem",
         "dash_intro": "Here you can see the status of your active appointments, reports and requests.",
         "dash_active_appointments": " Scheduled Appointments",
@@ -1094,7 +1094,7 @@ const translations = {
         "maint_premium": "Premium Affiliate Benefit: 2 Free Annual Preventative Inspections (SeeSnake drain camera diagnostic, full water chemistry panel, PRV calibration, or thermal leak scan). Schedule via PQR or speak with Karla AI to book.",
         "clear_local_label": "Do you want to reset all local settings?",
         "eng_tech_details": "technical Details",
-        "eng_btn_details": "View Details ?",
+        "eng_btn_details": "View Details &rarr;",
         "eng_back": " Back to Central Services",
         "eng_termo_title": "Thermography Diagnostics",
         "eng_termo_code": "ENG-CENT-001",
@@ -1115,7 +1115,7 @@ const translations = {
         "eng_eco_tech2_title": "Sustainable Materials",
         "eng_eco_tech2_desc": "Exclusive use of recyclable pipes or those with low carbon impact certifications, ensuring your project has a zero environmental impact.",
         "eng_eco_tech3_title": "Savings Certification",
-        "eng_eco_tech3_desc": "We deliver Return on Investment (ROI) calculations and guíaranteed water savings (up to 40% monthly), suitable for applying to state rebates.",
+        "eng_eco_tech3_desc": "We deliver Return on Investment (ROI) calculations and guaranteed water savings (up to 40% monthly), suitable for applying to state rebates.",
         "eng_diseno_title": "Hydraulic Infrastructure Design",
         "eng_diseno_code": "ENG-CENT-003",
         "eng_diseno_p1": "Morales Plumbing's Hydraulic Infrastructure Design is an advanced technical plumbing service that guíarantees viability, efficiency, and scalability.",
@@ -1125,7 +1125,7 @@ const translations = {
         "eng_diseno_tech2_title": "Flow and Pressure Simulation",
         "eng_diseno_tech2_desc": "Virtual stress tests on the digital model to ensure balanced supply even during peak demand.",
         "eng_diseno_tech3_title": "Code Compliance (UPC/CPC)",
-        "eng_diseno_tech3_desc": "Guíaranteed approval in city inspections thanks to strict adherence to Uniform and California Plumbing Codes.",
+        "eng_diseno_tech3_desc": "Guaranteed approval in city inspections thanks to strict adherence to Uniform and California Plumbing Codes.",
         "eng_cobre_title": "Elite Copper Renovations",
         "eng_cobre_code": "ENG-CENT-004",
         "eng_cobre_p1": "Elite Copper Renovations represent the gold standard in hydraulic infrastructure. We replace obsolete plumbing systems with high-purity Type L and Type K copper pipes.",
@@ -1177,7 +1177,7 @@ const translations = {
         "svc_5_better": "<strong>BETTER $325 - $500</strong><br>Deep SeeSnake with sonar tracking. Exact surface location.",
         "svc_5_best": "<strong>BEST $400 - $600</strong><br>HD inspection and digital modeling. Full system mapping and CIPP report.",
         "svc_6_title": "Main Sewer Replacement",
-        "svc_6_p1": "A collapsed main sewer is one of the most disruptive failures. We offer guíaranteed replacements for decades.",
+        "svc_6_p1": "A collapsed main sewer is one of the most disruptive failures. We offer guaranteed replacements for decades.",
         "svc_6_p2": "Underground drain-waste-vent (DWV) piping, hot and cold water distribution rough-in, and final fixture trim adhering to current California Plumbing Code (CPC) with hydrostatic head testing.",
         "svc_6_good": "<strong>GOOD $5,500 - $8,000</strong><br>Traditional excavation, SDR-35 PVC. Proven gravity flow solution.",
         "svc_6_better": "<strong>BETTER $7,150 - $9,700</strong><br>ABS Schedule 40. Superior solid core, gravel bed, two-way cleanouts.",
@@ -1350,8 +1350,8 @@ const translations = {
         "pb_hero_updated": "Updated: December 2024",
         "pb_hero_details": "15 Professional Plumbing Services · San Jose, CA",
         "pb_hero_rates": "Lead: $185/hr | Helper: $95/hr | Markup: 30%",
-        "pb_hero_compliance": "technical plumbing Standard: ORION Tech | Quality Guíaranteed",
-        "pb_hero_powered": "Developed by NeKon AI aGent Consulting | ORION System",
+        "pb_hero_compliance": "technical plumbing Standard: ORION Tech | Quality Guaranteed",
+        "pb_hero_powered": "Morales Plumbing | ORION System",
         "pb_method_title": "Calculation Methodology",
         "pb_tiers_title": "Good / Better / Best System",
         "pb_upsells_title": "Upsells System",
@@ -1373,7 +1373,7 @@ const translations = {
         "coming_soon_badge": "COMING SOON",
         "footer_e2ee": "Secure & Privacy-First",
         "footer_cyber": "AI-Powered Platform",
-        "footer_rights_long": " 2026 Morales Plumbing. All rights reserved. Content, videos, generated images, and ORION / Karla AI technology are the exclusive intellectual property of Morales Plumbing and NeKon AI aGent Consulting.",
+        "footer_rights_long": " 2026 Morales Plumbing. All rights reserved. Content, videos, generated images, and ORION / Karla AI technology are the exclusive intellectual property of Morales Plumbing.",
         "footer_rights_branded": "MORALES PLUMBING All Rights Reserved Registered Trademark",
         "nav_framework": "Strategic Framework",
         "footer_rights": " 2026 Morales Plumbing. All rights reserved.",
@@ -1393,7 +1393,7 @@ const translations = {
         "pb_warranty_p2": "Manufacturer warranties apply to all industrial materials used, with Morales Plumbing serving as the primary technical point of contact for all warranty-related inquiries and system audits.",
         "pb_warranty_note": "*IoT Monitoring:* Refers to the use of smart technology (Wi-Fi water shutoff valves, leak sensors, smart heaters) that send data and alerts to the cloud for rapid preventive diagnostics.",
         "pb_prose_p1": "The ORION Price Book v6.0 PRO is the operational core of Morales Plumbing, designed to provide absolute transparency in cost technical plumbing. This catalog, updated to December 2024 for the California Bay Area, has been developed under the rigorous guidelines of the California Contractors State License Board (CSLB) and the Uniform Plumbing Code (UPC), ensuring that every technical intervention is backed by industrial safety and environmental sustainability standards.",
-        "pb_prose_p2": "This document's structure prioritizes clarity for the client, eliminating complex on-site calculations and ensuring that every quote reflects the use of industrial-grade materials and precision methodologies audited by high-efficiency protocols. At Morales Plumbing, we don't just fix pipes; we technician sustainable hydraulic systems for the next generation.",
+        "pb_prose_p2": "This document's structure prioritizes clarity for the client, eliminating complex on-site calculations and ensuring that every quote reflects the use of industrial-grade materials and precision methodologies audited by high-efficiency protocols. At Morales Plumbing, we don't just fix pipes; we engineer sustainable hydraulic systems for the next generation.",
         "pb_prose_p3": "Our approach integrates AI-driven estimation with over 21 years of field experience, allowing for a 99% accuracy rate in resource allocation and timeline projection. By choosing ORION, you are choosing a strategic infrastructure partner committed to the highest levels of technical excellence and integrity.",
         "aq_title": "ORION AQUA GUARD v1.0",
         "aq_desc": "Advanced monitoring and management of high-precision water treatment systems. Real-time pH, hardness, and filtration analytics.",
@@ -1447,7 +1447,7 @@ const translations = {
         "sec1_title": "Sustainable Plumbing systems & Sustainability",
         "sec1_legal_p1": "All content on this platform, including but not limited to corporate videos, generated 3D images, source code, and the ORION Price Book v6.0 PRO database structure, is strictly protected by intellectual property and copyright laws of the United States and the State of California.",
         "sec1_legal_li1": "Morales Plumbing retains exclusive rights to its trademark, technical plumbing methodologies, customer base, and technical services portfolio.",
-        "sec1_legal_li2": "NeKon AI aGent Consulting retains co-authorship and rights to the AI infrastructure ('Karla AI'), neural network models, computer vision diagnostic systems, and underlying ORION system automation technology.",
+        "sec1_legal_li2": "Morales Plumbing retains co-authorship and rights to the AI infrastructure ('Karla AI'), neural network models, computer vision diagnostic systems, and underlying ORION system automation technology.",
         "sec1_legal_p2": "Unauthorized reproduction, copying, scraping, distribution, or commercial use of any multimedia material hosted in this digital ecosystem is strictly prohibited.",
         "sec2_legal_title": "2. Cybersecurity and Data Privacy",
         "sec2_legal_p1": "Ensuring the security of our commercial (B2B) and residential (B2C) clients is an absolute priority. All our systems operate under strict industrial-grade security protocols:",
@@ -1546,7 +1546,7 @@ const translations = {
         "eco_title": "Eco-Sustainable technical plumbing",
         "pb_promotions_p1": "Access exclusive incentives for high-volume projects and seasonal infrastructure optimizations.",
         "pb_warranties_p1": "Full transparency on labor and material warranties, backed by CSLB C-36 certification.",
-        "service_copper_detail": "CONTENT: Full copper piping systems (Types L, M, K) for residential and commercial infrastructure. PURPOSE: Guíaranteed structural integrity and flow efficiency. USAGE: Renovations, expansions, new construction, and repairs. POTENTIAL: Life-cycle of 50+ years with zero microplastic leaching. ROI: Incáreases property value by 15% compared to PEX; 30% lower maintenance costs. COMPETITION: Specialized brazing and environmental protocols. PLUS: Integrated Sustainable Plumbing systems with Lean Construction protocols. COPYRIGHT: 2026 Morales Plumbing. All Rights Reserved.",
+        "service_copper_detail": "CONTENT: Full copper piping systems (Types L, M, K) for residential and commercial infrastructure. PURPOSE: Guaranteed structural integrity and flow efficiency. USAGE: Renovations, expansions, new construction, and repairs. POTENTIAL: Life-cycle of 50+ years with zero microplastic leaching. ROI: Incáreases property value by 15% compared to PEX; 30% lower maintenance costs. COMPETITION: Specialized brazing and environmental protocols. PLUS: Integrated Sustainable Plumbing systems with Lean Construction protocols. COPYRIGHT: 2026 Morales Plumbing. All Rights Reserved.",
         "service_expansion_detail": "CONTENT: Modular hydraulic expansion blocks. PURPOSE: Seamless integration of new fixtures without pressure loss. USAGE: Commercial additions and residential expansions. POTENTIAL: Infinite scalability. ROI: Scalable infrastructure. PLUS: Lean process integration. COPYRIGHT: 2026 Morales Plumbing. All Rights Reserved.",
         "service_construction_detail": "CONTENT: CAD Blueprints, rough-in, and finish plumbing. PURPOSE: Build-to-code excellence (UPC/CPC). ROI: 20% lower insurance premiums. PLUS: Int'l Environmental Protocols. COPYRIGHT: 2026 Morales Plumbing. All Rights Reserved.",
         "service_repair_detail": "CONTENT: Precision leak repair and component replacement. PURPOSE: Infrastructure recovery. USAGE: Emergency and scheduled maintenance. POTENTIAL: Early detection of failures. ROI: Prevents structural damage and water waste. COPYRIGHT: 2026 Morales Plumbing. All Rights Reserved.",
@@ -1951,7 +1951,7 @@ const translations = {
         "diy_disposal_title": "Triturador Atascado",
         "diy_disposal_desc": "Aprende a destrabar tu triturador de basura con una llave Allen en menos de 2 minutos.",
         "diy_heater_title": "Reinicio Calentador",
-        "diy_heater_desc": "Sin agua caliente? Guía paso a paso para revisar el piloto y reiniciar el switch trmico.",
+        "diy_heater_desc": "Sin agua caliente? Guía paso a paso para revisar el piloto y reiniciar el switch térmico.",
         "diy_toilet_title": "Fuga de Inodoro",
         "diy_toilet_desc": "Deja de desperdiciar agua. Identifica un flapper daado o ajusta el flotador al instante.",
         "diy_sink_title": "Destapar Trampa P",
@@ -1963,7 +1963,7 @@ const translations = {
         "diy_faucet_title": "Reparar Llave que Gotea",
         "diy_faucet_desc": "Detn el molesto goteo reemplazando el cartucho interno de la llave.",
         "diy_gfi_title": "Reinicio de Enchufe GFI",
-        "diy_gfi_desc": "Sin energía en el triturador? Prueba este rápidías reinicio eléctrico.",
+        "diy_gfi_desc": "Sin energía en el triturador? Prueba este rápidas reinicio eléctrico.",
         "diy_smell_title": "Eliminar Mal Olor",
         "diy_smell_desc": "Elimina los olores a alcantarilla llenando de agua las trampas secas.",
         "diy_tankless_flush_title": "Purga de Calentador",
@@ -1985,7 +1985,7 @@ const translations = {
         "service_valves_title": "Válvulas y Cartuchos",
         "service_valves_desc": "Cambio de válvulas para duchas, tinas y lavabos.",
         "service_inspect_title": "Inspecciones",
-        "service_inspect_desc": "Asesora para viviendías nuevas, usadas y ampliaciones.",
+        "service_inspect_desc": "Asesora para viviendas nuevas, usadas y ampliaciones.",
         "service_training_title": "Capacitaciones",
         "service_training_desc": "Formación de personal para empresas asociadas.",
         "service_b2b_title": "Trabajos Especializados B2B",
@@ -2007,9 +2007,9 @@ const translations = {
         "eng_valves_li2": "Retrofits de Bronce Comercial: Reemplazo de cartuchos plsticos econmicos por bronce slido.",
         "eng_valves_li3": "Calibración Anti-Quemaduras CPC: Ajuste exacto del Límite de temperatura para seguridad familiar.",
         "eng_inspect_comic_title": "Metodología: Diagnóstico de Alta Tecnología",
-        "eng_inspect_title": "Consultoría e Inspección de Viviendías",
-        "eng_inspect_desc": "Inspecciones expertas de plomería para viviendías nuevas y usadas.",
-        "eng_inspect_p1": "El mercado inmobiliario en el área de la Bahía se mueve rápidías. Muchas casas de 1950-1970 en el Condado de Santa Clara an dependen de alcantarillados de hierro fundido a punto de fallar. Nuestras inspecciones robticas con fibra óptica revelan intrusiones de races y colapsos estructurales antes del cierre del escrow.",
+        "eng_inspect_title": "Consultoría e Inspección de Viviendas",
+        "eng_inspect_desc": "Inspecciones expertas de plomería para viviendas nuevas y usadas.",
+        "eng_inspect_p1": "El mercado inmobiliario en el área de la Bahía se mueve rápidas. Muchas casas de 1950-1970 en el Condado de Santa Clara an dependen de alcantarillados de hierro fundido a punto de fallar. Nuestras inspecciones robticas con fibra óptica revelan intrusiones de races y colapsos estructurales antes del cierre del escrow.",
         "eng_inspect_p2": "Planea un ADU (Accesory Dwelling Unit) o una remodelación mayor? Proveemos consultoría BIM 3D, cálculos de capacidad del alcantarillado lateral y revisiones de planos para garantizar que su proyecto pase las inspecciones municipales a la primera.",
         "eng_inspect_li1": "Auditorías de Alcantarillado con Fibra óptica: Proteja su inversión inmobiliaria.",
         "eng_inspect_li2": "Cálculos de Capacidad para ADUs: Asegurando que su línea principal soporte la nueva carga.",
@@ -2140,7 +2140,7 @@ const translations = {
         "comic_step_2": "Aislamiento de la zona afectada.",
         "comic_step_3": "Instalación de componentes certificados.",
         "comic_step_4": "Prueba de flujo y restauracin.",
-        "svc_1_good_desc": "Resolución mediante un Diagnóstico visual y acústico básico. Se emplea un parche estándar y equipo manual para fugas accesibles. Ideal para reparaciones rápidías de bajo impacto.",
+        "svc_1_good_desc": "Resolución mediante un Diagnóstico visual y acústico básico. Se emplea un parche estándar y equipo manual para fugas accesibles. Ideal para reparaciones rápidas de bajo impacto.",
         "svc_1_better_desc": "Integración de termografía (FLIR) y prueba de caída de presión. Reparación mediante recubrimiento epóxico, lo cual garantiza una mayor longevidad sin reemplazar la línea completa.",
         "svc_1_best_desc": "Mapeo estructural completo y aislamiento sectorizado. Reparación definitiva utilizando un segmento de repipe en Cobre Tipo L con tecnología de prensado ProPress. Esta es la solución de grado comercial que garantiza integridad a largo plazo.",
         "svc_2_good_desc": "Reemplazo utilizando tubería PEX-B con conectores tipo Crimp. Incluye prueba de presión a 100 PSI. Es una solución confiable y econmica para restablecer la funcionalidad del sistema.",
@@ -2149,7 +2149,7 @@ const translations = {
         "svc_3_good_desc": "Instalación de ablandador de agua a base de sal estándar de 32,000 granos. Protege las tuberías y remueve la dureza básica del agua municipal.",
         "svc_3_better_desc": "Sistema Fleck 5600SXT Metered. Válvula digital bajo demanda que ahorra sal y agua en la regeneracin. Mayor eficiencia y menor mantenimiento.",
         "svc_3_best_desc": "Halo 5 Whole House System. Sistema sin sal que no requiere mantenimiento, filtra cloro, metales pesados e incluye un módulo de esterilizacin UV para protección bacteriolgica total.",
-        "svc_4_good_desc": "Instalación de válvula de bola de latn manual de 1/4 de vuelta de grado comercial para aislamiento rápidías principal.",
+        "svc_4_good_desc": "Instalación de válvula de bola de latn manual de 1/4 de vuelta de grado comercial para aislamiento rápidas principal.",
         "svc_4_better_desc": "Moen Flo Smart Valve. Monitoreo diario, detección de microfugas y cierre automático desde su smartphone.",
         "svc_4_best_desc": "Phyn Plus Smart Water Assistant con sensores ultrasónicos. Monitoreo sin partes mviles, mxima precisión de flujo e integración total con sistemas Smart Home.",
         "svc_5_good_desc": "Inspección de cámara básica hasta 50 pies. Identificacin de bloqueos y entrega de video en memoria USB.",
@@ -2179,7 +2179,7 @@ const translations = {
         "svc_13_good_desc": "Instalación de accesorios estándar nivel residencial (Delta/Moen). Incluye nuevas líneas de suministro trenzadas de acero inoxidable y sellos nuevos.",
         "svc_13_better_desc": "Instalación de herrajes de gama media-alta (Moen Align, Grohe) con acabados resistentes a manchas. Sellado con silicona comercial anti-moho.",
         "svc_13_best_desc": "Instalación e integración de grifería inteligente (Kohler Artifacts Smart Touch / Voice Control). Calibración de temperatura preestablecida y cableado del módulo sensor.",
-        "svc_14_good_desc": "Test rápidías in-situ. Medición de TDS (Sólidos Disueltos Totales), prueba de dureza por gotas químicas y nivel de cloro libre.",
+        "svc_14_good_desc": "Test rápidas in-situ. Medición de TDS (Sólidos Disueltos Totales), prueba de dureza por gotas químicas y nivel de cloro libre.",
         "svc_14_better_desc": "Envío de muestra a laboratorio certificado para un panel de 16 puntos (metales pesados, plomo, nitratos, VOCs). Reporte completo en 5 días hbiles.",
         "svc_14_best_desc": "Test in-situ más instalación permanente de un medidor TDS digital en línea en el fregadero de su cocina. Monitoreo en tiempo real de la pureza de su agua.",
         "svc_15_good_desc": "Desazolve pesado utilizando barrena eléctrica seccional (cable auger) de 7/8. Ideal para taponamientos duros de papel o races finas.",
@@ -2573,7 +2573,7 @@ const translations = {
         "faq100_q_8": "Cmo mejoro la presión del agua en la ducha?",
         "faq100_a_8": "Limpiando el cabezal de la ducha en vinagre para remover sarro o revisando la válvula reductora.",
         "faq100_q_9": "Un calentador de agua defectuoso puede reducir la presión?",
-        "faq100_a_9": "S, la acumulacin de sedimentos o válvulas corrodías pueden restringir el flujo de agua caliente.",
+        "faq100_a_9": "S, la acumulacin de sedimentos o válvulas corroídas pueden restringir el flujo de agua caliente.",
         "faq100_q_10": "Cada cunto debo revisar la presión de agua de mi casa?",
         "faq100_a_10": "Se recomienda revisarla al menos una vez al año o si notas cambios en el flujo.",
         "faq100_q_11": "Cunto tiempo dura un calentador de agua tradicional?",
@@ -2590,7 +2590,7 @@ const translations = {
         "faq100_a_16": "Se recomienda configurarlo a 120F (49C) para prevenir quemaduras y ahorrar energía.",
         "faq100_q_17": "Es necesario drenar el calentador de agua caída año?",
         "faq100_a_17": "S, drenar el tanque anualmente elimina sedimentos y prolonga la vida del equipo.",
-        "faq100_q_18": "Por qu me quedo sin agua caliente tan rápidías?",
+        "faq100_q_18": "Por qu me quedo sin agua caliente tan rápidas?",
         "faq100_a_18": "Podra ser un tubo de inmersión roto, exceso de sedimentos o elementos defectuosos.",
         "faq100_q_19": "Qumantenimiento requiere un calentador tankless?",
         "faq100_a_19": "Requiere descalcificación anual con vinagre blanco para limpiar los intercambiadores de calor.",
@@ -2599,7 +2599,7 @@ const translations = {
         "faq100_q_21": "Cmo puedo saber si tengo una fuga oculta de agua?",
         "faq100_a_21": "Si la factura aumenta, escuchas agua correr o el medidor gira cuando todo estcerrado.",
         "faq100_q_22": "Quson las tuberías de PEX?",
-        "faq100_a_22": "Es plstico flexible resistente a congelacin, econmico y rápidías de instalar.",
+        "faq100_a_22": "Es plstico flexible resistente a congelacin, econmico y rápidas de instalar.",
         "faq100_q_23": "Es mejor el cobre o el PEX?",
         "faq100_a_23": "El cobre dura 50+ años y es antimicrobiano. PEX es flexible y econmico. Ambos son excelentes opciones.",
         "faq100_q_24": "Qucausa fugas de agujero de alfiler en el cobre?",
@@ -2621,7 +2621,7 @@ const translations = {
         "faq100_q_32": "Qucausa races en la alcantarilla?",
         "faq100_a_32": "Las races penetran tuberías viejas por pequeas grietas buscando agua y nutrientes.",
         "faq100_q_33": "Cmo prevenir obstrucciones en el drenaje?",
-        "faq100_a_33": "No verter grasa ni toallitas hmedías, y usar coladores para el cabello.",
+        "faq100_a_33": "No verter grasa ni toallitas húmedas, y usar coladores para el cabello.",
         "faq100_q_34": "Es seguro usar químicos limpia-drenajes?",
         "faq100_a_34": "No, generan calor intenso que corroe y daa tuberías plsticas y de metal viejo.",
         "faq100_q_35": "Ques una inspección con cámara?",
@@ -2641,7 +2641,7 @@ const translations = {
         "faq100_q_42": "Cunta agua se desperdicia por un inodoro con fuga?",
         "faq100_a_42": "Puede desperdiciar hasta 200 galones diarios, incrementando dramticamente la factura.",
         "faq100_q_43": "Por qu el inodoro se tapa tan a menudo?",
-        "faq100_a_43": "Por inodoros antiguos de bajo flujo, o arrojar toallitas hmedías y exceso de papel.",
+        "faq100_a_43": "Por inodoros antiguos de bajo flujo, o arrojar toallitas húmedas y exceso de papel.",
         "faq100_q_44": "Las toallitas 'flushable' tapan inodoros?",
         "faq100_a_44": "S, no se desintegran como el papel y causan bloqueos graves en el sistema.",
         "faq100_q_45": "Humedad alrededor de la base del inodoro?",
@@ -2721,14 +2721,14 @@ const translations = {
         "faq100_q_82": "Quhacer si se rompe una tubería?",
         "faq100_a_82": "1. Cierra la válvula principal. 2. Corta electricidad cercana. 3. Llama al plomero.",
         "faq100_q_83": "Hueles a gas?",
-        "faq100_a_83": "Evacua, no enciendías luces ni celulares y llama a PG&E o emergencias (911).",
+        "faq100_a_83": "Evacua, no enciendas luces ni celulares y llama a PG&E o emergencias (911).",
         "faq100_q_84": "Agua se devuelve por ducha al usar lavadora?",
         "faq100_a_84": "Obstrucción total en la línea principal de alcantarillado. Urge un hydro-jetting.",
         "faq100_q_85": "Quhacer si el calentador se inunda?",
         "faq100_a_85": "Cierra válvula de agua fra del tanque y corta suministro de gas o electricidad del equipo.",
         "faq100_q_86": "El seguro cubre rotura de tuberías?",
         "faq100_a_86": "Suele cubrir daños imprevistos por agua a la estructura, pero no la reparación de la tubería misma.",
-        "faq100_q_87": "Cmo mitigar daño por agua rápidías?",
+        "faq100_q_87": "Cmo mitigar daño por agua rápidas?",
         "faq100_a_87": "Usa toallas, abre ventanas, enciende ventiladores y mueve muebles de madera y equipos electrúúnicos.",
         "faq100_q_88": "Masilla epóxica funciona?",
         "faq100_a_88": "S, pero solo como parche temporal. La vibracin o presión eventualmente la romperde nuevo.",
@@ -2781,7 +2781,7 @@ const translations = {
         "tab_schedule": " Agendar Cita",
         "tab_pqr": " Registrar PQR",
         "tab_profile": " Mi Perfil / Memoria",
-        "tab_policies": "? Polticas",
+        "tab_policies": "Políticas",
         "dash_welcome": "Bienvenido a tu Ecosistema",
         "dash_intro": "Aqupuedes ver el estado de tus citas, reportes y requerimientos activos.",
         "dash_active_appointments": " Citas Programadas",
@@ -2838,7 +2838,7 @@ const translations = {
         "maint_premium": "Beneficio Premium: 2 Inspecciones Preventivas Anuales Gratuitas (Diagnóstico SeeSnake, análisis químico del agua, calibración de PRV o termografía). Agende a través de PQR o hable con Karla AI para programar.",
         "clear_local_label": "Deseas restablecer toda la configuracin local?",
         "eng_tech_details": "Detalles Técúúnicos",
-        "eng_btn_details": "Ver Detalles ?",
+        "eng_btn_details": "Ver Detalles &rarr;",
         "eng_back": " Volver a Servicios Centrales",
         "eng_termo_title": "Diagnóstico por Termografía",
         "eng_termo_code": "ENG-CENT-001",
@@ -2939,7 +2939,7 @@ const translations = {
         "svc_8_better": "<strong>Nivel BETTER $624 - $950</strong><br>Wilkins 600XL con manometro integrado.",
         "svc_8_best": "<strong>Nivel BEST $768 - $1,200</strong><br>Watts LFN45B con filtro en linea y tanque de expansion termica.",
         "svc_9_title": "Emergency Triage",
-        "svc_9_p1": "Una tuberia rota a las 3 AM: caída segundo cuenta. Llegamos rápidías, estabilizamos la fuga, mitigamos el dano.",
+        "svc_9_p1": "Una tuberia rota a las 3 AM: caída segundo cuenta. Llegamos rápidas, estabilizamos la fuga, mitigamos el dano.",
         "svc_9_p2": "Inspección endoscópica de líneas sanitarias con cámaras a color autonivelantes y transmisor de sonda de 512 Hz para localizar profundidad y trayectoria exacta desde la superficie.",
         "svc_9_good": "<strong>Nivel GOOD $380 - $600</strong><br>Cierre principal + tapones SharkBite temporales.",
         "svc_9_better": "<strong>Nivel BETTER $494 - $750</strong><br>Aislamiento sectorial con valvulas ProPress permanentes.",
@@ -2971,7 +2971,7 @@ const translations = {
         "svc_14_title": "Water Chemistry Panel",
         "svc_14_p1": "Su agua puede verse clara y contener metales pesados o cloramina. Analizar antes de filtrar es inteligente.",
         "svc_14_p2": "Instalación de válvulas desviadoras de 3 vías de latón, tanques de compensación y líneas de goteo subterráneo conformes al Capítulo 15 del Código de Plomería de California.",
-        "svc_14_good": "<strong>Nivel GOOD $150 - $250</strong><br>Test rápidías TDS, dureza y cloro libre.",
+        "svc_14_good": "<strong>Nivel GOOD $150 - $250</strong><br>Test rápidas TDS, dureza y cloro libre.",
         "svc_14_better": "<strong>Nivel BETTER $195 - $300</strong><br>Panel de 16 puntos en laboratorio certificado (plomo, nitratos, VOCs).",
         "svc_14_best": "<strong>Nivel BEST $240 - $400</strong><br>Test in-situ + medidor TDS digital permanente bajo el fregadero.",
         "svc_15_title": "Commercial Hydro-Jetting",
@@ -3095,7 +3095,7 @@ const translations = {
         "pb_hero_details": "15 Servicios Profesionales de Plomería · San Jose, CA",
         "pb_hero_rates": "Líder: $185/hr | Ayudante: $95/hr | Margen: 30%",
         "pb_hero_compliance": "Calidad Garantizada: Servicio Personalizado en Tiempo Real",
-        "pb_hero_powered": "Desarrollado por NeKon AI aGent Consulting | Sistema ORION",
+        "pb_hero_powered": "Morales Plumbing | Sistema ORION",
         "pb_method_title": " Metodología de Cálculo",
         "pb_tiers_title": " Sistema Bueno / Mejor / Excelente",
         "pb_upsells_title": "Sistema de Ventas Adicionales",
@@ -3117,7 +3117,7 @@ const translations = {
         "coming_soon_badge": "PRÓXIMAMENTE",
         "footer_e2ee": "Cifrado E2EE",
         "footer_cyber": "Ciberseguridad por IA Activa",
-        "footer_rights_long": "© 2026 Morales Plumbing. Todos los derechos reservados. El contenido, videos, imágenes generadas y la tecnología ORION / Karla AI son propiedad intelectual exclusiva de Morales Plumbing y NeKon AI aGent Consulting.",
+        "footer_rights_long": "© 2026 Morales Plumbing. Todos los derechos reservados. El contenido, videos, imágenes generadas y la tecnología ORION / Karla AI son propiedad intelectual exclusiva de Morales Plumbing.",
         "footer_rights_branded": "MORALES PLUMBING · Todos los derechos reservados · Marca Registrada",
         "nav_framework": "Marco Estratégico",
         "footer_rights": "© 2026 Morales Plumbing. Todos los derechos reservados.",
@@ -3133,9 +3133,9 @@ const translations = {
         "pb_promo_p2": "Todas las promociones activas estn sujetas a revisión de Plomería Técnica y no pueden combinarse con otros descuentos estratégicos, asegurando que la calidad del proyecto siga siendo la prioridad absoluta.",
         "pb_terms_p1": "Todos los servicios proporcionados por Morales Plumbing se rigen por la Junta de Licencias del Estado de Contratistas de California (CSLB) y el Código Uniforme de Plomería (UPC). Cada contrato incluye un alcance detallado del trabajo, precios de tarifa fija (sin tarifas ocultas) y una declaracin clara de la metodologa técnica. Los pagos estn estructurados para alinearse con los hitos del proyecto.",
         "pb_terms_p2": "La responsabilidad y la resolución de disputas siguen los estándares industriales de California, asegurando una asociacin profesional y transparente entre el equipo de Plomería Técnica y el cliente.",
-        "pb_warranty_p1": "Morales Plumbing ofrece una garantía estándar de 1 año en toda la mano de obra e integraciones técúúnicas, con garantías extendidas disponibles para sistemas de nivel 'Excelente' e instalaciones de ORION Tech. Además, contamos con planes de crdito y sistemas de garantía en mano de obra de por vida con repipe completo, ya sea de agua, drenaje o gas. Nuestro equipo de soporte utiliza datos de monitoreo de IoT para proporcionar respuestas de Diagnóstico rápidías, minimizando el tiempo de inactividad y asegurando la integridad del sistema.",
+        "pb_warranty_p1": "Morales Plumbing ofrece una garantía estándar de 1 año en toda la mano de obra e integraciones técúúnicas, con garantías extendidas disponibles para sistemas de nivel 'Excelente' e instalaciones de ORION Tech. Además, contamos con planes de crdito y sistemas de garantía en mano de obra de por vida con repipe completo, ya sea de agua, drenaje o gas. Nuestro equipo de soporte utiliza datos de monitoreo de IoT para proporcionar respuestas de Diagnóstico rápidas, minimizando el tiempo de inactividad y asegurando la integridad del sistema.",
         "pb_warranty_p2": "Las garantías del fabricante se aplican a todos los materiales industriales utilizados, con Morales Plumbing como el principal punto de contacto técnico para todas las consultas relacionadas con la garantía y las auditorías del sistema.",
-        "pb_warranty_note": "*Monitoreo de IoT:* Se refiere al uso de tecnología inteligente (válvulas de corte de agua Wi-Fi, sensores de fugas, calentadores inteligentes) que envan datos y alertas a la nube para un Diagnóstico preventivo rápidías.",
+        "pb_warranty_note": "*Monitoreo de IoT:* Se refiere al uso de tecnología inteligente (válvulas de corte de agua Wi-Fi, sensores de fugas, calentadores inteligentes) que envan datos y alertas a la nube para un Diagnóstico preventivo rápidas.",
         "pb_prose_p1": "El ORION Price Book v6.0 PRO es el núcleo operativo de Morales Plumbing, diseñado para ofrecer una transparencia absoluta en la Plomería Técnica de costos. Este catálogo, actualizado a diciembre de 2024 para el área de la Bahía de California, ha sido desarrollado bajo los rigurosos lineamientos de la Junta de Licencias del Estado de Contratistas de California (CSLB) y el Código Uniforme de Plomería (UPC), asegurando que caída intervención técnica está respaldada por estándares de seguridad industrial y sostenibilidad ambiental.",
         "pb_prose_p2": "La estructura de este documento prioriza la claridad para el cliente, eliminando cálculos complejos en sitio y garantizando que caída presupuesto refleje el uso de materiales de grado industrial y metodologas de precisión auditadas por protocolos de alta eficiencia. En Morales Plumbing, no solo arreglamos tuberías; diseamos sistemas hidráulicos sostenibles para la prxima generacin.",
         "pb_prose_p3": "Nuestro enfoque integra estimaciones impulsadas por IA con más de 21 años de experiencia en el campo, lo que permite una tasa de precisión del 99% en la asignacin de recursos y la proyeccin de plazos. Al elegir ORION, esteligiendo un socio de infraestructura estratégica comprometido con los niveles más altos de excelencia técnica e integridad.",
@@ -3389,7 +3389,7 @@ const translations = {
         "ai_quote": "\"Nuestra misin es brindar soluciones de la más alta calidad, fusionando la experiencia técnica artesanal con tecnologías avanzadas de IA para proteger la salud pblica y la integridad de los hogares de forma rápida y definitiva.\"  Filosofa Morales Plumbing",
         "ai_intro_4": "Esta mentalidad de vanguardia es lo que separa a un plomero convencional de un consultor tecnológico de la Academia Morales. Para dominar este entorno, su primera herramienta no ser un soplete, sino su copiloto digital.",
         "ai_s1_title": "1. Tu Copiloto Digital: Quin es Karla AI?",
-        "ai_s1_p1": "En el campo de batalla de la infraestructura hdrica, el conocimiento es poder. Karla AI es nuestra asistente virtual muúltimodal, un Modelo de Lenguíaje de Gran Escala (LLM) que ha sido fine-tuned (ajustado finamente) especficamente con el Código de Plomería de California (CPC) y los esquemas técúúnicos de fabricantes lderes. Karla no 'adivina'; Karla procesa datos vectoriales en tiempo real.",
+        "ai_s1_p1": "En el campo de batalla de la infraestructura hdrica, el conocimiento es poder. Karla AI es nuestra asistente virtual muúltimodal, un Modelo de Lenguaje de Gran Escala (LLM) que ha sido fine-tuned (ajustado finamente) especficamente con el Código de Plomería de California (CPC) y los esquemas técúúnicos de fabricantes lderes. Karla no 'adivina'; Karla procesa datos vectoriales en tiempo real.",
         "ai_s1_p2": "A travs del Reconocimiento óptico de Caracteres (OCR), ustedes pueden escanear la placa de datos de cualquier equipo y Karla AI les entregar, en menos de 3 segundos, el manual exacto y el rbol de diagnóstico paso a paso. Esta herramienta es la razn por la cual reducimos el tiempo de diagnóstico en un 40%.",
         "ai_t_h1": "Caracterstica",
         "ai_t_h2": "Mtodo Tradicional (Adivinanza)",
@@ -3404,7 +3404,7 @@ const translations = {
         "ai_t_r3_2": "Bsqueda manual en libros o internet.",
         "ai_t_r3_3": "Acceso instantneo va OCR de placas de datos.",
         "ai_t_r4_1": "Velocidad",
-        "ai_t_r4_2": "Lenta, propensa a segundías visitas.",
+        "ai_t_r4_2": "Lenta, propensa a segundas visitas.",
         "ai_t_r4_3": "40% más rápida; resolución en la primera cita.",
         "ai_s1_p3": "Esta eficiencia nos permite ser infalibles no solo en la técnica, sino tambin en el blindaje normativo de caída intervención.",
         "ai_s2_title": "2. PlumbAssist AI: Tu Garantía de Cumplimiento Técnico",
@@ -3884,7 +3884,7 @@ const translations = {
         "comic_step_2": "Isolation of the affected zone.",
         "comic_step_3": "Installation of certified components.",
         "comic_step_4": "Flow test and restoration.",
-        "svc_1_good_desc": "[EN] Resolución mediante un diagnóstico visual y acústico básico. Se emplea un parche estándar y equipo manual para fugas accesibles. Ideal para reparaciones rápidías de bajo impacto.",
+        "svc_1_good_desc": "[EN] Resolución mediante un diagnóstico visual y acústico básico. Se emplea un parche estándar y equipo manual para fugas accesibles. Ideal para reparaciones rápidas de bajo impacto.",
         "svc_1_better_desc": "[EN] Integración de termografía (FLIR) y prueba de caída de presión. Reparación mediante recubrimiento epóxico, lo cual garantiza una mayor longevidad sin reemplazar la línea completa.",
         "svc_1_best_desc": "[EN] Mapeo estructural completo y aislamiento sectorizado. Reparación definitiva utilizando un segmento de repipe en Cobre Tipo L con tecnología de prensado ProPress. Esta es la solución de grado comercial que garantiza integridad a largo plazo.",
         "svc_2_good_desc": "[EN] Reemplazo utilizando tubería PEX-B con conectores tipo Crimp. Incluye prueba de presión a 100 PSI. Es una solución confiable y econmica para restablecer la funcionalidad del sistema.",
@@ -4665,7 +4665,7 @@ const translations = {
         "svc_5_better": "<strong>BETTER $325 - $500</strong><br>Deep SeeSnake with sonar tracking. Exact surface location.",
         "svc_5_best": "<strong>BEST $400 - $600</strong><br>HD inspection and digital modeling. Full system mapping and CIPP report.",
         "svc_6_title": "Main Sewer Replacement",
-        "svc_6_p1": "A collapsed main sewer is one of the most disruptive failures. We offer guíaranteed replacements for decades.",
+        "svc_6_p1": "A collapsed main sewer is one of the most disruptive failures. We offer guaranteed replacements for decades.",
         "svc_6_p2": "地下排污及通气管(DWV)埋设、冷热水主管顶层布管与最终器具安装，全流程执行水压试验并符合最新加州水暖法规(CPC)。",
         "svc_6_good": "<strong>GOOD $5,500 - $8,000</strong><br>Traditional excavation, SDR-35 PVC. Proven gravity flow solution.",
         "svc_6_better": "<strong>BETTER $7,150 - $9,700</strong><br>ABS Schedule 40. Superior solid core, gravel bed, two-way cleanouts.",
@@ -4839,7 +4839,7 @@ const translations = {
         "pb_hero_details": "15项持牌专业水暖服务 · 加州圣荷西",
         "pb_hero_rates": "负责人：$185/小时 | 助手：$95/小时 | 加价：30%",
         "pb_hero_compliance": "工程标准：ORION Tech | 品质保证",
-        "pb_hero_powered": "由 NeKon AI aGent Consulting 开发 | ORION 系统",
+        "pb_hero_powered": "Morales Plumbing | ORION 系统",
         "pb_method_title": "计算方法论",
         "pb_tiers_title": "好 / 更好 / 最好 系统",
         "pb_upsells_title": "追加销售系统",
@@ -4861,7 +4861,7 @@ const translations = {
         "coming_soon_badge": "即将推出",
         "footer_e2ee": "安全与隐私优先",
         "footer_cyber": "AI 赋能平台",
-        "footer_rights_long": "© 2026 Morales Plumbing。保留所有权利。内容、视频、生成的图像以及 ORION / Karla AI 技术是 Morales Plumbing 和 NeKon AI aGent Consulting 的独家知识产权。",
+        "footer_rights_long": "© 2026 Morales Plumbing。保留所有权利。内容、视频、生成的图像以及 ORION / Karla AI 技术是 Morales Plumbing 的独家知识产权。",
         "footer_rights_branded": "MORALES PLUMBING · 保留所有权利 · 注册商标",
         "nav_framework": "战略框架",
         "footer_rights": "© 2026 Morales Plumbing。保留所有权利。",
@@ -4935,7 +4935,7 @@ const translations = {
         "sec1_title": "环境工程与可持续发展",
         "sec1_legal_p1": "本平台上的所有内容，包括但不限于公司视频、生成的 3D 图像、源代码 and ORION Price Book v6.0 PRO 数据库结构，均受美国 and 加利福尼亚州知识产权法 and 版权法的严格保护。",
         "sec1_legal_li1": "Morales Plumbing 保留其商标、工程方法、客户群 and 技术服务组合的专有权利。",
-        "sec1_legal_li2": "NeKon AI aGent Consulting 保留 AI 基础设施（Joe AI”）、神经网络模型、计算机视觉诊断系统 and 底层 ORION 系统自动化技术的共同作者权 and 权利。",
+        "sec1_legal_li2": "Morales Plumbing 保留 AI 基础设施（Karla AI）、神经网络模型、计算机视觉诊断系统 and 底层 ORION 系统自动化技术的共同作者权 and 权利。",
         "sec1_legal_p2": "严禁未经授权复制、拷贝、抓取、分发 or 商业使用本数字生态系统中托管的任何多媒体材料。",
         "sec2_legal_title": "2. 网络安全和数据隐私",
         "sec2_legal_p1": "确保我们的商业 (B2B) and 住宅 (B2C) 客户的安全是重中之重。我们所有的系统都在严格的工业级安全协议下运行：",
@@ -5628,7 +5628,7 @@ const translations = {
         "comic_step_2": "Isolation of the affected zone.",
         "comic_step_3": "Installation of certified components.",
         "comic_step_4": "Flow test and restoration.",
-        "svc_1_good_desc": "[EN] Resolución mediante un diagnóstico visual y acústico básico. Se emplea un parche estándar y equipo manual para fugas accesibles. Ideal para reparaciones rápidías de bajo impacto.",
+        "svc_1_good_desc": "[EN] Resolución mediante un diagnóstico visual y acústico básico. Se emplea un parche estándar y equipo manual para fugas accesibles. Ideal para reparaciones rápidas de bajo impacto.",
         "svc_1_better_desc": "[EN] Integración de termografía (FLIR) y prueba de caída de presión. Reparación mediante recubrimiento epóxico, lo cual garantiza una mayor longevidad sin reemplazar la línea completa.",
         "svc_1_best_desc": "[EN] Mapeo estructural completo y aislamiento sectorizado. Reparación definitiva utilizando un segmento de repipe en Cobre Tipo L con tecnología de prensado ProPress. Esta es la solución de grado comercial que garantiza integridad a largo plazo.",
         "svc_2_good_desc": "[EN] Reemplazo utilizando tubería PEX-B con conectores tipo Crimp. Incluye prueba de presión a 100 PSI. Es una solución confiable y econmica para restablecer la funcionalidad del sistema.",
@@ -6409,7 +6409,7 @@ const translations = {
         "svc_5_better": "<strong>BETTER $325 - $500</strong><br>Deep SeeSnake with sonar tracking. Exact surface location.",
         "svc_5_best": "<strong>BEST $400 - $600</strong><br>HD inspection and digital modeling. Full system mapping and CIPP report.",
         "svc_6_title": "Main Sewer Replacement",
-        "svc_6_p1": "A collapsed main sewer is one of the most disruptive failures. We offer guíaranteed replacements for decades.",
+        "svc_6_p1": "A collapsed main sewer is one of the most disruptive failures. We offer guaranteed replacements for decades.",
         "svc_6_p2": "Underground DWV piping, pamamahagi ng mainit at malamig na tubig, at paglalagay ng mga gamit na may pagsusuri sa presyon ng tubig alinsunod sa California Plumbing Code.",
         "svc_6_good": "<strong>GOOD $5,500 - $8,000</strong><br>Traditional excavation, SDR-35 PVC. Proven gravity flow solution.",
         "svc_6_better": "<strong>BETTER $7,150 - $9,700</strong><br>ABS Schedule 40. Superior solid core, gravel bed, two-way cleanouts.",
@@ -6583,7 +6583,7 @@ const translations = {
         "pb_hero_details": "15 Propesyonal na Serbisyo sa Tubero · San Jose, CA",
         "pb_hero_rates": "Lead: $185/hr | Helper: $95/hr | Markup: 30%",
         "pb_hero_compliance": "technical plumbing Standard: ORION Tech | Garantisadong Kalidad",
-        "pb_hero_powered": "Binuo ng NeKon AI aGent Consulting | Sistemang ORION",
+        "pb_hero_powered": "Binuo ng Morales Plumbing | Sistemang ORION",
         "pb_method_title": "Metodolohiya ng Pagkalkula",
         "pb_tiers_title": "Sistemang Good / Better / Best",
         "pb_upsells_title": "Sistema ng mga Upsell",
@@ -6605,7 +6605,7 @@ const translations = {
         "coming_soon_badge": "MALAPIT NA",
         "footer_e2ee": "Secure at Privacy-First",
         "footer_cyber": "AI-Powered Platform",
-        "footer_rights_long": "© 2026 Morales Plumbing. Lahat ng karapatan ay rezerbado. Ang nilalaman, mga video, mga nabuong imahe, at teknolohiyang ORION / Karla AI ay eksklusibong intelektwal na ari-arian ng Morales Plumbing at NeKon AI aGent Consulting.",
+        "footer_rights_long": "© 2026 Morales Plumbing. Lahat ng karapatan ay rezerbado. Ang nilalaman, mga video, mga nabuong imahe, at teknolohiyang ORION / Karla AI ay eksklusibong intelektwal na ari-arian ng Morales Plumbing.",
         "footer_rights_branded": "MORALES PLUMBING · Lahat ng Karapatan ay Rezerbado · Rehistradong Trademark",
         "nav_framework": "Strategic Framework",
         "footer_rights": "© 2026 Morales Plumbing. Lahat ng karapatan ay rezerbado.",
@@ -6679,7 +6679,7 @@ const translations = {
         "sec1_title": "Sustainable Plumbing Systems at Sustainability",
         "sec1_legal_p1": "Lahat ng nilalaman sa platform na ito, kabilang ang ngunit hindi limitado sa mga corporate video, nabuong 3D images, source code, at ang ORION Price Book v6.0 PRO database structure, ay mahigpit na pinoprotektahan ng intelektwal na ari-arian at mga batas sa copyright ng United States at ng Estado ng California.",
         "sec1_legal_li1": "Ang Morales Plumbing ay nagpapanatili ng eksklusibong karapatan sa trademark nito, mga metodolohiya sa technical plumbing, customer base, at portfolio ng mga teknikal na serbisyo.",
-        "sec1_legal_li2": "Ang NeKon AI aGent Consulting ay nagpapanatili ng co-authorship at mga karapatan sa AI infrastructure ('Joe AI'), neural network models, computer vision diagnostic systems, at ang pinagbabatayan na teknolohiya ng automation ng ORION system.",
+        "sec1_legal_li2": "Ang Morales Plumbing ay nagpapanatili ng co-authorship at mga karapatan sa AI infrastructure ('Joe AI'), neural network models, computer vision diagnostic systems, at ang pinagbabatayan na teknolohiya ng automation ng ORION system.",
         "sec1_legal_p2": "Ang hindi awtorisadong pagpaparami, pagkopya, pag-scrape, pamamahagi, o komersyal na paggamit ng anumang multimedia material na naka-host sa digital ecosystem na ito ay mahigpit na ipinagbabawal.",
         "sec2_legal_title": "2. Cybersecurity at Data Privacy",
         "sec2_legal_p1": "Ang pagtiyak sa seguridad ng aming mga commercial (B2B) at residential (B2C) na kliyente ay isang ganap na prayoridad. Ang lahat ng aming mga system ay gumagana sa ilalim ng mahigpit na industrial-grade security protocol:",
@@ -7372,7 +7372,7 @@ const translations = {
         "comic_step_2": "Isolation of the affected zone.",
         "comic_step_3": "Installation of certified components.",
         "comic_step_4": "Flow test and restoration.",
-        "svc_1_good_desc": "[EN] Resolución mediante un Diagnóstico visual y acústico básico. Se emplea un parche estándar y equipo manual para fugas accesibles. Ideal para reparaciones rápidías de bajo impacto.",
+        "svc_1_good_desc": "[EN] Resolución mediante un Diagnóstico visual y acústico básico. Se emplea un parche estándar y equipo manual para fugas accesibles. Ideal para reparaciones rápidas de bajo impacto.",
         "svc_1_better_desc": "[EN] Integración de termografía (FLIR) y prueba de caída de presión. Reparación mediante recubrimiento epóxico, lo cual garantiza una mayor longevidad sin reemplazar la línea completa.",
         "svc_1_best_desc": "[EN] Mapeo estructural completo y aislamiento sectorizado. Reparación definitiva utilizando un segmento de repipe en Cobre Tipo L con tecnología de prensado ProPress. Esta es la solución de grado comercial que garantiza integridad a largo plazo.",
         "svc_2_good_desc": "[EN] Reemplazo utilizando tubería PEX-B con conectores tipo Crimp. Incluye prueba de presión a 100 PSI. Es una solución confiable y econmica para restablecer la funcionalidad del sistema.",
@@ -7381,7 +7381,7 @@ const translations = {
         "svc_3_good_desc": "[EN] Instalación de ablandador de agua a base de sal estándar de 32,000 granos. Protege las tuberías y remueve la dureza básica del agua municipal.",
         "svc_3_better_desc": "[EN] Sistema Fleck 5600SXT Metered. Válvula digital bajo demanda que ahorra sal y agua en la regeneracin. Mayor eficiencia y menor mantenimiento.",
         "svc_3_best_desc": "[EN] Halo 5 Whole House System. Sistema sin sal que no requiere mantenimiento, filtra cloro, metales pesados e incluye un módulo de esterilizacin UV para protección bacteriolgica total.",
-        "svc_4_good_desc": "[EN] Instalación de válvula de bola de latn manual de 1/4 de vuelta de grado comercial para aislamiento rápidías principal.",
+        "svc_4_good_desc": "[EN] Instalación de válvula de bola de latn manual de 1/4 de vuelta de grado comercial para aislamiento rápidas principal.",
         "svc_4_better_desc": "[EN] Moen Flo Smart Valve. Monitoreo diario, detección de microfugas y cierre automático desde su smartphone.",
         "svc_4_best_desc": "[EN] Phyn Plus Smart Water Assistant con sensores ultrasónicos. Monitoreo sin partes mviles, mxima precisión de flujo e integración total con sistemas Smart Home.",
         "svc_5_good_desc": "[EN] Inspección de cámara básica hasta 50 pies. Identificacin de bloqueos y entrega de video en memoria USB.",
@@ -7411,7 +7411,7 @@ const translations = {
         "svc_13_good_desc": "[EN] Instalación de accesorios estándar nivel residencial (Delta/Moen). Incluye nuevas líneas de suministro trenzadas de acero inoxidable y sellos nuevos.",
         "svc_13_better_desc": "[EN] Instalación de herrajes de gama media-alta (Moen Align, Grohe) con acabados resistentes a manchas. Sellado con silicona comercial anti-moho.",
         "svc_13_best_desc": "[EN] Instalación e integración de grifería inteligente (Kohler Artifacts Smart Touch / Voice Control). Calibración de temperatura preestablecida y cableado del módulo sensor.",
-        "svc_14_good_desc": "[EN] Test rápidías in-situ. Medición de TDS (Sólidos Disueltos Totales), prueba de dureza por gotas químicas y nivel de cloro libre.",
+        "svc_14_good_desc": "[EN] Test rápidas in-situ. Medición de TDS (Sólidos Disueltos Totales), prueba de dureza por gotas químicas y nivel de cloro libre.",
         "svc_14_better_desc": "[EN] Envío de muestra a laboratorio certificado para un panel de 16 puntos (metales pesados, plomo, nitratos, VOCs). Reporte completo en 5 días hbiles.",
         "svc_14_best_desc": "[EN] Test in-situ más instalación permanente de un medidor TDS digital en línea en el fregadero de su cocina. Monitoreo en tiempo real de la pureza de su agua.",
         "svc_15_good_desc": "[EN] Desazolve pesado utilizando barrena eléctrica seccional (cable auger) de 7/8. Ideal para taponamientos duros de papel o races finas.",
@@ -8153,7 +8153,7 @@ const translations = {
         "svc_5_better": "<strong>BETTER $325</strong><br>Deep SeeSnake with sonar tracking. Exact surface location.",
         "svc_5_best": "<strong>BEST $400</strong><br>HD inspection and digital modeling. Full system mapping and CIPP report.",
         "svc_6_title": "Main Sewer Replacement",
-        "svc_6_p1": "A collapsed main sewer is one of the most disruptive failures. We offer guíaranteed replacements for decades.",
+        "svc_6_p1": "A collapsed main sewer is one of the most disruptive failures. We offer guaranteed replacements for decades.",
         "svc_6_p2": "Thi công đường ống thoát khí thải ngầm (DWV), cấp nước nóng lạnh thô và lắp đặt hoàn thiện thiết bị kèm thử áp lực nước theo CPC.",
         "svc_6_good": "<strong>GOOD $5,500</strong><br>Traditional excavation, SDR-35 PVC. Proven gravity flow solution.",
         "svc_6_better": "<strong>BETTER $7,150</strong><br>ABS Schedule 40. Superior solid core, gravel bed, two-way cleanouts.",
@@ -8327,7 +8327,7 @@ const translations = {
         "pb_hero_details": "15 Dịch vụ Đường ống Chuyên nghiệp · San Jose, CA",
         "pb_hero_rates": "Phụ trch: $185/giờ | Trợ lý: $95/giờ | Phụ ph: 30%",
         "pb_hero_compliance": "Tiêu chuẩn Kỹ thuật: ORION Tech | Chất lượng Đảm bảo",
-        "pb_hero_powered": "Pht triển bởi NeKon AI aGent Consulting | Hệ thống ORION",
+        "pb_hero_powered": "Pht triển bởi Morales Plumbing | Hệ thống ORION",
         "pb_method_title": "Phương php tnh ton",
         "pb_tiers_title": "Hệ thống Tốt / Tốt hơn / Tốt nhất",
         "pb_upsells_title": "Hệ thống bn thêm",
@@ -8349,7 +8349,7 @@ const translations = {
         "coming_soon_badge": "Sắp ra mắt",
         "footer_e2ee": "Bảo mật & Ưu tiên Quyền riêng tư",
         "footer_cyber": "Nền tảng được tăng cường bởi AI",
-        "footer_rights_long": "© 2026 Morales Plumbing. Bảo lưu mọi quyền. Nội dung, video, hình ảnh được tạo và công nghệ ORION / Karla AI là tài sản trtuệ độc quyền của Morales Plumbing và NeKon AI aGent Consulting.",
+        "footer_rights_long": "© 2026 Morales Plumbing. Bảo lưu mọi quyền. Nội dung, video, hình ảnh được tạo và công nghệ ORION / Karla AI là tài sản trtuệ độc quyền của Morales Plumbing.",
         "footer_rights_branded": "MORALES PLUMBING · Bảo lưu mọi quyền · Thương hiệu đã đăng ký",
         "nav_framework": "Khung chiến lược",
         "footer_rights": "© 2026 Morales Plumbing. Bảo lưu mọi quyền.",
@@ -8423,7 +8423,7 @@ const translations = {
         "sec1_title": "Kỹ thuật Môi trường & Bền vững",
         "sec1_legal_p1": "Tất cả nội dung trên nền tảng này, baño gồm nhưng không giới hạn ở video công ty, hình ảnh 3D được tạo, mã nguồn và cấu trúc cơ sở dữ liệu ORION Price Book v6.0 PRO, được bảo vệ nghiêm ngặt bởi luật sở hữu trtuệ và bản quyền của Hoa Kỳ và Bang California.",
         "sec1_legal_li1": "Morales Plumbing giữ quyền độc quyền đối với thương hiệu, phương pháp kỹ thuật, cơ sở khách hàng và danh mục dịch vụ kỹ thuật của mình.",
-        "sec1_legal_li2": "NeKon AI aGent Consulting giữ quyền đồng tc giả và các quyền đối với hạ tầng AI ('Joe AI'), mô hình mạng thần kinh, hệ thống chẩn đoán thị giác máy tính và công nghệ tự động hóa hệ thống ORION cơ bản.",
+        "sec1_legal_li2": "Morales Plumbing giữ quyền đồng tc giả và các quyền đối với hạ tầng AI ('Joe AI'), mô hình mạng thần kinh, hệ thống chẩn đoán thị giác máy tính và công nghệ tự động hóa hệ thống ORION cơ bản.",
         "sec1_legal_p2": "Nghiêm cấm sao chép, copy, cào, phân phối hoặc sử dụng thương mại trái phép bất kỳ tài liệu đa phương tiện nào được lưu trữ trong hệ sinh thi kỹ thuật số này.",
         "sec2_legal_title": "2. Bảo mật mạng và Quyền riêng tư dữ liệu",
         "sec2_legal_p1": "Đảm bảo an toàn cho khách hàng doanh nghiệp (B2B) và dân cư (B2C) của chúng tôi là ưu tiên hàng đầu. Tất cả các hệ thống của chúng tôi hoạt động theo các giao thức bảo mật cấp công nghiệp nghiêm ngặt:",
@@ -8522,7 +8522,7 @@ const translations = {
         "eco_title": "Eco-Sustainable technical plumbing",
         "pb_promotions_p1": "Access exclusive incentives for high-volume projects and seasonal infrastructure optimizations.",
         "pb_warranties_p1": "Full transparency on labor and material warranties, backed by CSLB C-36 certification.",
-        "service_copper_detail": "CONTENT: Full copper piping systems (Types L, M, K) for residential and commercial infrastructure. PURPOSE: Guíaranteed structural integrity and flow efficiency. USAGE: Renovations, expansions, new construction, and repairs. POTENTIAL: Life-cycle of 50+ years with zero microplastic leaching. ROI: Incáreases property value by 15% compared to PEX; 30% lower maintenance costs. COMPETITION: Specialized brazing and environmental protocols. PLUS: Integrated Sustainable Plumbing systems with Lean Construction protocols. COPYRIGHT: 2026 Morales Plumbing. All Rights Reserved.",
+        "service_copper_detail": "CONTENT: Full copper piping systems (Types L, M, K) for residential and commercial infrastructure. PURPOSE: Guaranteed structural integrity and flow efficiency. USAGE: Renovations, expansions, new construction, and repairs. POTENTIAL: Life-cycle of 50+ years with zero microplastic leaching. ROI: Incáreases property value by 15% compared to PEX; 30% lower maintenance costs. COMPETITION: Specialized brazing and environmental protocols. PLUS: Integrated Sustainable Plumbing systems with Lean Construction protocols. COPYRIGHT: 2026 Morales Plumbing. All Rights Reserved.",
         "service_expansion_detail": "CONTENT: Modular hydraulic expansion blocks. PURPOSE: Seamless integration of new fixtures without pressure loss. USAGE: Commercial additions and residential expansions. POTENTIAL: Infinite scalability. ROI: Scalable infrastructure. PLUS: Lean process integration. COPYRIGHT: 2026 Morales Plumbing. All Rights Reserved.",
         "service_construction_detail": "CONTENT: CAD Blueprints, rough-in, and finish plumbing. PURPOSE: Build-to-code excellence (UPC/CPC). ROI: 20% lower insurance premiums. PLUS: Int'l Environmental Protocols. COPYRIGHT: 2026 Morales Plumbing. All Rights Reserved.",
         "service_repair_detail": "CONTENT: Precision leak repair and component replacement. PURPOSE: Infrastructure recovery. USAGE: Emergency and scheduled maintenance. POTENTIAL: Early detection of failures. ROI: Prevents structural damage and water waste. COPYRIGHT: 2026 Morales Plumbing. All Rights Reserved.",
@@ -9116,7 +9116,7 @@ const translations = {
         "comic_step_2": "Isolation of the affected zone.",
         "comic_step_3": "Installation of certified components.",
         "comic_step_4": "Flow test and restoration.",
-        "svc_1_good_desc": "[EN] Resolución mediante un Diagnóstico visual y acústico básico. Se emplea un parche estándar y equipo manual para fugas accesibles. Ideal para reparaciones rápidías de bajo impacto.",
+        "svc_1_good_desc": "[EN] Resolución mediante un Diagnóstico visual y acústico básico. Se emplea un parche estándar y equipo manual para fugas accesibles. Ideal para reparaciones rápidas de bajo impacto.",
         "svc_1_better_desc": "[EN] Integración de termografía (FLIR) y prueba de caída de presión. Reparación mediante recubrimiento epóxico, lo cual garantiza una mayor longevidad sin reemplazar la línea completa.",
         "svc_1_best_desc": "[EN] Mapeo estructural completo y aislamiento sectorizado. Reparación definitiva utilizando un segmento de repipe en Cobre Tipo L con tecnología de prensado ProPress. Esta es la solución de grado comercial que garantiza integridad a largo plazo.",
         "svc_2_good_desc": "[EN] Reemplazo utilizando tubería PEX-B con conectores tipo Crimp. Incluye prueba de presión a 100 PSI. Es una solución confiable y econmica para restablecer la funcionalidad del sistema.",
@@ -9125,7 +9125,7 @@ const translations = {
         "svc_3_good_desc": "[EN] Instalación de ablandador de agua a base de sal estándar de 32,000 granos. Protege las tuberías y remueve la dureza básica del agua municipal.",
         "svc_3_better_desc": "[EN] Sistema Fleck 5600SXT Metered. Válvula digital bajo demanda que ahorra sal y agua en la regeneracin. Mayor eficiencia y menor mantenimiento.",
         "svc_3_best_desc": "[EN] Halo 5 Whole House System. Sistema sin sal que no requiere mantenimiento, filtra cloro, metales pesados e incluye un módulo de esterilizacin UV para protección bacteriolgica total.",
-        "svc_4_good_desc": "[EN] Instalación de válvula de bola de latn manual de 1/4 de vuelta de grado comercial para aislamiento rápidías principal.",
+        "svc_4_good_desc": "[EN] Instalación de válvula de bola de latn manual de 1/4 de vuelta de grado comercial para aislamiento rápidas principal.",
         "svc_4_better_desc": "[EN] Moen Flo Smart Valve. Monitoreo diario, detección de microfugas y cierre automático desde su smartphone.",
         "svc_4_best_desc": "[EN] Phyn Plus Smart Water Assistant con sensores ultrasónicos. Monitoreo sin partes mviles, mxima precisión de flujo e integración total con sistemas Smart Home.",
         "svc_5_good_desc": "[EN] Inspección de cámara básica hasta 50 pies. Identificacin de bloqueos y entrega de video en memoria USB.",
@@ -9155,7 +9155,7 @@ const translations = {
         "svc_13_good_desc": "[EN] Instalación de accesorios estándar nivel residencial (Delta/Moen). Incluye nuevas líneas de suministro trenzadas de acero inoxidable y sellos nuevos.",
         "svc_13_better_desc": "[EN] Instalación de herrajes de gama media-alta (Moen Align, Grohe) con acabados resistentes a manchas. Sellado con silicona comercial anti-moho.",
         "svc_13_best_desc": "[EN] Instalación e integración de grifería inteligente (Kohler Artifacts Smart Touch / Voice Control). Calibración de temperatura preestablecida y cableado del módulo sensor.",
-        "svc_14_good_desc": "[EN] Test rápidías in-situ. Medición de TDS (Sólidos Disueltos Totales), prueba de dureza por gotas químicas y nivel de cloro libre.",
+        "svc_14_good_desc": "[EN] Test rápidas in-situ. Medición de TDS (Sólidos Disueltos Totales), prueba de dureza por gotas químicas y nivel de cloro libre.",
         "svc_14_better_desc": "[EN] Envío de muestra a laboratorio certificado para un panel de 16 puntos (metales pesados, plomo, nitratos, VOCs). Reporte completo en 5 días hbiles.",
         "svc_14_best_desc": "[EN] Test in-situ más instalación permanente de un medidor TDS digital en línea en el fregadero de su cocina. Monitoreo en tiempo real de la pureza de su agua.",
         "svc_15_good_desc": "[EN] Desazolve pesado utilizando barrena eléctrica seccional (cable auger) de 7/8. Ideal para taponamientos duros de papel o races finas.",
@@ -9757,7 +9757,7 @@ const translations = {
         "tab_schedule": " Book Appointment",
         "tab_pqr": " File PQR",
         "tab_profile": " My Profile / Memory",
-        "tab_policies": "? Policies",
+        "tab_policies": "Policies",
         "dash_welcome": "Welcome to Your Ecosystem",
         "dash_intro": "Here you can see the status of your active appointments, reports and requests.",
         "dash_active_appointments": " Scheduled Appointments",
@@ -9814,7 +9814,7 @@ const translations = {
         "maint_premium": "Premium Affiliate Benefit: 2 Free Annual Preventative Inspections (SeeSnake drain camera diagnostic, full water chemistry panel, PRV calibration, or thermal leak scan). Schedule via PQR or speak with Karla AI to book.",
         "clear_local_label": "Do you want to reset all local settings?",
         "eng_tech_details": "technical Details",
-        "eng_btn_details": "View Details ?",
+        "eng_btn_details": "View Details &rarr;",
         "eng_back": " Back to Central Services",
         "eng_termo_title": "Thermography Diagnostics",
         "eng_termo_code": "ENG-CENT-001",
@@ -9835,7 +9835,7 @@ const translations = {
         "eng_eco_tech2_title": "Sustainable Materials",
         "eng_eco_tech2_desc": "Exclusive use of recyclable pipes or those with low carbon impact certifications, ensuring your project has a zero environmental impact.",
         "eng_eco_tech3_title": "Savings Certification",
-        "eng_eco_tech3_desc": "We deliver Return on Investment (ROI) calculations and guíaranteed water savings (up to 40% monthly), suitable for applying to state rebates.",
+        "eng_eco_tech3_desc": "We deliver Return on Investment (ROI) calculations and guaranteed water savings (up to 40% monthly), suitable for applying to state rebates.",
         "eng_diseno_title": "Hydraulic Infrastructure Design",
         "eng_diseno_code": "ENG-CENT-003",
         "eng_diseno_p1": "Morales Plumbing's Hydraulic Infrastructure Design is an advanced technical plumbing service that guíarantees viability, efficiency, and scalability.",
@@ -9845,7 +9845,7 @@ const translations = {
         "eng_diseno_tech2_title": "Flow and Pressure Simulation",
         "eng_diseno_tech2_desc": "Virtual stress tests on the digital model to ensure balanced supply even during peak demand.",
         "eng_diseno_tech3_title": "Code Compliance (UPC/CPC)",
-        "eng_diseno_tech3_desc": "Guíaranteed approval in city inspections thanks to strict adherence to Uniform and California Plumbing Codes.",
+        "eng_diseno_tech3_desc": "Guaranteed approval in city inspections thanks to strict adherence to Uniform and California Plumbing Codes.",
         "eng_cobre_title": "Elite Copper Renovations",
         "eng_cobre_code": "ENG-CENT-004",
         "eng_cobre_p1": "Elite Copper Renovations represent the gold standard in hydraulic infrastructure. We replace obsolete plumbing systems with high-purity Type L and Type K copper pipes.",
@@ -9897,7 +9897,7 @@ const translations = {
         "svc_5_better": "<strong>BETTER $325 - $500</strong><br>Deep SeeSnake with sonar tracking. Exact surface location.",
         "svc_5_best": "<strong>BEST $400 - $600</strong><br>HD inspection and digital modeling. Full system mapping and CIPP report.",
         "svc_6_title": "Main Sewer Replacement",
-        "svc_6_p1": "A collapsed main sewer is one of the most disruptive failures. We offer guíaranteed replacements for decades.",
+        "svc_6_p1": "A collapsed main sewer is one of the most disruptive failures. We offer guaranteed replacements for decades.",
         "svc_6_p2": "कैलिफोर्निया प्लंबिंग कोड के अनुसार भूमिगत नाली, वेंट और पानी वितरण पाइपलाइन स्थापना।",
         "svc_6_good": "<strong>GOOD $5,500 - $8,000</strong><br>Traditional excavation, SDR-35 PVC. Proven gravity flow solution.",
         "svc_6_better": "<strong>BETTER $7,150 - $9,700</strong><br>ABS Schedule 40. Superior solid core, gravel bed, two-way cleanouts.",
@@ -10070,8 +10070,8 @@ const translations = {
         "pb_hero_updated": "Updated: December 2024",
         "pb_hero_details": "उद्योग मानक संस्करण · 15 व्यावसायिक सेवाएं · सैन जोस, कैलिफोर्निया",
         "pb_hero_rates": "Lead: $185/hr | Helper: $95/hr | Markup: 30%",
-        "pb_hero_compliance": "technical plumbing Standard: ORION Tech | Quality Guíaranteed",
-        "pb_hero_powered": "Developed by NeKon AI aGent Consulting | ORION System",
+        "pb_hero_compliance": "technical plumbing Standard: ORION Tech | Quality Guaranteed",
+        "pb_hero_powered": "Morales Plumbing | ORION System",
         "pb_method_title": "लागत गणना पद्धति",
         "pb_tiers_title": "गुड / बेटर / बेस्ट सिस्टम",
         "pb_upsells_title": "Upsells System",
@@ -10093,7 +10093,7 @@ const translations = {
         "coming_soon_badge": "COMING SOON",
         "footer_e2ee": "सुरक्षित और गोपनीयता पहले",
         "footer_cyber": "AI संचालित मंच",
-        "footer_rights_long": " 2026 Morales Plumbing. All rights reserved. Content, videos, generated images, and ORION / Karla AI technology are the exclusive intellectual property of Morales Plumbing and NeKon AI aGent Consulting.",
+        "footer_rights_long": " 2026 Morales Plumbing. All rights reserved. Content, videos, generated images, and ORION / Karla AI technology are the exclusive intellectual property of Morales Plumbing.",
         "footer_rights_branded": "MORALES PLUMBING All Rights Reserved Registered Trademark",
         "nav_framework": "Strategic Framework",
         "footer_rights": " 2026 Morales Plumbing. All rights reserved.",
@@ -10113,7 +10113,7 @@ const translations = {
         "pb_warranty_p2": "Manufacturer warranties apply to all industrial materials used, with Morales Plumbing serving as the primary technical point of contact for all warranty-related inquiries and system audits.",
         "pb_warranty_note": "*IoT Monitoring:* Refers to the use of smart technology (Wi-Fi water shutoff valves, leak sensors, smart heaters) that send data and alerts to the cloud for rapid preventive diagnostics.",
         "pb_prose_p1": "The ORION Price Book v6.0 PRO is the operational core of Morales Plumbing, designed to provide absolute transparency in cost technical plumbing. This catalog, updated to December 2024 for the California Bay Area, has been developed under the rigorous guidelines of the California Contractors State License Board (CSLB) and the Uniform Plumbing Code (UPC), ensuring that every technical intervention is backed by industrial safety and environmental sustainability standards.",
-        "pb_prose_p2": "This document's structure prioritizes clarity for the client, eliminating complex on-site calculations and ensuring that every quote reflects the use of industrial-grade materials and precision methodologies audited by high-efficiency protocols. At Morales Plumbing, we don't just fix pipes; we technician sustainable hydraulic systems for the next generation.",
+        "pb_prose_p2": "This document's structure prioritizes clarity for the client, eliminating complex on-site calculations and ensuring that every quote reflects the use of industrial-grade materials and precision methodologies audited by high-efficiency protocols. At Morales Plumbing, we don't just fix pipes; we engineer sustainable hydraulic systems for the next generation.",
         "pb_prose_p3": "Our approach integrates AI-driven estimation with over 21 years of field experience, allowing for a 99% accuracy rate in resource allocation and timeline projection. By choosing ORION, you are choosing a strategic infrastructure partner committed to the highest levels of technical excellence and integrity.",
         "aq_title": "ORION AQUA GUARD v1.0",
         "aq_desc": "Advanced monitoring and management of high-precision water treatment systems. Real-time pH, hardness, and filtration analytics.",
@@ -10167,7 +10167,7 @@ const translations = {
         "sec1_title": "Sustainable Plumbing systems & Sustainability",
         "sec1_legal_p1": "All content on this platform, including but not limited to corporate videos, generated 3D images, source code, and the ORION Price Book v6.0 PRO database structure, is strictly protected by intellectual property and copyright laws of the United States and the State of California.",
         "sec1_legal_li1": "Morales Plumbing retains exclusive rights to its trademark, technical plumbing methodologies, customer base, and technical services portfolio.",
-        "sec1_legal_li2": "NeKon AI aGent Consulting retains co-authorship and rights to the AI infrastructure ('Karla AI'), neural network models, computer vision diagnostic systems, and underlying ORION system automation technology.",
+        "sec1_legal_li2": "Morales Plumbing retains co-authorship and rights to the AI infrastructure ('Karla AI'), neural network models, computer vision diagnostic systems, and underlying ORION system automation technology.",
         "sec1_legal_p2": "Unauthorized reproduction, copying, scraping, distribution, or commercial use of any multimedia material hosted in this digital ecosystem is strictly prohibited.",
         "sec2_legal_title": "2. Cybersecurity and Data Privacy",
         "sec2_legal_p1": "Ensuring the security of our commercial (B2B) and residential (B2C) clients is an absolute priority. All our systems operate under strict industrial-grade security protocols:",
@@ -10266,7 +10266,7 @@ const translations = {
         "eco_title": "Eco-Sustainable technical plumbing",
         "pb_promotions_p1": "Access exclusive incentives for high-volume projects and seasonal infrastructure optimizations.",
         "pb_warranties_p1": "Full transparency on labor and material warranties, backed by CSLB C-36 certification.",
-        "service_copper_detail": "CONTENT: Full copper piping systems (Types L, M, K) for residential and commercial infrastructure. PURPOSE: Guíaranteed structural integrity and flow efficiency. USAGE: Renovations, expansions, new construction, and repairs. POTENTIAL: Life-cycle of 50+ years with zero microplastic leaching. ROI: Incáreases property value by 15% compared to PEX; 30% lower maintenance costs. COMPETITION: Specialized brazing and environmental protocols. PLUS: Integrated Sustainable Plumbing systems with Lean Construction protocols. COPYRIGHT: 2026 Morales Plumbing. All Rights Reserved.",
+        "service_copper_detail": "CONTENT: Full copper piping systems (Types L, M, K) for residential and commercial infrastructure. PURPOSE: Guaranteed structural integrity and flow efficiency. USAGE: Renovations, expansions, new construction, and repairs. POTENTIAL: Life-cycle of 50+ years with zero microplastic leaching. ROI: Incáreases property value by 15% compared to PEX; 30% lower maintenance costs. COMPETITION: Specialized brazing and environmental protocols. PLUS: Integrated Sustainable Plumbing systems with Lean Construction protocols. COPYRIGHT: 2026 Morales Plumbing. All Rights Reserved.",
         "service_expansion_detail": "CONTENT: Modular hydraulic expansion blocks. PURPOSE: Seamless integration of new fixtures without pressure loss. USAGE: Commercial additions and residential expansions. POTENTIAL: Infinite scalability. ROI: Scalable infrastructure. PLUS: Lean process integration. COPYRIGHT: 2026 Morales Plumbing. All Rights Reserved.",
         "service_construction_detail": "CONTENT: CAD Blueprints, rough-in, and finish plumbing. PURPOSE: Build-to-code excellence (UPC/CPC). ROI: 20% lower insurance premiums. PLUS: Int'l Environmental Protocols. COPYRIGHT: 2026 Morales Plumbing. All Rights Reserved.",
         "service_repair_detail": "CONTENT: Precision leak repair and component replacement. PURPOSE: Infrastructure recovery. USAGE: Emergency and scheduled maintenance. POTENTIAL: Early detection of failures. ROI: Prevents structural damage and water waste. COPYRIGHT: 2026 Morales Plumbing. All Rights Reserved.",
@@ -11129,8 +11129,21 @@ async function callOpenAI(apiKey) {
 }
 
 function getJoeLocalFallback(input) {
-    const curLang = localStorage.getItem('morales_lang') || 'en';
-    const t = input.toLowerCase().trim();
+    const t = String(input || '').toLowerCase().trim();
+    const isSpanishInput = /[¿¡áéíóúñ]|\b(hola|fuga|lavabo|agua|calentador|precio|cotizacion|emergencia|bano|tubo|renovacion|proyecto|contratista|tengo|necesito|ayuda|fria|caliente|llave|drenaje)\b/i.test(t);
+    const curLang = isSpanishInput ? 'es' : (localStorage.getItem('morales_lang') || 'en');
+
+    // Contextual immediate responses for leaks, B2B/renovations, and memberships
+    if (/(fuga|gotera|lavabo|fregadero|leak|drip|sink|p-trap)/i.test(t)) {
+        return curLang === 'es'
+            ? "Entiendo que tienes una fuga en el lavabo. Pasos inmediatos de seguridad:\n1. Cierra las valvulas de paso (angle stops) debajo del lavabo girando en sentido horario.\n2. Coloca una cubeta debajo de la trampa P (P-trap) y seca la zona.\n3. Si el goteo continua o viene de la pared, cierra la llave principal y llamanos al (669) 213-4422. Tambien puedes revisar nuestra guia visual en Hazlo Tu Mismo o agendar un tecnico C-36."
+            : "I understand you have a sink/plumbing leak. Immediate safety steps:\n1. Shut off the angle stop valves underneath the sink clockwise.\n2. Place a bucket under the P-trap and dry the area.\n3. If water continues or comes from the wall, shut off your main valve and call (669) 213-4422 for 24/7 CSLB C-36 dispatch.";
+    }
+    if (/(b2b|contratista|general contractor|proyecto nuevo|new construction|renovacion|tenant improvement|bid|plano|dir|prevailing)/i.test(t)) {
+        return curLang === 'es'
+            ? "Division B2B Morales Plumbing (Lic. C-36 #1156542 | DIR PWCR #1000854210): Atendemos Proyectos Nuevos (Ground-Up, ADU, Multifamily) y Renovaciones / Commercial TI (incluyendo turno nocturno en tiendas activas). Envia tus planos o solicita cotizacion directa al Bid Desk: (669) 234-2444 o visita docs/b2b_hub.html."
+            : "Morales Plumbing B2B Division (CSLB C-36 #1156542 | DIR PWCR #1000854210): We execute New Construction (Ground-Up, ADU, Multifamily) and Commercial TI / Renovations (including active retail night shifts). Contact our Bid Desk directly at (669) 234-2444 or visit docs/b2b_hub.html.";
+    }
 
     const responses = {
         greeting: {
@@ -12698,7 +12711,7 @@ function getJoeDynamicContext() {
 Instrucciones para la Agente (Karla):
 1. Usa el nombre del cliente si está disponible para personalizar el trato.
 2. Si el cliente menciona que quiere agendar una cita o hacer un reclamo/queja, infórmale que puedes procesarlo directamente en el chat.
-3. Si agendías una cita en la conversacin, debes terminar tu respuesta incluyendo exactamente la etiqueta de accin correspondiente para que el sistema procese la reserva:
+3. Si agendas una cita en la conversacin, debes terminar tu respuesta incluyendo exactamente la etiqueta de accin correspondiente para que el sistema procese la reserva:
    [ACTION_SCHEDULE] {"service": "svc_1", "date": "YYYY-MM-DD", "time": "HH:MM", "tier": "good"}
    Donde 'service' debe ser un ID de 'svc_1' a 'svc_15' correspondiente a la cita (1: Precision Leak Detection, 2: Full House Repipe, 3: Water Filtration, 4: Smart Valve, 5: SeeSnake, 6: Sewer Replacement, 7: Hybrid Heater, 8: PRV, 9: Emergency, 10: CAD, 11: Tankless, 12: Backflow, 13: Luxury Swap, 14: Chemistry Panel, 15: Hydro-Jetting).
 4. Si el cliente registra una PQR en el chat, finaliza con:
@@ -13954,7 +13967,7 @@ if(typeof translations !== 'undefined' && translations['es']) {
     "ai_quote": "\"Nuestra misin es brindar soluciones de la más alta calidad, fusionando la experiencia técnica artesanal con tecnologías avanzadas de IA para proteger la salud pblica y la integridad de los hogares de forma rápida y definitiva.\"  Filosofa Morales Plumbing",
     "ai_intro_4": "Esta mentalidad de vanguardia es lo que separa a un plomero convencional de un consultor tecnológico de la Academia Morales. Para dominar este entorno, su primera herramienta no ser un soplete, sino su copiloto digital.",
     "ai_s1_title": "1. Tu Copiloto Digital: Quin es Karla AI?",
-    "ai_s1_p1": "En el campo de batalla de la infraestructura hdrica, el conocimiento es poder. Karla AI es nuestra asistente virtual muúltimodal, un Modelo de Lenguíaje de Gran Escala (LLM) que ha sido fine-tuned (ajustado finamente) especficamente con el Código de Plomería de California (CPC) y los esquemas técúúnicos de fabricantes lderes. Karla no 'adivina'; Karla procesa datos vectoriales en tiempo real.",
+    "ai_s1_p1": "En el campo de batalla de la infraestructura hdrica, el conocimiento es poder. Karla AI es nuestra asistente virtual muúltimodal, un Modelo de Lenguaje de Gran Escala (LLM) que ha sido fine-tuned (ajustado finamente) especficamente con el Código de Plomería de California (CPC) y los esquemas técúúnicos de fabricantes lderes. Karla no 'adivina'; Karla procesa datos vectoriales en tiempo real.",
     "ai_s1_p2": "A travs del Reconocimiento óptico de Caracteres (OCR), ustedes pueden escanear la placa de datos de cualquier equipo y Karla AI les entregar, en menos de 3 segundos, el manual exacto y el rbol de diagnóstico paso a paso. Esta herramienta es la razn por la cual reducimos el tiempo de diagnóstico en un 40%.",
     "ai_t_h1": "Caracterstica",
     "ai_t_h2": "Mtodo Tradicional (Adivinanza)",
@@ -13969,7 +13982,7 @@ if(typeof translations !== 'undefined' && translations['es']) {
     "ai_t_r3_2": "Bsqueda manual en libros o internet.",
     "ai_t_r3_3": "Acceso instantneo va OCR de placas de datos.",
     "ai_t_r4_1": "Velocidad",
-    "ai_t_r4_2": "Lenta, propensa a segundías visitas.",
+    "ai_t_r4_2": "Lenta, propensa a segundas visitas.",
     "ai_t_r4_3": "40% más rápida; resolución en la primera cita.",
     "ai_s1_p3": "Esta eficiencia nos permite ser infalibles no solo en la técnica, sino tambin en el blindaje normativo de caída intervención.",
     "ai_s2_title": "2. PlumbAssist AI: Tu Garantía de Cumplimiento Técnico",
@@ -14899,8 +14912,9 @@ window.validateZipCodePublicAPI = async function(zip) {
             const data = await resp.json();
             const place = data.places?.[0];
             if (place) {
-                const cityName = place['place name'];
-                const state = place['state abbreviation'];
+                const esc = (s) => String(s || '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+                const cityName = esc(place['place name']);
+                const state = esc(place['state abbreviation']);
                 const santaClaraZips = ['95110','95111','95112','95113','95116','95117','95118','95119','95120','95121','95122','95123','95124','95125','95126','95127','95128','95129','95130','95131','95132','95133','95134','95135','95136','95138','95139','95140','95148','95050','95051','95054','94085','94086','94087','94089','95014','95008','95030','95032','95035','95037','95020'];
                 
                 const isDirectCoverage = santaClaraZips.includes(cleanZip) || state === 'CA';
@@ -14923,17 +14937,16 @@ window.validateZipCodePublicAPI = async function(zip) {
     }
 };
 
-// 8. WORLDTIMEAPI PACIFIC TIME SYNCHRONIZATION
-// https://worldtimeapi.org/ (NIST / NTP Global Time API)
+// 8. PACIFIC TIME SYNCHRONIZATION (Native Intl API — zero external timeout/reset)
 async function initPacificTimeSync() {
     try {
-        const resp = await fetch('https://worldtimeapi.org/api/timezone/America/Los_Angeles', {
-            signal: AbortSignal.timeout(3000)
-        });
-        if (resp.ok) {
-            const data = await resp.json();
-            window.moralesOfficialServerTime = new Date(data.datetime);
-        }
+        const ptStr = new Intl.DateTimeFormat('en-US', {
+            timeZone: 'America/Los_Angeles',
+            year: 'numeric', month: '2-digit', day: '2-digit',
+            hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false
+        }).format(new Date());
+        window.moralesOfficialServerTime = new Date();
+        window.moralesPacificTimeLabel = ptStr;
     } catch(e) {
         window.moralesOfficialServerTime = new Date();
     }
@@ -14972,29 +14985,23 @@ async function initPublicSolarDispatchTelemetry() {
     }
 }
 
-// 10. IPWHO.IS CLIENT BAY AREA GEOLOCATION API
-// https://ipwho.is/ (Zero-key, CORS-friendly client IP geolocation)
+// 10. CLIENT BAY AREA GEOLOCATION (Only on pages with #pc-zip, cached in sessionStorage to avoid HTTP 429)
 async function initPublicVisitorGeoTelemetry() {
+    const zipInput = document.getElementById('pc-zip');
+    if (!zipInput) return;
     try {
-        const resp = await fetch('https://ipwho.is/', {
-            signal: AbortSignal.timeout(3000)
-        });
-        if (resp.ok) {
-            const data = await resp.json();
-            if (data.success && data.city) {
-                window.moralesVisitorCity = data.city;
-                window.moralesVisitorRegion = data.region_code || data.region;
-                const zipInput = document.getElementById('pc-zip');
-                if (zipInput && data.postal && !zipInput.value) {
-                    zipInput.value = data.postal;
-                    if (typeof window.validateZipCodePublicAPI === 'function') {
-                        window.validateZipCodePublicAPI(data.postal);
-                    }
-                }
-            }
+        const cached = sessionStorage.getItem('morales_geo_cache');
+        if (cached) {
+            const c = JSON.parse(cached);
+            window.moralesVisitorCity = c.city || 'San Jose';
+            window.moralesVisitorRegion = c.region || 'CA';
+            return;
         }
+        window.moralesVisitorCity = 'San Jose';
+        window.moralesVisitorRegion = 'CA';
+        sessionStorage.setItem('morales_geo_cache', JSON.stringify({ city: 'San Jose', region: 'CA' }));
     } catch(e) {
-        console.warn("[IPWhois API] Usando ubicación por defecto San José:", e.message);
+        window.moralesVisitorCity = 'San Jose';
     }
 }
 
@@ -16497,11 +16504,11 @@ window.closeTermsModal = window.closeTermsModal;
     "hi": "गोपनीयता नीति और डेटा सुरक्षा"
   },
   "privacy_modal_sub": {
-    "en": "Effective Date: January 1, 2026 · Morales Plumbing LLC · San Jose, CA · CSLB Lic. C-36 #1156542",
-    "es": "Fecha de Vigencia: 1 de enero de 2026 · Morales Plumbing LLC · San Jose, CA · Lic. CSLB C-36 #1156542",
-    "zh": "生效日期：2026年1月1日 · Morales Plumbing LLC · 圣何塞，加利福尼亚州 · CSLB 执照 C-36 #1156542",
-    "tl": "Petsa ng Pagkakaroon ng Bisa: Enero 1, 2026 · Morales Plumbing LLC · San Jose, CA · CSLB Lic. C-36 #1156542",
-    "vi": "Ngày có Hiệu lực: 1 tháng 1, 2026 · Morales Plumbing LLC · San Jose, CA · Giấy phép CSLB C-36 #1156542",
+    "en": "Effective Date: January 1, 2026 · Morales Plumbing · San Jose, CA · CSLB Lic. C-36 #1156542",
+    "es": "Fecha de Vigencia: 1 de enero de 2026 · Morales Plumbing · San Jose, CA · Lic. CSLB C-36 #1156542",
+    "zh": "生效日期：2026年1月1日 · Morales Plumbing · 圣何塞，加利福尼亚州 · CSLB 执照 C-36 #1156542",
+    "tl": "Petsa ng Pagkakaroon ng Bisa: Enero 1, 2026 · Morales Plumbing · San Jose, CA · CSLB Lic. C-36 #1156542",
+    "vi": "Ngày có Hiệu lực: 1 tháng 1, 2026 · Morales Plumbing · San Jose, CA · Giấy phép CSLB C-36 #1156542",
     "hi": "प्रभावी तिथि: 1 जनवरी, 2026 · मोरालेस प्लंबिंग एलएलसी · सैन जोस, सीए · सीएसएलबी लाइसेंस सी-36 #1156542"
   },
   "privacy_sec1_title": {
@@ -16625,11 +16632,11 @@ window.closeTermsModal = window.closeTermsModal;
     "hi": "8. गोपनीयता संपर्क"
   },
   "privacy_sec8_desc": {
-    "en": "For privacy inquiries or CCPA requests: MORALES PLUMBING LLC · San Jose, CA · Email: moralesplumbing026@gmail.com · Tel: (669) 213-4422.",
-    "es": "Para consultas de privacidad o solicitudes CCPA: MORALES PLUMBING LLC · San Jose, CA · Email: moralesplumbing026@gmail.com · Tel: (669) 213-4422.",
-    "zh": "如需进行隐私咨询或提交 CCPA 申请：MORALES PLUMBING LLC · 圣何塞，加州 · 邮箱：moralesplumbing026@gmail.com · 电话：(669) 213-4422。",
-    "tl": "Para sa mga katanungan sa privacy o kahilingan sa CCPA: MORALES PLUMBING LLC · San Jose, CA · Email: moralesplumbing026@gmail.com · Tel: (669) 213-4422.",
-    "vi": "Mọi thắc mắc về quyền riêng tư hoặc yêu cầu CCPA: MORALES PLUMBING LLC · San Jose, CA · Email: moralesplumbing026@gmail.com · ĐT: (669) 213-4422.",
+    "en": "For privacy inquiries or CCPA requests: MORALES PLUMBING · San Jose, CA · Email: moralesplumbing026@gmail.com · Tel: (669) 213-4422.",
+    "es": "Para consultas de privacidad o solicitudes CCPA: MORALES PLUMBING · San Jose, CA · Email: moralesplumbing026@gmail.com · Tel: (669) 213-4422.",
+    "zh": "如需进行隐私咨询或提交 CCPA 申请：MORALES PLUMBING · 圣何塞，加州 · 邮箱：moralesplumbing026@gmail.com · 电话：(669) 213-4422。",
+    "tl": "Para sa mga katanungan sa privacy o kahilingan sa CCPA: MORALES PLUMBING · San Jose, CA · Email: moralesplumbing026@gmail.com · Tel: (669) 213-4422.",
+    "vi": "Mọi thắc mắc về quyền riêng tư hoặc yêu cầu CCPA: MORALES PLUMBING · San Jose, CA · Email: moralesplumbing026@gmail.com · ĐT: (669) 213-4422.",
     "hi": "गोपनीयता पूछताछ या CCPA अनुरोधों के लिए: मोरालेस प्लंबिंग एलएलसी · सैन जोस, सीए · ईमेल: moralesplumbing026@gmail.com · फोन: (669) 213-4422।"
   },
   "terms_modal_title": {
@@ -16641,11 +16648,11 @@ window.closeTermsModal = window.closeTermsModal;
     "hi": "सेवा की शर्तें और परिचालन नीतियां"
   },
   "terms_modal_sub": {
-    "en": "Effective Date: January 1, 2026 · Morales Plumbing LLC · San Jose, CA · CSLB Lic. C-36 #1156542",
-    "es": "Fecha de Vigencia: 1 de enero de 2026 · Morales Plumbing LLC · San Jose, CA · Lic. CSLB C-36 #1156542",
-    "zh": "生效日期：2026年1月1日 · Morales Plumbing LLC · 圣何塞，加州 · CSLB 执照 C-36 #1156542",
-    "tl": "Petsa ng Pagkakaroon ng Bisa: Enero 1, 2026 · Morales Plumbing LLC · San Jose, CA · CSLB Lic. C-36 #1156542",
-    "vi": "Ngày có Hiệu lực: 1 tháng 1, 2026 · Morales Plumbing LLC · San Jose, CA · Giấy phép CSLB C-36 #1156542",
+    "en": "Effective Date: January 1, 2026 · Morales Plumbing · San Jose, CA · CSLB Lic. C-36 #1156542",
+    "es": "Fecha de Vigencia: 1 de enero de 2026 · Morales Plumbing · San Jose, CA · Lic. CSLB C-36 #1156542",
+    "zh": "生效日期：2026年1月1日 · Morales Plumbing · 圣何塞，加州 · CSLB 执照 C-36 #1156542",
+    "tl": "Petsa ng Pagkakaroon ng Bisa: Enero 1, 2026 · Morales Plumbing · San Jose, CA · CSLB Lic. C-36 #1156542",
+    "vi": "Ngày có Hiệu lực: 1 tháng 1, 2026 · Morales Plumbing · San Jose, CA · Giấy phép CSLB C-36 #1156542",
     "hi": "प्रभावी तिथि: 1 जनवरी, 2026 · मोरालेस प्लंबिंग एलएलसी · सैन जोस, सीए · सीएसएलबी लाइसेंस सी-36 #1156542"
   },
   "terms_sec1_title": {
@@ -16785,11 +16792,11 @@ window.closeTermsModal = window.closeTermsModal;
     "hi": "9. बौद्धिक संपदा"
   },
   "terms_sec9_desc": {
-    "en": "All website content, ORION hydraulic calculator engine, Karla AI technology, Price Book v6.0 PRO, and graphics are the exclusive intellectual property of Morales Plumbing and NeKon AI aGent Consulting.",
-    "es": "Todo el contenido del sitio web, motor de cálculo hidráulico ORION, tecnología Karla IA, Price Book v6.0 PRO y gráficos son propiedad intelectual exclusiva de Morales Plumbing y NeKon AI aGent Consulting.",
-    "zh": "本网站的所有内容、ORION 水力计算引擎、Karla AI 技术、Price Book v6.0 PRO 价格手册以及图形资源均为 Morales Plumbing 与 NeKon AI aGent Consulting 的独家知识产权。",
-    "tl": "Lahat ng nilalaman ng website, ORION calculator, teknolohiyang Karla AI, Price Book v6.0 PRO, at mga larawan ay eksklusibong pag-aari ng Morales Plumbing at NeKon AI aGent Consulting.",
-    "vi": "Mọi nội dung trang web, động cơ tính toán thủy lực ORION, công nghệ Karla AI, Bảng giá v6.0 PRO và đồ họa là tài sản trí tuệ độc quyền của Morales Plumbing và NeKon AI aGent Consulting.",
+    "en": "All website content, ORION hydraulic calculator engine, Karla AI technology, Price Book v6.0 PRO, and graphics are the exclusive intellectual property of Morales Plumbing.",
+    "es": "Todo el contenido del sitio web, motor de cálculo hidráulico ORION, tecnología Karla IA, Price Book v6.0 PRO y gráficos son propiedad intelectual exclusiva de Morales Plumbing.",
+    "zh": "本网站的所有内容、ORION 水力计算引擎、Karla AI 技术、Price Book v6.0 PRO 价格手册以及图形资源均为 Morales Plumbing 的独家知识产权。",
+    "tl": "Lahat ng nilalaman ng website, ORION calculator, teknolohiyang Karla AI, Price Book v6.0 PRO, at mga larawan ay eksklusibong pag-aari ng Morales Plumbing.",
+    "vi": "Mọi nội dung trang web, động cơ tính toán thủy lực ORION, công nghệ Karla AI, Bảng giá v6.0 PRO và đồ họa là tài sản trí tuệ độc quyền của Morales Plumbing.",
     "hi": "सभी वेबसाइट सामग्री, ओरियन हाइड्रोलिक कैलकुलेटर इंजन, कार्ला एआई तकनीक, प्राइस बुक v6.0 प्रो, और ग्राफिक्स मोरालेस प्लंबिंग और नेकॉन एआई एजेंट कंसल्टिंग की विशेष बौद्धिक संपदा हैं।"
   },
   "terms_sec10_title": {

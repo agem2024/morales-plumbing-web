@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyectos Nuevos B2B (New Construction / ADU / Multifamily) | Morales Plumbing</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700;800&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root { --navy: #0A192F; --navy-light: #112240; --gold: #D4AF37; --cyan: #00f5ff; --text: #e2e8f0; --muted: #94a3b8; }
+        * { box-sizing: border-box; }
+        html, body { margin: 0; padding: 0; background: var(--navy); color: var(--text); font-family: 'Inter', sans-serif; line-height: 1.6; max-width: 100%; overflow-x: hidden; }
+        header.mp-header { background: linear-gradient(135deg, #0A192F 0%, #112240 100%); border-bottom: 4px solid #D4AF37; padding: 12px 24px; display: flex; justify-content: space-between; align-items: center; gap: 14px; flex-wrap: wrap; position: sticky; top: 0; z-index: 1000; box-shadow: 0 8px 30px rgba(0,0,0,0.45); }
+        .mp-brand { display: flex; align-items: center; gap: 14px; text-decoration: none; color: #fff; }
+        .mp-brand img { height: 48px; width: auto; }
+        .mp-brand h1 { margin: 0; font-family: 'Orbitron', sans-serif; font-size: 1.1rem; color: var(--gold); }
+        .mp-brand span { display: block; font-size: 0.72rem; color: var(--cyan); }
+        .mp-nav { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+        .mp-nav a { color: #e2e8f0; text-decoration: none; font-size: 0.84rem; font-weight: 600; padding: 7px 12px; border-radius: 6px; border: 1px solid rgba(212,175,55,0.3); background: rgba(255,255,255,0.03); }
+        .mp-nav a.active, .mp-nav a:hover { background: var(--gold); color: var(--navy); border-color: var(--gold); }
+        .lang-select { background: rgba(5,12,28,0.95); color: var(--gold); border: 1px solid var(--gold); border-radius: 6px; padding: 7px 10px; font-weight: 700; font-size: 0.82rem; cursor: pointer; }
+        .hero { padding: 60px 24px; background: linear-gradient(120deg, rgba(10,25,47,0.92), rgba(17,34,64,0.88)), url('../assets/b2b_commercial_roughin.jpg') center/cover no-repeat; border-bottom: 2px solid var(--cyan); }
+        .container { max-width: 1160px; margin: 0 auto; }
+        .hero-grid { display: grid; grid-template-columns: 1.2fr 0.95fr; gap: 32px; align-items: center; }
+        .hero-photo-card { border-radius: 14px; overflow: hidden; border: 2px solid var(--cyan); box-shadow: 0 20px 50px rgba(0,0,0,0.6); background: rgba(5,12,28,0.9); }
+        .hero-photo-card img { width: 100%; height: 280px; object-fit: cover; display: block; }
+        .hero-photo-cap { padding: 12px 16px; display: flex; justify-content: space-between; font-size: 0.8rem; color: var(--cyan); font-weight: 700; border-top: 1px solid rgba(0,245,255,0.25); }
+        .badge { display: inline-block; padding: 6px 14px; border-radius: 20px; border: 1px solid var(--cyan); background: rgba(0,245,255,0.12); color: var(--cyan); font-size: 0.76rem; font-weight: 700; text-transform: uppercase; }
+        .hero h2 { font-family: 'Orbitron', sans-serif; font-size: clamp(1.55rem, 3vw, 2.25rem); color: #fff; margin: 14px 0 12px; line-height: 1.22; }
+        section { padding: 50px 24px; }
+        .sec-title { font-family: 'Orbitron', sans-serif; font-size: 1.4rem; color: var(--gold); margin: 0 0 18px; }
+        .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 20px; }
+        .grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; }
+        .card { background: rgba(17,34,64,0.88); border: 1px solid rgba(0,245,255,0.28); border-radius: 12px; padding: 22px; }
+        .card h3 { margin: 0 0 8px; color: #fff; font-size: 1.06rem; }
+        .card p { color: #cbd5e1; font-size: 0.9rem; margin: 0; }
+        .sys-card { background: rgba(5,12,28,0.9); border: 1px solid rgba(212,175,55,0.32); border-radius: 12px; overflow: hidden; }
+        .sys-card img { width: 100%; height: 180px; object-fit: cover; display: block; border-bottom: 2px solid rgba(212,175,55,0.3); }
+        .sys-card div { padding: 14px 16px; font-size: 0.86rem; color: #cbd5e1; }
+        .sys-card strong { display: block; color: var(--gold); font-family: 'Orbitron', sans-serif; font-size: 0.85rem; margin-bottom: 4px; }
+        .phase-num { display: inline-block; font-family: 'Orbitron', sans-serif; color: var(--gold); font-size: 0.78rem; font-weight: 800; margin-bottom: 6px; }
+        .btn-gold { display: inline-block; background: linear-gradient(135deg, #D4AF37, #F3E5AB); color: var(--navy); padding: 12px 24px; border-radius: 8px; font-weight: 800; text-decoration: none; }
+        footer.mp-footer { background: linear-gradient(135deg, #0A192F 0%, #112240 100%); border-top: 4px solid #D4AF37; padding: 32px 24px; text-align: center; font-size: 0.85rem; color: #cbd5e1; }
+        footer.mp-footer a { color: var(--cyan); text-decoration: none; }
+        @media (max-width: 900px) { .hero-grid { grid-template-columns: 1fr; } .hero-photo-card img { height: 220px; } }
+    </style>
+</head>
+<body data-lang="es">
+    <header class="mp-header">
+        <a href="../index.html" class="mp-brand">
+            <img src="../assets/logo_portada.png" alt="Morales Plumbing Logo" onerror="this.src='../assets/logo_portada.webp'; this.onerror=null;">
+            <div>
+                <h1>MORALES PLUMBING</h1>
+                <span>CSI DIVISION 22 &bull; LIC. C-36 #1156542 &bull; DIR #1000854210</span>
+            </div>
+        </a>
+        <nav class="mp-nav" aria-label="Navegacion Proyectos Nuevos">
+            <a href="../index.html" data-b2b-i18n="nav_home">Inicio</a>
+            <a href="b2b_hub.html" data-b2b-i18n="nav_hub">Hub B2B</a>
+            <a href="b2b_proyectos_nuevos.html" class="active" data-b2b-i18n="nav_new">Proyectos Nuevos</a>
+            <a href="b2b_renovaciones_ti.html" data-b2b-i18n="nav_ti">Renovaciones &amp; TI</a>
+            <a href="b2b_hub.html#bid-desk" data-b2b-i18n="nav_bid">Bid Desk</a>
+            <select id="b2b-lang-select" class="lang-select" aria-label="Idioma / Language" onchange="setB2BLang(this.value)">
+                <option value="es">ES - Español</option>
+                <option value="en">EN - English</option>
+                <option value="zh">ZH - 中文</option>
+                <option value="vi">VI - Tiếng Việt</option>
+                <option value="tl">TL - Tagalog</option>
+                <option value="hi">HI - हिन्दी</option>
+            </select>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <div class="hero-grid">
+                <div>
+                    <span class="badge">B2B-02 &bull; NEW CONSTRUCTION &bull; CSI DIVISION 22</span>
+                    <h2 data-b2b-i18n="nc_h2">Proyectos Nuevos: Construcción Ground-Up, ADUs, Multifamily y Custom Homes</h2>
+                    <p style="color: #cbd5e1;" data-b2b-i18n="nc_p">Ingeniería de campo y ejecución determinista en plomería para obra nueva bajo California Plumbing Code (CPC 2025) y Title 24.</p>
+                    <div style="margin-top: 22px; display: flex; gap: 14px; flex-wrap: wrap;">
+                        <a href="b2b_hub.html#bid-desk" class="btn-gold" data-b2b-i18n="nc_cta">Enviar Planos de Obra Nueva</a>
+                        <a href="tel:+16692342444" style="border: 1px solid var(--gold); color: var(--gold); padding: 12px 22px; border-radius: 8px; text-decoration: none; font-weight: 700;">Bid Desk: (669) 234-2444</a>
+                    </div>
+                </div>
+                <div class="hero-photo-card">
+                    <img src="../assets/service_new_construction_1778369331147.webp" alt="Plomeria de Obra Nueva Morales Plumbing">
+                    <div class="hero-photo-cap">
+                        <span>GROUND-UP &bull; ADU &bull; MULTIFAMILY</span>
+                        <span>CPC 2025 / TITLE 24</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="container">
+            <h2 class="sec-title" data-b2b-i18n="nc_phases_title">6 Fases de Ejecución en Obra Nueva (CSI División 22)</h2>
+            <div class="grid-3">
+                <div class="card"><span class="phase-num">FASE 01 &bull; PRECONSTRUCTION</span><h3 data-b2b-i18n="nc_p1_t">Takeoff Cuantitativo &amp; RFIs</h3><p data-b2b-i18n="nc_p1_d">Revisión de planos arquitectónicos, civiles y MEP; cálculo WSFU/DFU y Value Engineering aprobado por AHJ.</p></div>
+                <div class="card"><span class="phase-num">FASE 02 &bull; UNDERGROUND</span><h3 data-b2b-i18n="nc_p2_t">Infraestructura Bajo Losa</h3><p data-b2b-i18n="nc_p2_d">Trazado láser, pendiente 2% (1/4&quot;/ft), cama ASTM C33 4&quot;, prueba 10-ft Head y demarcación a -4&quot; FFE.</p></div>
+                <div class="card"><span class="phase-num">FASE 03 &bull; ROUGH-IN &amp; TOP-OUT</span><h3 data-b2b-i18n="nc_p3_t">Redes Verticales, Gas y Ventilación</h3><p data-b2b-i18n="nc_p3_d">Cobre Tipo L + Viega ProPress, PEX-a, No-Hub + Husky SD 4000, gas alta demanda BTU y arriostramiento SMACNA.</p></div>
+                <div class="card"><span class="phase-num">FASE 04 &bull; PRESSURE TESTING</span><h3 data-b2b-i18n="nc_p4_t">QA/QC Pre-Inspección Municipal</h3><p data-b2b-i18n="nc_p4_d">Pruebas internas 150 PSI x 4h agua potable, 10-ft Head DWV y hermeticidad de gas con bitácora fotográfica.</p></div>
+                <div class="card"><span class="phase-num">FASE 05 &bull; TRIM-OUT &amp; EQUIPOS</span><h3 data-b2b-i18n="nc_p5_t">Artefactos, Tankless y Backflow</h3><p data-b2b-i18n="nc_p5_d">Arreglos Tankless / All-Electric BAAQMD Rule 9-6, recirculación, PRV, Backflow RPZ/DC y artefactos ADA.</p></div>
+                <div class="card"><span class="phase-num">FASE 06 &bull; CLOSEOUT</span><h3 data-b2b-i18n="nc_p6_t">Paquete de Entrega Closeout</h3><p data-b2b-i18n="nc_p6_d">Tarjetas de inspección firmadas, certificados de prueba, manuales O&amp;M, garantías C-36 y Lien Releases.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section style="background: rgba(5,12,28,0.72); border-top: 1px solid rgba(212,175,55,0.22);">
+        <div class="container">
+            <h2 class="sec-title" data-b2b-i18n="nc_sys_title">Sistemas Especializados de Obra Nueva</h2>
+            <div class="grid-4">
+                <div class="sys-card"><img src="../assets/service_copper_plumbing_1778369068107.webp" alt="Cobre Tipo L Viega ProPress"><div><strong>TYPE L COPPER / PROPRESS</strong>Distribución comercial ASTM B88 Tipo L y manifolds hidráulicos de alta durabilidad.</div></div>
+                <div class="sys-card"><img src="../assets/service_gas.webp" alt="Infraestructura de Gas Comercial"><div><strong>COMMERCIAL GAS LINES</strong>Redes de gas natural de alta demanda BTU para calderas, cocinas y equipos HVAC.</div></div>
+                <div class="sys-card"><img src="../assets/service_tankless.webp" alt="Sistemas Tankless Comerciales"><div><strong>TANKLESS &amp; ALL-ELECTRIC</strong>Arreglos comerciales de alta eficiencia y cumplimiento Zero-NOx BAAQMD Rule 9-6.</div></div>
+                <div class="sys-card"><img src="../assets/service_expansion_hydraulic_1778369313970.webp" alt="Control Hidraulico y Backflow"><div><strong>BACKFLOW &amp; PRV STATIONS</strong>Estaciones maestras de reducción de presión, tanques de expansión y RPZ/DC.</div></div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="mp-footer">
+        <p style="margin: 0 0 8px; color: var(--gold); font-weight: 800;">MORALES PLUMBING &bull; AI-INTEGRATED SERVICES</p>
+        <p style="margin: 4px 0;">Lic. CSLB C-36 #1156542 &bull; DIR PWCR #1000854210 &bull; 5553 Walnut Blossom Dr #8, San Jose, CA 95123</p>
+        <p style="margin: 4px 0;">Bid/Estimating: <a href="tel:+16692342444">(669) 234-2444</a> &bull; Office: <a href="tel:+16692134422">(669) 213-4422</a> &bull; <a href="mailto:moralesplumbing026@gmail.com">moralesplumbing026@gmail.com</a> &bull; <a href="https://www.morales-plumbing.com">www.morales-plumbing.com</a></p>
+        <p style="margin: 12px 0 0; font-size: 0.78rem; color: #94a3b8;">&copy; 2026 Morales Plumbing. Todos los derechos reservados. | <a href="b2b_hub.html">Hub B2B</a></p>
+    </footer>
+
+    <script src="b2b_i18n.js"></script>
+</body>
+</html>

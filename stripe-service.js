@@ -132,9 +132,17 @@ async function openBillingPortal() {
     }
 
     try {
+        const headers = { 'Content-Type': 'application/json' };
+        if (window.MoralesFirebase && typeof window.MoralesFirebase.getCurrentUser === 'function') {
+            const user = window.MoralesFirebase.getCurrentUser();
+            if (user && typeof user.getIdToken === 'function') {
+                const idToken = await user.getIdToken();
+                if (idToken) headers['Authorization'] = `Bearer ${idToken}`;
+            }
+        }
         const resp = await fetch(`${getFunctionsBaseUrl()}/createBillingPortalSession`, {
             method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
+            headers,
             body: JSON.stringify({
                 uid,
                 returnUrl: window.location.origin + '/'
