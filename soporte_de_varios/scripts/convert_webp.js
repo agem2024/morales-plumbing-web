@@ -75,7 +75,7 @@ async function convertAssets() {
   }
 
   console.log(`\n${'─'.repeat(75)}`);
-  console.log(` Convertidías: ${converted}  |  Omitidías: ${skipped}`);
+  console.log(` Convertidas: ${converted}  |  Omitidas: ${skipped}`);
   console.log(` Espacio ahorrado total: ${(totalSaved / 1024 / 1024).toFixed(2)} MB`);
   console.log(`\n  PRÓXIMO PASO:`);
   console.log(`   Actualiza las referencias en index.html y style.css:`);

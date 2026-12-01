@@ -77,7 +77,7 @@ function submitBooking() {
 
     // Notify Joe
     const confirmMsg = lang === 'es'
-        ? ' ¡Cita confirmada exitosamente! Hemos guíardado tu cita para el ' + bookingData.date + ' a las ' + bookingData.time + '. Te contactaremos al ' + bookingData.phone + ' para confirmar. ¡Gracias, ' + bookingData.name + '!'
+        ? ' ¡Cita confirmada exitosamente! Hemos guardado tu cita para el ' + bookingData.date + ' a las ' + bookingData.time + '. Te contactaremos al ' + bookingData.phone + ' para confirmar. ¡Gracias, ' + bookingData.name + '!'
         : ' Appointment confirmed! We have booked your appointment for ' + bookingData.date + ' at ' + bookingData.time + '. We will contact you at ' + bookingData.phone + ' to confirm. Thank you, ' + bookingData.name + '!';
     
     addMessage(confirmMsg, 'bot');

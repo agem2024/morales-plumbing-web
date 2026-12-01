@@ -1793,7 +1793,7 @@ async function aprobarYDespacharCampana() {
 
         const data = await res.json();
         if(data.success) {
-            alert(` ¡Campaña aprobada y encolada con éxito!\n\n Total Trabajos FSM Creados: ${data.total_jobs}\n Idempotencia SHA-256 Verificaída.`);
+            alert(` ¡Campaña aprobada y encolada con éxito!\n\n Total Trabajos FSM Creados: ${data.total_jobs}\n Idempotencia SHA-256 Verificada.`);
             actualizarMonitorFSM();
         } else {
             alert("Error al encolar publicaciones: " + (data.error || "Desconocido"));

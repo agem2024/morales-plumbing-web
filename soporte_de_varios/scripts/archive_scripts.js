@@ -104,7 +104,7 @@ function archiveScripts() {
     }
   }
 
-  // Guíardar manifiesto
+  // Guardar manifiesto
   const manifestPath = path.join(ARCHIVE_DIR, 'archive_manifest.json');
   fs.writeFileSync(manifestPath, JSON.stringify(manifest, null, 2));
 

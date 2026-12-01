@@ -13,7 +13,7 @@ const oldKeys = {
     "promo_wp_legal_apply_title": "3. Eligibility & Application:",
     "promo_wp_legal_apply_desc": "Applies to residential property owners replacing older units. If your electrical panel requires upgrading to support 240V, additional subsidies may apply.",
     "promo_wp_legal_time_title": "4. Timeframe & Disclaimer:",
-    "promo_wp_legal_time_desc": "The transition window is open now. Morales Plumbing provides certified equipment and rebate application paperwork, but does not guíarantee State approval or payout timelines."
+    "promo_wp_legal_time_desc": "The transition window is open now. Morales Plumbing provides certified equipment and rebate application paperwork, but does not guarantee State approval or payout timelines."
   },
   es: {
     "promo_wp_legal_title": "Términos Legales, Mandatos y Reembolsos",
