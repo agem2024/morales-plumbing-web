@@ -1,16 +1,18 @@
 # ============================================================
-# MORALES PLUMBING — .gitignore / Deploy Exclusions
+# MORALES PLUMBING - .gitignore / Deploy Exclusions
 # ============================================================
 
 # API Keys & Credentials
 .env
 *.env
+.env.*
 .env.local
 .env.production
 
 # Temporary & Scratch Directories
 scratch/
 archive/
+_archive_legacy/
 .firebase/
 firebase-debug.log
 firebase-debug*.log
@@ -18,10 +20,24 @@ firebase-debug*.log
 *.tmp
 *.cache
 
-# Personal / Internal Documents
+# Personal / Internal / Legal / Compliance Documents (Never expose)
 *.pdf
+*.zip
+*.docx
 *.pptx
+*W9*
+*W-9*
+*w9*
+*w-9*
+*CSLB*
+*cslb*
+*LIEN*
+*lien*
+*EIN*
+*backup_codes*
 soporte_de_varios/
+Generador_Legal_Morales/
+Proyecto_02_ORION_Marketing/
 
 # Temporary / Admin scripts
 *.py
